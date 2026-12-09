@@ -78,7 +78,7 @@ export function parsePools(data, address, btcLikeSymbols = new Set()) {
     const otherSym = other.sym || '?';
     return {
       pool: p.addr,
-      dex: p.exn || `dex ${p.exid}`,
+      dex: p.exn || (p.exid != null ? `DEX #${p.exid}` : 'Unknown DEX'),
       pair: `${t0.sym || '?'}/${t1.sym || '?'}`,
       counter: otherSym,
       counter_is_btc_wrapper: btcLikeSymbols.has(String(otherSym).toUpperCase()) || /btc/i.test(otherSym),

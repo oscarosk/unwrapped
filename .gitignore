@@ -6,7 +6,3 @@ dist/
 .DS_Store
 cmc_check_raw/
 cmc_check2_raw/
-
-data/receipts.new/
-*.zip
-cmc_check*

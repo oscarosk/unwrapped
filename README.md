@@ -1,9 +1,11 @@
 # Unwrapped: which bitcoin is actually bitcoin?
 
+**▶ Demo video (3 min):** https://youtu.be/qafShgwAwMc
+
 ![Unwrapped dashboard](docs/screenshot.png)
 
-> **$17.96B of on-chain "bitcoin" sits in 23 tokens on CoinMarketCap. BitGo, Coinbase and Binance hold 80.7% of it. $2.38B sits in 10 tokens that trade under 0.1% of their value a day, 6 of them priced 1%+ below BTC. Only 4 of the 23 can absorb a $1M sale in a day. Over 90 days, custodial wrappers grew by 12,401 BTC while yield-bearing ones lost 770 BTC to redemptions.**
-> *(Live CoinMarketCap data, 9 Dec 2026 15:41 UTC: 121 calls, 112 credits, every response committed in `data/receipts/`.)*
+> **$17.99B of on-chain "bitcoin" sits in 24 tokens on CoinMarketCap. BitGo, Coinbase and Binance hold 80.8% of it. $1.79B sits in 10 tokens that trade under 0.1% of their value a day, 5 of them priced 1%+ below BTC. Only 4 of the 24 can absorb a $1M sale in a day. Over 90 days, custodial wrappers grew by 12,401 BTC while yield-bearing ones lost 770 BTC to redemptions.**
+> *(Live CoinMarketCap data, 9 Dec 2026 16:40 UTC: 158 calls, 139 credits, every response committed in `data/receipts/`.)*
 
 WBTC, cbBTC, BTCB, tBTC, LBTC, SolvBTC, FBTC… every one of them says it is worth 1 BTC. Each is an IOU from a different custodian, on different chains, with very different markets behind it. CoinMarketCap lists them all, but it doesn't tell you which one to hold, which one to accept as collateral, or whether you could actually sell it.
 
@@ -20,17 +22,16 @@ Built for **Build with CMC: API Hackathon, Round 2**, track **Markets and Tradin
 
 ---
 
-## What it found (9 Dec 2026)
+## What it found (9 Dec 2026, 16:40 UTC)
 
-- **The bitcoin is moving to big custodians.** Over 90 days, cbBTC minted **+7,420 BTC** and Circle's new cirBTC **+3,871 BTC** (from 155 to 4,026). Meanwhile SolvBTC lost **584 BTC (−9.1%)**, FBTC 294 and eBTC 41% of its supply. That is +12,401 BTC custodial and −770 BTC yield-bearing, derived from CMC's own history at no extra API cost.
-- **Three custodians hold 80.7% of on-chain bitcoin**: BitGo (WBTC), Coinbase (cbBTC) and Binance (BTCB). That is an HHI of 2,342, the same as about 4.3 equal-sized custodians, and 90.2% of it is plain custodial.
-- **For $5M of collateral on Base, exactly one wrapper passes: cbBTC.** It has $32.5M of buyers in Base pools and exits in about 3 hours at 10% of daily volume. tBTC has $305k of buyers on Base, and CMC lists no Base contract for WBTC.
-- **uniBTC closed 1%+ away from BTC on 44 of the last 90 days**, with its worst close at −7.9% on 21 Nov. It is a $193M token with $1 of volume in the last 24 hours.
-- **tBTC's Uniswap v3 pool holds $4.51M of liquidity, but only $55k of it is WBTC.** Sellers have already drained the buyers.
-- **CMC's aggregate puts LBTC 1.86% below BTC, while CMC's own DEX price says 0.17%.** Unwrapped labels that gap as not in the market instead of calling it a depeg.
-- **CMC's DEX price for xSolvBTC is 21.9× BTC, and for rBTC 13.3× BTC.** Those quotes are broken, and Unwrapped flags them rather than using them.
-- **Most DEX exits from yield-bearing BTC only lead into other wrappers.** 99% of LBTC's $8.8M of DEX buyers, and 100% of SolvBTC's $9.6M, are WBTC, cbBTC and similar pools. Selling there swaps one IOU for another.
-- **kBTC shows a $0 market cap on CMC, yet $7.5M of buyers sit in its pools.**
+- **The bitcoin is moving to big custodians.** Over 90 days, cbBTC minted **+7,420 BTC** and Circle's new cirBTC **+3,871 BTC** (from 155 to 4,026). Meanwhile SolvBTC lost **584 BTC (−9.1%)**, FBTC 294 and eBTC 41% of its supply. That is +12,401 BTC custodial and −770 BTC yield-bearing, derived from CMC's own history at no extra API cost. In the last 7 days, cirBTC's Ethereum pools also gained a net **$4.9M** of liquidity.
+- **Three custodians hold 80.8% of on-chain bitcoin**: BitGo (WBTC), Coinbase (cbBTC) and Binance (BTCB). That is an HHI of 2,349, the same as about 4.3 equal-sized custodians, and 90.2% of it is plain custodial.
+- **For $5M of collateral on Base, exactly one wrapper passes: cbBTC.** It has $38.0M of buyers in Base pools and exits in about 3 hours at 10% of daily volume. tBTC has $309k of buyers on Base, and CMC lists no Base contract for WBTC.
+- **A dead wrapper is still on the books.** renBTC trades at **14.5% of BTC** with a $2.4M market cap. No price band finds it; Unwrapped catches it through CMC's Wrapped Tokens category.
+- **uniBTC closed 1%+ away from BTC on 44 of the last 90 days**, with its worst close at −7.9% on 21 Nov. It is a $193M token with $0 of volume in the last 24 hours.
+- **tBTC's Uniswap v3 pool holds $4.51M of liquidity, but only $88k of it is WBTC.** Sellers have already drained the buyers.
+- **Most DEX exits from yield-bearing BTC only lead into other wrappers.** 99% of LBTC's $9.1M of DEX buyers, and 100% of SolvBTC's $9.6M, are WBTC, cbBTC and similar pools. Selling there swaps one IOU for another.
+- **CMC disagrees with itself.** Its aggregate puts FBTC 0.35% below BTC while its own DEX price says 6.6%. Its DEX price for xSolvBTC is $1.1M (21.9× BTC) and for rBTC 13.2× BTC. kBTC shows a $0 market cap with $7.6M of buyers in its pools, and WrBTC a $23.2M market cap with no price at all.
 
 ## Who it's for
 
@@ -41,12 +42,14 @@ Built for **Build with CMC: API Hackathon, Round 2**, track **Markets and Tradin
 ## For judges: check it in 60 seconds
 
 1. Open the live demo (or run `node bin/unwrapped.js serve`). The headline at the top comes from the committed live snapshot.
-2. Set **Position size** to $5M and **Chain** to Base. The yellow answer box says only cbBTC passes. Click it to see why: $32.5M of buyers in Base pools, 3 hours to exit at 10% of volume. Shareable: `?size=5000000&chain=Base&token=cbBTC`.
-3. Click **tBTC**, then open the Ethereum pool table. The Uniswap v3 tBTC/WBTC pool holds $4.51M, only $55k of it WBTC.
+2. Set **Position size** to $5M and **Chain** to Base. The yellow answer box says only cbBTC passes. Click it to see why: $38.0M of buyers in Base pools, 3 hours to exit at 10% of volume. Shareable: `?size=5000000&chain=Base&token=cbBTC`.
+3. Click **tBTC**, then open the Ethereum pool table. The Uniswap v3 tBTC/WBTC pool holds $4.51M, only $88k of it WBTC.
 4. Open **Broken DEX quotes** on the right, then click **see the response** next to xSolvBTC. You get the raw `/v1/dex/token/price` body returning $1.1M for a wrapped BTC, plus a curl line to reproduce it with your key.
-5. Run `npm test`: 21 tests, offline, about 1 second. They replay real CMC responses through the real collector.
+5. Run `npm test`: 24 tests, offline, about 1 second. They replay real CMC responses through the real collector.
 
-## Try it in 60 seconds (no API key needed)
+## Try it in 60 seconds
+
+The demo opens on a committed snapshot of **158 real CoinMarketCap API responses** (raw bodies in `data/receipts/`), so you can check it without signing up. Add your own key to collect live data (see below).
 
 ```bash
 git clone <this repo> && cd unwrapped
@@ -62,7 +65,7 @@ In the terminal:
 node bin/unwrapped.js verdict --size 1000000              # rank every wrapper for a $1M position
 node bin/unwrapped.js verdict --size 5000000 --chain Base # $5M, and it has to be on Base
 node bin/unwrapped.js headline
-npm test                                                  # 21 tests, offline, ~1s
+npm test                                                  # 24 tests, offline, ~1s
 ```
 
 ## Run it live with your own key
@@ -84,7 +87,7 @@ $env:CMC_API_KEY="your_key"; node bin/unwrapped.js serve --live 10   # PowerShel
 
 Every run collects into a temporary folder and only replaces `data/` when the whole run succeeded, so a failed refresh never leaves numbers without receipts.
 
-`collect` makes about 200 calls (about 200 credits, out of 450,000 a month on the Startup tier) and takes about a minute. It writes `data/snapshot.json` plus one raw file per call in `data/receipts/`. The key is only ever sent as a request header: it is never written to disk or logs.
+`collect` makes about 160 calls (about 140 credits, out of 450,000 a month on the Startup tier) and takes about a minute. It writes `data/snapshot.json` plus one raw file per call in `data/receipts/`. The key is only ever sent as a request header: it is never written to disk or logs.
 
 ## Alerts for risk teams
 
@@ -133,6 +136,9 @@ The model chooses what to ask; the numbers come only from the snapshot, never fr
 | `GET /v1/dex/token/pools` | Pools per contract per chain, with liquidity on each side |
 | `GET /v1/dex/token/price` | CMC's DEX price, to test whether an aggregate peg gap is real |
 | `GET /v1/dex/token` | DEX token detail (liquidity, holders) |
+| `GET /v1/cryptocurrency/categories`, `GET /v1/cryptocurrency/category` | Second discovery path: CMC's *Wrapped Tokens* category, which finds wrappers that lost their peg (renBTC) |
+| `GET /v1/dex/tokens/transactions` | Last 24h of swaps per wrapper, split into buys and sells |
+| `GET /v1/dex/liquidity-change/list` | Last 7 days of liquidity added and removed per wrapper |
 
 ## How the verdict works
 
@@ -156,15 +162,17 @@ If CMC's aggregate price is ≥ 50 bps off but its DEX price is within 25 bps, t
 
 Unwrapped flags these automatically, each linked to the response that shows it:
 
-- `SYMBOL_CLASH`: two different assets are both `XBTC`; a NEAR bridge token uses the symbol `BTC`.
-- `NOT_BTC_IN_BAND`: a Dow Jones derivative is priced inside the BTC band (excluded, with the reason shown).
-- `MCAP_WITHOUT_TRADING`: e.g. "Bitcoin TRC20" with an $889M market cap and $373k of 24h volume (0.04%).
-- `MCAP_MISSING`: kBTC shows a $0 market cap while $7.5M of buyers sit in its pools.
-- `OFF_PEG_NO_VOLUME`: SolvBTC priced 430 bps below BTC on $46 of 24h volume. The price is not evidence of a market.
-- `DEX_PRICE_BROKEN`: CMC's DEX price for xSolvBTC is 21.9× BTC, and for rBTC 13.3×.
-- `ZERO_HOLDERS`: the DEX token endpoint reports 0 holders for 10 tokens, including WBTC ($5.97B).
-- `DEX_VS_CMC`: CMC's aggregate vs its own DEX price, e.g. LBTC −186 bps vs −17 bps.
-- `SUPPLY_FROZEN`: circulating supply for LBTC, uniBTC, rBTC and ckBTC ($932M together) didn't change on any of the last 90 days, so mints and redemptions aren't reaching CMC.
+- `SYMBOL_CLASH`: two different assets each for `XBTC`, `KBTC` and `IBTC`; a NEAR bridge token uses the symbol `BTC`.
+- `DEAD_PEG`: renBTC at 14.5% of BTC, still carrying a $2.4M market cap.
+- `UNPRICED_WITH_MCAP`: WrBTC has a $23.2M market cap in the Wrapped Tokens category but no price.
+- `NOT_BTC_IN_BAND`: Dow Jones and Nikkei 225 derivatives and BinGold sit inside the BTC price band (excluded, with the reason shown).
+- `MCAP_WITHOUT_TRADING`: e.g. "Bitcoin TRC20" with an $887M market cap and $309k of 24h volume (0.03%).
+- `MCAP_MISSING`: kBTC shows a $0 market cap while $7.6M of buyers sit in its pools.
+- `OFF_PEG_NO_VOLUME`: SolvBTC priced 446 bps below BTC on $0 of 24h volume. The price is not evidence of a market.
+- `DEX_PRICE_BROKEN`: CMC's DEX price is 1.5×+ away from its own aggregate: xSolvBTC 21.9× BTC, rBTC 13.2×, GTBTC 4.0×.
+- `ZERO_HOLDERS`: the DEX token endpoint reports 0 holders for 11 tokens, including WBTC ($5.97B).
+- `DEX_VS_CMC`: CMC's aggregate vs its own DEX price, e.g. FBTC −35 bps vs −655 bps.
+- `SUPPLY_FROZEN`: circulating supply for LBTC, uniBTC, rBTC and ckBTC ($941M together) didn't change on any of the last 90 days, so mints and redemptions aren't reaching CMC.
 - `STALE_PRICE`: prices older than an hour.
 
 ## Evidence of real API calls
@@ -188,7 +196,7 @@ public/               dashboard (vanilla JS, no build step)
 scripts/build-static.js   static build in dist/ for any static host
 src/watch.js          alerts with exit codes and webhooks
 scripts/enrich-snapshot.js  derives new fields from saved receipts, no API calls
-test/                 21 tests, run offline against real CMC responses
+test/                 24 tests, run offline against real CMC responses
 ```
 
 ## Limitations

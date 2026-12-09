@@ -5,14 +5,14 @@
 **Name:** Unwrapped
 
 **One-liner (short description):**
-Every wrapped BTC says it's worth 1 BTC. Unwrapped shows which ones are: peg, custodian and exit capacity for every wrapped BTC on CoinMarketCap, as ACCEPT / CAUTION / AVOID for your size and chain. $17.96B of on-chain "bitcoin", 80.7% held by three custodians, and only 4 of 23 wrappers can absorb a $1M sale in a day.
+Every wrapped BTC says it's worth 1 BTC. Unwrapped shows which ones are: peg, custodian and exit capacity for every wrapped BTC on CoinMarketCap, as ACCEPT / CAUTION / AVOID for your size and chain. $17.99B of on-chain "bitcoin", 80.8% held by three custodians, and only 4 of 24 wrappers can absorb a $1M sale in a day.
 
 **Track:** Markets and Trading Tools
 
 **Links:**
 - Repo: [https://github.com/<you>/unwrapped]
-- Live demo (no key, no login): [https://<you>.github.io/unwrapped/]
-- Demo video: [YouTube link]
+- Live demo (runs on a committed snapshot of 158 real CMC API responses; no sign-up needed): [https://<you>.github.io/unwrapped/]
+- Demo video: https://youtu.be/qafShgwAwMc
 - X post: [link]
 
 ---
@@ -30,22 +30,24 @@ WBTC, cbBTC, BTCB, tBTC, LBTC, SolvBTC, FBTC: more than 20 tokens on CoinMarketC
 - **A verdict for *your* size and chain** (ACCEPT / CAUTION / AVOID), with every reason listed.
 - **Where CMC disagrees with itself:** symbol clashes, market cap without trading, off-peg prices on no volume, 0 holders reported for WBTC.
 - **A receipt for every number:** endpoint, params, HTTP status, credits, SHA-256 and a curl line, with the raw response one click away.
+- **Second discovery path:** CMC's *Wrapped Tokens* category finds wrappers that lost their peg, like renBTC at 14.5% of BTC.
+- **Who is selling on DEX right now:** the last 24h of swaps as buys vs sells, and 7 days of liquidity added and removed, from `/v1/dex/tokens/transactions` and `/v1/dex/liquidity-change/list`.
 - **Where the bitcoin is moving:** 90-day minting and redemption per wrapper, in BTC, derived from the same OHLCV responses (`market_cap ÷ close`) at no extra API cost.
 - **Alerts:** `unwrapped watch` checks your thresholds and exits with code 2 on a breach, for cron or CI. It can post to Slack or Discord.
 - A yellow **answer box** states the decision for your size and chain. Shareable links (`?size=5000000&chain=Base&token=cbBTC`), sortable columns and CSV export.
-- Three ways to use it: dashboard, CLI and an **MCP server** for AI agents. Zero dependencies, Node 18+, 21 offline tests.
+- Three ways to use it: dashboard, CLI and an **MCP server** for AI agents. Zero dependencies, Node 18+, 24 offline tests.
 
-**What we found (live CMC data, 9 Dec 2026 15:41 UTC, 121 calls, 112 credits):**
-- $17.96B of on-chain "bitcoin" across 23 tokens. BitGo, Coinbase and Binance hold 80.7% of it (HHI 2,342, about 4.3 equal-sized custodians).
-- $2.38B sits in 10 tokens that trade under 0.1% of their value a day; 6 of them are priced 1%+ below BTC.
-- Only 4 of 23 can absorb a $1M sale in a day: WBTC, cbBTC, BTCB and cirBTC.
-- For $5M on Base, only cbBTC passes ($32.5M of buyers in Base pools).
-- uniBTC closed 1%+ away from BTC on 44 of the last 90 days (worst −7.9%, 21 Nov), with $1 of volume in 24h.
-- tBTC's Uniswap v3 pool: $4.51M of liquidity, only $55k of it WBTC.
+**What we found (live CMC data, 9 Dec 2026 16:40 UTC, 158 calls, 139 credits):**
+- $17.99B of on-chain "bitcoin" across 24 tokens. BitGo, Coinbase and Binance hold 80.8% of it (HHI 2,349, about 4.3 equal-sized custodians).
+- $1.79B sits in 10 tokens that trade under 0.1% of their value a day; 5 of them are priced 1%+ below BTC.
+- Only 4 of 24 can absorb a $1M sale in a day: WBTC, cbBTC, BTCB and cirBTC.
+- For $5M on Base, only cbBTC passes ($38.0M of buyers in Base pools).
 - Over 90 days, cbBTC minted +7,420 BTC and Circle's cirBTC +3,871 BTC, while SolvBTC lost 584 BTC (−9.1%), FBTC 294 and eBTC 41%: +12,401 BTC into custodial wrappers, −770 BTC out of yield-bearing ones.
-- CMC's circulating supply for LBTC, uniBTC, rBTC and ckBTC ($932M) didn't move on any of the last 90 days.
-- 99% of LBTC's $8.8M of DEX buyers, and 100% of SolvBTC's $9.6M, are other BTC wrappers: selling there swaps one IOU for another.
-- CMC's aggregate puts LBTC 1.86% below BTC; its own DEX price says 0.17%. CMC's DEX price for xSolvBTC is 21.9× BTC.
+- renBTC, a dead wrapper, still trades at 14.5% of BTC with a $2.4M market cap. No price band finds it; CMC's Wrapped Tokens category does.
+- uniBTC closed 1%+ away from BTC on 44 of the last 90 days (worst −7.9%, 21 Nov), with $0 of volume in 24h.
+- tBTC's Uniswap v3 pool: $4.51M of liquidity, only $88k of it WBTC.
+- 99% of LBTC's $9.1M of DEX buyers, and 100% of SolvBTC's $9.6M, are other BTC wrappers: selling there swaps one IOU for another.
+- CMC disagrees with itself: its aggregate puts FBTC 0.35% below BTC while its DEX price says 6.6%; its DEX price for xSolvBTC is 21.9× BTC. CMC's circulating supply for LBTC, uniBTC, rBTC and ckBTC ($941M) didn't move on any of the last 90 days.
 
 ## CoinMarketCap API endpoints used
 
@@ -59,6 +61,9 @@ WBTC, cbBTC, BTCB, tBTC, LBTC, SolvBTC, FBTC: more than 20 tokens on CoinMarketC
 - `GET /v1/dex/token/pools`: pools and liquidity per side, per chain
 - `GET /v1/dex/token/price`: DEX price vs aggregate
 - `GET /v1/dex/token`: DEX token detail
+- `GET /v1/cryptocurrency/categories`, `/v1/cryptocurrency/category`: second discovery path (Wrapped Tokens)
+- `GET /v1/dex/tokens/transactions`: 24h of swaps, buys vs sells
+- `GET /v1/dex/liquidity-change/list`: 7 days of liquidity added and removed
 
 ## Evidence of a real API call: code and response
 
@@ -79,31 +84,31 @@ const l = await cmc.get('/v1/cryptocurrency/listings/latest', {
   price_min: Math.floor(btcQ.price * 0.9), price_max: Math.ceil(btcQ.price * 1.1), limit: 5000, sort: 'market_cap' });
 ```
 
-The response, trimmed to two of its 30 assets (values as returned, receipt `r002-v1-cryptocurrency-listings-latest`):
+The response, trimmed to two of its 32 assets (values as returned, receipt `r003-v1-cryptocurrency-listings-latest`):
 
 ```json
 {
-  "status": { "timestamp": "2026-12-09T15:41:35.756Z", "error_code": 0, "elapsed": 16, "credit_count": 1, "total_count": 30 },
+  "status": { "timestamp": "2026-12-09T16:40:31.400Z", "error_code": 0, "elapsed": 234, "credit_count": 1, "total_count": 32 },
   "data": [
     { "id": 3717, "symbol": "WBTC", "slug": "wrapped-bitcoin", "num_market_pairs": 2743,
-      "quote": { "USD": { "price": 50700.976496167525, "volume_24h": 232254968.91928372, "market_cap": 5971973005.052897 } } },
+      "quote": { "USD": { "price": 50692.82802319562, "volume_24h": 234296746.75674298, "market_cap": 5971013211.6922245 } } },
     { "id": 33312, "symbol": "SolvBTC", "slug": "solv-btc", "num_market_pairs": 53,
-      "quote": { "USD": { "price": 48502.32340132465, "volume_24h": 46.1008358047726, "market_cap": 283503765.76877964 } } }
+      "quote": { "USD": { "price": 48500.70792944375, "volume_24h": 0.28587581550676217, "market_cap": 283494323.07965446 } } }
   ]
 }
 ```
 
-Against BTC at $50,679 that is WBTC +4.3 bps on $232M of volume, and SolvBTC -430 bps on **$46** of volume for a $284M token. The first is a market; the second is a number.
+Against BTC at $50,765 that is WBTC -14.3 bps on $234M of volume, and SolvBTC -446 bps on **$0.29** of volume for a $283M token. The first is a market; the second is a number.
 
-DEX pools (`/v1/dex/token/pools?platform=ethereum&address=0x1808…3a88`), one pool, trimmed (receipt `r059-v1-dex-token-pools`):
+DEX pools (`/v1/dex/token/pools?platform=ethereum&address=0x1808…3a88`), one pool, trimmed (receipt `r073-v1-dex-token-pools`):
 
 ```json
-{ "status": { "timestamp": "2026-12-09T15:42:18.775Z", "error_code": "0", "credit_count": 1 },
-  "data": [{ "exn": "Uniswap v3 (Ethereum)", "liqUsd": "4507876.64",
-    "t0": { "sym": "tBTC", "liqUsd": "4452544.05" }, "t1": { "sym": "WBTC", "liqUsd": "55332.59" } }] }
+{ "status": { "timestamp": "2026-12-09T16:41:24.251Z", "error_code": "0", "credit_count": 1 },
+  "data": [{ "exn": "Uniswap v3 (Ethereum)", "liqUsd": "4506175.15",
+    "t0": { "sym": "tBTC", "liqUsd": "4418429.62" }, "t1": { "sym": "WBTC", "liqUsd": "87745.54" } }] }
 ```
 
-Every call behind the demo (121 calls, 112 credits, 9 Dec 2026 15:41 UTC) is committed raw in `data/receipts/`, and its metadata in `data/snapshot.json`.
+Every call behind the demo (158 calls, 139 credits, 9 Dec 2026 16:40 UTC) is committed raw in `data/receipts/`, and its metadata in `data/snapshot.json`.
 
 ## What the API made possible, and where it got in the way
 
@@ -114,11 +119,11 @@ Every call behind the demo (121 calls, 112 credits, 9 Dec 2026 15:41 UTC) is com
 - The `/v1/cryptocurrency/airdrops` data stops in 2022, but still reports campaigns as ONGOING.
 - `symbol=BTC.b` is rejected as non-alphanumeric.
 - Symbol collisions (two `XBTC`s; a NEAR token using `BTC`).
-- `/v1/dex/token` reports 0 holders for 10 tokens, including WBTC.
-- CMC's DEX price is broken for some wrappers (xSolvBTC 21.9× BTC, rBTC 13.3×).
+- `/v1/dex/token` reports 0 holders for 11 tokens, including WBTC; `/v1/dex/holders/count` answers "Missing required parameter" with platform and address.
+- CMC's DEX price is broken for some wrappers (xSolvBTC 21.9× BTC, rBTC 13.2×), and WrBTC has a $23.2M market cap but no price.
 - Chain names differ between core and DEX APIs.
 - `/v2/cryptocurrency/market-pairs/latest` (CEX venues) is Growth-plan only, so exchange-level exit depth isn't possible on Startup.
-- Circulating supply never changes for some wrappers (LBTC, uniBTC, rBTC, ckBTC: $932M).
+- Circulating supply never changes for some wrappers (LBTC, uniBTC, rBTC, ckBTC: $941M).
 - Daily `quotes/historical` points stamped 00:00 are the previous close, and joining naively fakes a 14.6% depeg.
 - `/v1/dex/token-liquidity/query` returns "Parameter error" with the documented parameters.
 

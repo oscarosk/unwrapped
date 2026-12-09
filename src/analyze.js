@@ -116,14 +116,16 @@ export function verdict(m, { size = DEFAULTS.size, chain = null } = {}) {
     else if (Math.abs(peg) >= 200) add('CAUTION', `Trades ${peg} bps from BTC (yield-bearing: redemption, not the market, sets its value)`);
     else if (Math.abs(peg) >= 50) add('CAUTION', `Trades ${peg} bps from BTC right now`);
   }
-  if (!artefact && m.dex_peg_bps !== null && Math.abs(m.dex_peg_bps) >= 200 && Math.abs(m.dex_peg_bps) < 1000 && Math.abs(peg ?? 0) < 200) add('CAUTION', `CMC's DEX price on ${m.dex_price_chain} is ${m.dex_peg_bps} bps from BTC, though the aggregate says ${peg}`);
+  if (!artefact && m.dex_peg_bps !== null && Math.abs(m.dex_peg_bps) >= 200 && Math.abs(m.dex_peg_bps) < 1000 && Math.abs(peg ?? 0) < 200 && !(m.dex_price_usd / m.price_usd >= 1.5 || m.dex_price_usd / m.price_usd <= 0.67)) add('CAUTION', `CMC's DEX price on ${m.dex_price_chain} is ${m.dex_peg_bps} bps from BTC, though the aggregate says ${peg}`);
   if (m.history && Math.abs(m.history.worst_bps) >= 200) add('CAUTION', `Worst day in ${m.history.days}d: ${m.history.worst_bps} bps on ${m.history.worst_date}`);
   if (m.history && m.history.days_off_100 >= 10) add('CAUTION', `${m.history.days_off_100} of the last ${m.history.days} days closed 1%+ away from BTC`);
   const outDepth = chain ? onChain?.counter_side_out_of_btc_usd ?? 0 : m.dex_counter_out_of_btc_usd;
   if (dexDepth >= 100_000 && outDepth / dexDepth < 0.25) add('CAUTION', `${Math.round((1 - outDepth / dexDepth) * 100)}% of DEX buyers${chain ? ` on ${chain}` : ''} are other BTC wrappers: selling there swaps one IOU for another`);
   if (m.supply && !m.supply.frozen && m.supply.change_pct !== null && m.supply.change_pct <= -5) add('CAUTION', `Supply down ${Math.abs(m.supply.change_pct)}% in ${m.supply.days} days (${Math.round(m.supply.change_btc)} BTC): holders are redeeming`);
   const sw = m.dex_activity?.swaps, lq = m.dex_activity?.liquidity;
-  if (sw && sw.n >= 10 && sw.total_usd >= 100_000 && sw.sell_share_pct >= 70) add('CAUTION', `${sw.sell_share_pct}% of ${usd(sw.total_usd)} DEX volume on ${sw.chain} in the last ${sw.hours}h was selling`);
+  // Selling pressure only counts when it is material: net DEX selling of 5%+ of a day's volume.
+  const netSell = sw ? sw.sell_usd - sw.buy_usd : 0;
+  if (sw && sw.n >= 10 && sw.sell_share_pct >= 70 && netSell >= 0.05 * Math.max(1, m.volume_24h_usd || 0) && netSell >= 100_000) add('CAUTION', `${sw.sell_share_pct}% of ${usd(sw.total_usd)} DEX volume on ${sw.chain} in the last ${sw.hours}h was selling (net ${usd(netSell)}, ${Math.round((netSell / Math.max(1, m.volume_24h_usd)) * 100)}% of a day's volume)`);
   if (lq && lq.removed_usd >= 500_000 && lq.net_usd < 0 && Math.abs(lq.net_usd) >= 0.2 * Math.max(1, m.dex_chains.find(c => c.chain === lq.chain)?.liquidity_usd || 0)) add('CAUTION', `Net ${usd(-lq.net_usd)} of liquidity pulled from ${lq.chain} pools since ${String(lq.window_from).slice(0, 10)}`);
   const lopsided = (chain ? [onChain].filter(Boolean) : m.dex_chains).find(c => c.liquidity_usd >= 1e6 && c.imbalance >= 85);
   if (lopsided) add('CAUTION', `Pools on ${lopsided.chain} are ${lopsided.imbalance}% ${m.sym} and ${100 - lopsided.imbalance}% the other side: sellers have been draining buyers`);
@@ -164,9 +166,11 @@ export function dataChecks(metrics, snapshot) {
     if (m.market_cap_usd >= 50e6 && m.turnover_pct !== null && m.turnover_pct < 0.1) flag('MCAP_WITHOUT_TRADING', m.sym, `${usd(m.market_cap_usd)} market cap but ${usd(m.volume_24h_usd)} traded in 24h (${m.turnover_pct}%)`, m.receipts.quote);
     if (!m.market_cap_usd && ((m.volume_24h_usd || 0) >= 100_000 || (m.dex_counter_side_usd || 0) >= 100_000)) flag('MCAP_MISSING', m.sym, `CMC shows $0 market cap, yet ${usd(m.volume_24h_usd)} traded in 24h and ${usd(m.dex_counter_side_usd)} of buyers sit in its pools`, m.receipts.quote);
     if (Math.abs(m.peg_bps ?? 0) >= 100 && (m.volume_24h_usd ?? 0) < 100_000) flag('OFF_PEG_NO_VOLUME', m.sym, `Priced ${m.peg_bps} bps from BTC on ${usd(m.volume_24h_usd)} of volume: the price is not evidence of a market`, m.receipts.quote);
-    if (m.dex_peg_bps !== null && Math.abs(m.dex_peg_bps) >= 1000) {
-      const x = m.dex_price_usd / (snapshot.btc?.price || 1);
-      flag('DEX_PRICE_BROKEN', m.sym, `CMC's DEX price for ${m.sym} on ${m.dex_price_chain} is ${usd(m.dex_price_usd)}: ${x >= 1 ? `${x.toFixed(1)}× BTC` : `${Math.round(x * 100)}% of BTC`}. A wrapped BTC can't be worth that, so the quote is broken`, m.receipts.dex_price);
+    // Broken: CMC's DEX price and CMC's own aggregate differ by 1.5x or more. (A dead peg
+    // such as renBTC, where both prices agree far below BTC, is a DEAD_PEG, not a broken quote.)
+    if (m.dex_price_usd && m.price_usd && (m.dex_price_usd / m.price_usd >= 1.5 || m.dex_price_usd / m.price_usd <= 0.67)) {
+      const x = m.dex_price_usd / (snapshot.btc?.price || 1), r = m.dex_price_usd / m.price_usd;
+      flag('DEX_PRICE_BROKEN', m.sym, `CMC's DEX price for ${m.sym} on ${m.dex_price_chain} is ${usd(m.dex_price_usd)} (${x.toFixed(1)}× BTC), ${r >= 1 ? `${r.toFixed(1)}×` : `${Math.round(r * 100)}% of`} CMC's own aggregate price. One of the two quotes is broken`, m.receipts.dex_price);
     } else if (m.dex_vs_cmc_bps !== null && Math.abs(m.dex_vs_cmc_bps) >= 50) {
       flag('DEX_VS_CMC', m.sym, `CMC's aggregate puts ${m.sym} ${m.peg_bps} bps from BTC; its own DEX price says ${m.dex_peg_bps} bps`, m.receipts.dex_price);
     }

@@ -156,9 +156,9 @@ test('flows: minted vs redeemed, frozen tokens excluded, shrinking supply cautio
 test('watch: alerts on depeg, slow exit and redemptions, and uses the DEX price when the aggregate is the outlier', async () => {
   const { alerts } = await import('../src/watch.js');
   const a = { size: 1e6, chain: null, board: [
-    { sym: 'OK', slug: 'ok', peg_bps: -5, dex_peg_bps: -3, verdict: { exit_days: 0.1, dex_depth_usd: 5e7 }, supply: { frozen: false, change_pct: 2 } },
-    { sym: 'AGG', slug: 'agg', peg_bps: -186, dex_peg_bps: -17, verdict: { exit_days: 0.5, dex_depth_usd: 5e7 }, supply: null },
-    { sym: 'BAD', slug: 'bad', peg_bps: -430, dex_peg_bps: -222, verdict: { exit_days: null, dex_depth_usd: 0 }, supply: { frozen: false, change_pct: -9.1, days: 90 } },
+    { sym: 'OK', slug: 'ok', peg_bps: -5, dex_peg_bps: -3, price_usd: 49975, dex_price_usd: 49985, verdict: { exit_days: 0.1, dex_depth_usd: 5e7 }, supply: { frozen: false, change_pct: 2 } },
+    { sym: 'AGG', slug: 'agg', peg_bps: -186, dex_peg_bps: -17, price_usd: 49000, dex_price_usd: 49830, verdict: { exit_days: 0.5, dex_depth_usd: 5e7 }, supply: null },
+    { sym: 'BAD', slug: 'bad', peg_bps: -430, dex_peg_bps: -222, price_usd: 47850, dex_price_usd: 48870, verdict: { exit_days: null, dex_depth_usd: 0 }, supply: { frozen: false, change_pct: -9.1, days: 90 } },
   ] };
   const list = alerts(a, { maxDepeg: 50, maxExitDays: 1 });
   assert.deepEqual(list.map(x => `${x.sym}:${x.kind}`), ['BAD:depeg', 'BAD:exit', 'BAD:redemptions']);
@@ -183,8 +183,10 @@ test('verdict and checks: dead peg, selling pressure, liquidity pulled', () => {
   const dead = verdict({ ...base, peg_bps: -8556 }, { size: 1e5 });
   assert.equal(dead.level, 'AVOID');
   assert.match(dead.reasons.find(r => r.level === 'AVOID').text, /peg is gone/);
-  const sold = verdict({ ...base, dex_chains: [{ chain: 'Ethereum', counter_side_usd: 3e6, liquidity_usd: 6e6, imbalance: 50 }], dex_activity: { swaps: { n: 40, total_usd: 1e6, sell_share_pct: 82, chain: 'Ethereum', hours: 24 }, liquidity: { removed_usd: 3e6, net_usd: -2.5e6, chain: 'Ethereum', window_from: '2026-12-02T00:00:00Z' } } }, { size: 1e5 });
+  const sold = verdict({ ...base, volume_24h_usd: 5e6, dex_chains: [{ chain: 'Ethereum', counter_side_usd: 3e6, liquidity_usd: 6e6, imbalance: 50 }], dex_activity: { swaps: { n: 40, buy_usd: 0.18e6, sell_usd: 0.82e6, total_usd: 1e6, sell_share_pct: 82, chain: 'Ethereum', hours: 24 }, liquidity: { removed_usd: 3e6, net_usd: -2.5e6, chain: 'Ethereum', window_from: '2026-12-02T00:00:00Z' } } }, { size: 1e5 });
   assert.ok(sold.reasons.some(r => /82% of \$1.0M DEX volume/.test(r.text)));
+  const noise = verdict({ ...base, volume_24h_usd: 456e6, dex_activity: { swaps: { n: 100, buy_usd: 0.93e6, sell_usd: 6.16e6, total_usd: 7.09e6, sell_share_pct: 87, chain: 'Ethereum', hours: 2 } } }, { size: 1e5 });
+  assert.ok(!noise.reasons.some(r => /was selling/.test(r.text)), 'a 2h sell burst worth 1% of daily volume is noise');
   assert.ok(sold.reasons.some(r => /liquidity pulled/.test(r.text)));
 });
 
