@@ -1,0 +1,64 @@
+{
+  "data": [
+    {
+      "addr": "0x6433a2079638d8794b296d6fa5532d0f51c0e6bf",
+      "v24": "4501.881422421367026847",
+      "t0": {
+        "addr": "0x2f2a2543b76a4166549f7aab2e75bef0aefc5b0f",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3717.png",
+        "n": "Wrapped BTC",
+        "sym": "WBTC",
+        "liq": "0.8474699",
+        "liqUsd": "42673.363728768441664357"
+      },
+      "t1": {
+        "addr": "0x441fcb23dfe8289cf572126fedcf450974adc891",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3626.png",
+        "n": "RBTC",
+        "sym": "RBTC",
+        "liq": "1.615388792441267236",
+        "liqUsd": "80899.888770836153691708"
+      },
+      "bidx": 0,
+      "exid": 1478,
+      "exn": "Uniswap v3 (Arbitrum)",
+      "liqUsd": "123573.252499604595356065",
+      "fa": "0x1f98431c8ad98523631ae4a59f267346ea31f984",
+      "top": true,
+      "mi": false
+    },
+    {
+      "addr": "0xe3468e7abc4d823fcaa030912dba06d4db3f553dfb26cc05c78dac26191c6dbc",
+      "v24": "0",
+      "t0": {
+        "addr": "0x441fcb23dfe8289cf572126fedcf450974adc891",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3626.png",
+        "n": "RBTC",
+        "sym": "RBTC",
+        "liq": "0.000133981210021886",
+        "liqUsd": "0"
+      },
+      "t1": {
+        "addr": "0xaf88d065e77c8cc2239327c5edb3a432268e5831",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3408.png",
+        "n": "USD Coin",
+        "sym": "USDC",
+        "liq": "13.59778",
+        "liqUsd": "13.593980774459645724"
+      },
+      "bidx": 0,
+      "exid": 11950,
+      "exn": "Uniswap v4 (Arbitrum)",
+      "liqUsd": "13.593980774459645724",
+      "fa": "0x360e68faccca8ca495c1b759fd9eee466db9fb32",
+      "mi": false
+    }
+  ],
+  "status": {
+    "timestamp": "2026-12-09T16:41:56.187Z",
+    "error_code": "0",
+    "error_message": "",
+    "elapsed": 193,
+    "credit_count": 1
+  }
+}

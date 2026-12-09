@@ -1,0 +1,548 @@
+{
+  "data": [
+    {
+      "addr": "0x5ca009013f6b898d134b6798b336a4592f3b4af2",
+      "v24": "7948335.657426121401857129",
+      "pubAt": "1758153564000",
+      "t0": {
+        "addr": "0x152b9d0fdc40c096757f570a51e494bd4b943e50",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/20721.png",
+        "n": "Bitcoin",
+        "sym": "BTC.b",
+        "liq": "35.1065628",
+        "liqUsd": "1782158.470755977336675673"
+      },
+      "t1": {
+        "addr": "0xb31f66aa3c1e785363f0875a1b74e27b85fd66c7",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/9462.png",
+        "n": "Wrapped AVAX",
+        "sym": "WAVAX",
+        "liq": "359558.906084420911287505",
+        "liqUsd": "2116229.824816308573394504"
+      },
+      "bidx": 0,
+      "liqUsd": "3898388.295572285910070177",
+      "fa": "0xae6e5c62328ade73ceefd42228528b70c8157d0d",
+      "top": true,
+      "mi": false
+    },
+    {
+      "addr": "0x4224f6f4c9280509724db2dbac314621e4465c29",
+      "v24": "6.02934992455705005",
+      "pubAt": "1680777019000",
+      "t0": {
+        "addr": "0x152b9d0fdc40c096757f570a51e494bd4b943e50",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/20721.png",
+        "n": "Bitcoin",
+        "sym": "BTC.b",
+        "liq": "9.0832302",
+        "liqUsd": "461801.146563467495845878"
+      },
+      "t1": {
+        "addr": "0xb97ef9ef8734c71904d8002f8b6bc66dd9c48a6e",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3408.png",
+        "n": "USD Coin",
+        "sym": "USDC",
+        "liq": "2465.854995",
+        "liqUsd": "2466.062243808175419811"
+      },
+      "bidx": 0,
+      "exid": 6800,
+      "exn": "LFJ v2.1 (Avalanche)",
+      "liqUsd": "464267.208807275671265688",
+      "fa": "0x8e42f2f4101563bf679975178e880fd87d3efd4e",
+      "top": true,
+      "mi": false
+    },
+    {
+      "addr": "0x2e587b9e7aa638d7eb7db5fe7447513bc4d0d28b",
+      "v24": "700212.177353113848583784",
+      "pubAt": "1691857544000",
+      "t0": {
+        "addr": "0x152b9d0fdc40c096757f570a51e494bd4b943e50",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/20721.png",
+        "n": "Bitcoin",
+        "sym": "BTC.b",
+        "liq": "5.20526403",
+        "liqUsd": "264128.953345961036706103"
+      },
+      "t1": {
+        "addr": "0xb97ef9ef8734c71904d8002f8b6bc66dd9c48a6e",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3408.png",
+        "n": "USD Coin",
+        "sym": "USDC",
+        "liq": "109191.275237",
+        "liqUsd": "109184.660268590996216497"
+      },
+      "bidx": 0,
+      "exid": 7504,
+      "exn": "Uniswap v3 (Avalanche)",
+      "liqUsd": "373313.613614552032922599",
+      "fa": "0x740b1c1de25031c31ff4fc9a62f554a55cdc1bad",
+      "top": true,
+      "mi": false
+    },
+    {
+      "addr": "0xcd4d8252854ac05d0f7c50f1b0718f5c51d189f2",
+      "v24": "86579.644482398949719751",
+      "pubAt": "1779659572000",
+      "t0": {
+        "addr": "0x152b9d0fdc40c096757f570a51e494bd4b943e50",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/20721.png",
+        "n": "Bitcoin",
+        "sym": "BTC.b",
+        "liq": "2.92912276",
+        "liqUsd": "148655.483936534238577848"
+      },
+      "t1": {
+        "addr": "0xb97ef9ef8734c71904d8002f8b6bc66dd9c48a6e",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3408.png",
+        "n": "USD Coin",
+        "sym": "USDC",
+        "liq": "103860.350421",
+        "liqUsd": "103889.712194253869187921"
+      },
+      "bidx": 0,
+      "liqUsd": "252545.196130788107765768",
+      "fa": "0xeb480050b016f6c6d45203d2346b68bddda23d4d",
+      "top": true,
+      "mi": false
+    },
+    {
+      "addr": "0x5520385bfcf07ec87c4c53a7d8d65595dff69fa4-0x152b9d0fdc40c096757f570a51e494bd4b943e50-0x9702230a8ea53601f5cd2dc00fdbc13d4df4a8c7",
+      "v24": "67718.525570520552049003",
+      "t0": {
+        "addr": "0x152b9d0fdc40c096757f570a51e494bd4b943e50",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/20721.png",
+        "n": "Bitcoin",
+        "sym": "BTC.b",
+        "liq": "1.65235327",
+        "liqUsd": "83845.149601356251557104"
+      },
+      "t1": {
+        "addr": "0x9702230a8ea53601f5cd2dc00fdbc13d4df4a8c7",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/825.png",
+        "n": "TetherToken",
+        "sym": "USDt",
+        "liq": "124491.533083",
+        "liqUsd": "124440.125710746295148415"
+      },
+      "bidx": 0,
+      "exid": 32812,
+      "exn": "WOOFi (Avalanche C-Chain)",
+      "liqUsd": "208285.275312102546705518",
+      "fa": "0x4c4af8dbc524681930a27b2f1af5bcc8062e6fb7",
+      "top": true,
+      "mi": false
+    },
+    {
+      "addr": "0x5520385bfcf07ec87c4c53a7d8d65595dff69fa4-0x152b9d0fdc40c096757f570a51e494bd4b943e50-0xb97ef9ef8734c71904d8002f8b6bc66dd9c48a6e",
+      "v24": "149683.617034501927137518",
+      "t0": {
+        "addr": "0x152b9d0fdc40c096757f570a51e494bd4b943e50",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/20721.png",
+        "n": "Bitcoin",
+        "sym": "BTC.b",
+        "liq": "0.87247919",
+        "liqUsd": "44269.853778963145952794"
+      },
+      "t1": {
+        "addr": "0xb97ef9ef8734c71904d8002f8b6bc66dd9c48a6e",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3408.png",
+        "n": "USD Coin",
+        "sym": "USDC",
+        "liq": "157620.234773",
+        "liqUsd": "157613.277097169198228862"
+      },
+      "bidx": 0,
+      "exid": 32812,
+      "exn": "WOOFi (Avalanche C-Chain)",
+      "liqUsd": "201883.130876132344181655",
+      "fa": "0x4c4af8dbc524681930a27b2f1af5bcc8062e6fb7",
+      "top": true,
+      "mi": false
+    },
+    {
+      "addr": "0x76eb2c0c8adabc6be513a1f3b6cc9191d017fac7",
+      "v24": "227767.054360701751449411",
+      "t0": {
+        "addr": "0x152b9d0fdc40c096757f570a51e494bd4b943e50",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/20721.png",
+        "n": "Bitcoin",
+        "sym": "BTC.b",
+        "liq": "1.85739338",
+        "liqUsd": "94265.878690257011175235"
+      },
+      "t1": {
+        "addr": "0x9702230a8ea53601f5cd2dc00fdbc13d4df4a8c7",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/825.png",
+        "n": "TetherToken",
+        "sym": "USDt",
+        "liq": "34403.885194",
+        "liqUsd": "34389.312269603676883883"
+      },
+      "bidx": 0,
+      "exid": 12461,
+      "exn": "Blackhole (CLMM)",
+      "liqUsd": "128655.190959860688059118",
+      "fa": "0x512eb749541b7cf294be882d636218c84a5e9e5f",
+      "top": true,
+      "mi": false
+    },
+    {
+      "addr": "0xd9fa522f5bc6cfa40211944f2c8da785773ad99d",
+      "v24": "78.141906548784682616",
+      "pubAt": "1682325863000",
+      "t0": {
+        "addr": "0x152b9d0fdc40c096757f570a51e494bd4b943e50",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/20721.png",
+        "n": "Bitcoin",
+        "sym": "BTC.b",
+        "liq": "0.00168556",
+        "liqUsd": "84.04359538352421862"
+      },
+      "t1": {
+        "addr": "0xb31f66aa3c1e785363f0875a1b74e27b85fd66c7",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/9462.png",
+        "n": "Wrapped AVAX",
+        "sym": "WAVAX",
+        "liq": "19358.45091781335679641",
+        "liqUsd": "114097.680490671606156635"
+      },
+      "bidx": 0,
+      "exid": 6800,
+      "exn": "LFJ v2.1 (Avalanche)",
+      "liqUsd": "114181.724086055130375255",
+      "fa": "0x8e42f2f4101563bf679975178e880fd87d3efd4e",
+      "top": true,
+      "mi": false
+    },
+    {
+      "addr": "0x2fd81391e30805cc7f2ec827013ce86dc591b806",
+      "v24": "1576.843963339361676762",
+      "pubAt": "1655902828000",
+      "t0": {
+        "addr": "0x152b9d0fdc40c096757f570a51e494bd4b943e50",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/20721.png",
+        "n": "Bitcoin",
+        "sym": "BTC.b",
+        "liq": "0.92406042",
+        "liqUsd": "46885.145377991483305131"
+      },
+      "t1": {
+        "addr": "0xb31f66aa3c1e785363f0875a1b74e27b85fd66c7",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/9462.png",
+        "n": "Wrapped AVAX",
+        "sym": "WAVAX",
+        "liq": "7943.970249832908096224",
+        "liqUsd": "46755.250629788992866631"
+      },
+      "bidx": 0,
+      "exid": 1456,
+      "exn": "LFJ (Avalanche)",
+      "liqUsd": "93640.396007780476171761",
+      "fa": "0x9ad6c38be94206ca50bb0d90783181662f0cfa10",
+      "top": true,
+      "mi": false
+    },
+    {
+      "addr": "0x5520385bfcf07ec87c4c53a7d8d65595dff69fa4-0x152b9d0fdc40c096757f570a51e494bd4b943e50-0xb31f66aa3c1e785363f0875a1b74e27b85fd66c7",
+      "v24": "33711.208321550981299419",
+      "t0": {
+        "addr": "0x152b9d0fdc40c096757f570a51e494bd4b943e50",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/20721.png",
+        "n": "Bitcoin",
+        "sym": "BTC.b",
+        "liq": "0.84450626",
+        "liqUsd": "42803.17699903820929828"
+      },
+      "t1": {
+        "addr": "0xb31f66aa3c1e785363f0875a1b74e27b85fd66c7",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/9462.png",
+        "n": "Wrapped AVAX",
+        "sym": "WAVAX",
+        "liq": "4688.778804114341316778",
+        "liqUsd": "27686.710891444100127578"
+      },
+      "bidx": 0,
+      "exid": 32812,
+      "exn": "WOOFi (Avalanche C-Chain)",
+      "liqUsd": "70489.887890482309425858",
+      "fa": "0x4c4af8dbc524681930a27b2f1af5bcc8062e6fb7",
+      "top": true,
+      "mi": false
+    },
+    {
+      "addr": "0x5520385bfcf07ec87c4c53a7d8d65595dff69fa4-0xb97ef9ef8734c71904d8002f8b6bc66dd9c48a6e-0x152b9d0fdc40c096757f570a51e494bd4b943e50",
+      "v24": "0",
+      "t0": {
+        "addr": "0x152b9d0fdc40c096757f570a51e494bd4b943e50",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/20721.png",
+        "n": "Bitcoin",
+        "sym": "BTC.b",
+        "liq": "5.80278266",
+        "liqUsd": "507277.34471897011668"
+      },
+      "t1": {
+        "addr": "0xb97ef9ef8734c71904d8002f8b6bc66dd9c48a6e",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3408.png",
+        "n": "USD Coin",
+        "sym": "USDC",
+        "liq": "175877.628706",
+        "liqUsd": "175844.41934067319571"
+      },
+      "bidx": 0,
+      "exid": 32812,
+      "exn": "WOOFi (Avalanche C-Chain)",
+      "liqUsd": "683121.76405964331239",
+      "fa": "0x4c4af8dbc524681930a27b2f1af5bcc8062e6fb7",
+      "mi": false
+    },
+    {
+      "addr": "0x55c211bbe9f63059a4a5a5e0c558c7e410412d98",
+      "v24": "173.731031320894698951",
+      "pubAt": "1724060769000",
+      "t0": {
+        "addr": "0xbc78d84ba0c46dfe32cf2895a19939c86b81a777",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/33312.png",
+        "n": "Solv BTC",
+        "sym": "SolvBTC",
+        "liq": "5.070700182350281623",
+        "liqUsd": "245951.712663045213852749"
+      },
+      "t1": {
+        "addr": "0x152b9d0fdc40c096757f570a51e494bd4b943e50",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/20721.png",
+        "n": "Bitcoin",
+        "sym": "BTC.b",
+        "liq": "0.13847035",
+        "liqUsd": "6745.698433609993620574"
+      },
+      "bidx": 0,
+      "exid": 10348,
+      "exn": "LFJ v2.2 (Avalanche)",
+      "liqUsd": "252697.411096655207473322",
+      "fa": "0xb43120c4745967fa9b93e79c149e66b0f2d6fe0c",
+      "mi": false
+    },
+    {
+      "addr": "0xb2a765cbde23b871ffdea95880c8bea979720d36",
+      "v24": "3815.816157763706202123",
+      "pubAt": "1681285806000",
+      "t0": {
+        "addr": "0x50b7545627a5162f82a992c33b87adc75187b218",
+        "lg": "https://bin.bnbstatic.com/images/web3-data/public/token/logos/0F8902BDD03E7D48CF49DC4FAC846572.png",
+        "n": "Wrapped BTC",
+        "sym": "WBTC.e",
+        "liq": "0.36695512",
+        "liqUsd": "18649.698660867915426578"
+      },
+      "t1": {
+        "addr": "0x152b9d0fdc40c096757f570a51e494bd4b943e50",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/20721.png",
+        "n": "Bitcoin",
+        "sym": "BTC.b",
+        "liq": "3.08853392",
+        "liqUsd": "156931.175457688185236229"
+      },
+      "bidx": 0,
+      "exid": 6800,
+      "exn": "LFJ v2.1 (Avalanche)",
+      "liqUsd": "175580.874118556100662806",
+      "fa": "0x8e42f2f4101563bf679975178e880fd87d3efd4e",
+      "mi": false
+    },
+    {
+      "addr": "0x5520385bfcf07ec87c4c53a7d8d65595dff69fa4-0x152b9d0fdc40c096757f570a51e494bd4b943e50-0x49d5c2bdffac6ce2bfdb6640f4f80f226bc10bab",
+      "v24": "23192.568385575500894225",
+      "t0": {
+        "addr": "0x152b9d0fdc40c096757f570a51e494bd4b943e50",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/20721.png",
+        "n": "Bitcoin",
+        "sym": "BTC.b",
+        "liq": "1.65853055",
+        "liqUsd": "84239.811224749483380114"
+      },
+      "t1": {
+        "addr": "0x49d5c2bdffac6ce2bfdb6640f4f80f226bc10bab",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/2396.png",
+        "n": "Wrapped Ether",
+        "sym": "WETH.e",
+        "liq": "52.944096148197639296",
+        "liqUsd": "80237.871164009324945374"
+      },
+      "bidx": 0,
+      "exid": 32812,
+      "exn": "WOOFi (Avalanche C-Chain)",
+      "liqUsd": "164477.682388758808325487",
+      "fa": "0x4c4af8dbc524681930a27b2f1af5bcc8062e6fb7",
+      "mi": false
+    },
+    {
+      "addr": "0x8fef4fe4970a5d6bfa7c65871a2ebfd0f42aa822",
+      "v24": "73492.780421008049767456",
+      "t0": {
+        "addr": "0x152b9d0fdc40c096757f570a51e494bd4b943e50",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/20721.png",
+        "n": "Bitcoin",
+        "sym": "BTC.b",
+        "liq": "0.44036967",
+        "liqUsd": "22356.069411869674696867"
+      },
+      "t1": {
+        "addr": "0xb31f66aa3c1e785363f0875a1b74e27b85fd66c7",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/9462.png",
+        "n": "Wrapped AVAX",
+        "sym": "WAVAX",
+        "liq": "5326.261660885741607518",
+        "liqUsd": "31353.189072481736650024"
+      },
+      "bidx": 0,
+      "exid": 12461,
+      "exn": "Blackhole (CLMM)",
+      "liqUsd": "53709.258484351411346891",
+      "fa": "0x512eb749541b7cf294be882d636218c84a5e9e5f",
+      "mi": false
+    },
+    {
+      "addr": "0x856b38bf1e2e367f747dd4d3951dda8a35f1bf60",
+      "v24": "50578.62463175393615833",
+      "pubAt": "1724060769000",
+      "t0": {
+        "addr": "0xb31f66aa3c1e785363f0875a1b74e27b85fd66c7",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/9462.png",
+        "n": "Wrapped AVAX",
+        "sym": "WAVAX",
+        "liq": "6499.073713169803337101",
+        "liqUsd": "38256.980204596817221109"
+      },
+      "t1": {
+        "addr": "0x152b9d0fdc40c096757f570a51e494bd4b943e50",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/20721.png",
+        "n": "Bitcoin",
+        "sym": "BTC.b",
+        "liq": "0.24532236",
+        "liqUsd": "12444.356425201274017066"
+      },
+      "bidx": 1,
+      "exid": 10348,
+      "exn": "LFJ v2.2 (Avalanche)",
+      "liqUsd": "50701.336629798091238175",
+      "fa": "0xb43120c4745967fa9b93e79c149e66b0f2d6fe0c",
+      "mi": false
+    },
+    {
+      "addr": "0x709a7818770470f2abc6532b28ef26151f3cfa6c",
+      "v24": "446.610446677068495391",
+      "pubAt": "1726730891000",
+      "t0": {
+        "addr": "0x0555e30da8f98308edb960aa94c0db47230d2b9c",
+        "lg": "",
+        "n": "Wrapped BTC",
+        "sym": "WBTC",
+        "liq": "0.13940901",
+        "liqUsd": "7049.831222714853159663"
+      },
+      "t1": {
+        "addr": "0x152b9d0fdc40c096757f570a51e494bd4b943e50",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/20721.png",
+        "n": "Bitcoin",
+        "sym": "BTC.b",
+        "liq": "0.85667192",
+        "liqUsd": "43294.231696613219322736"
+      },
+      "bidx": 0,
+      "exid": 10348,
+      "exn": "LFJ v2.2 (Avalanche)",
+      "liqUsd": "50344.062919328072482399",
+      "fa": "0xb43120c4745967fa9b93e79c149e66b0f2d6fe0c",
+      "mi": false
+    },
+    {
+      "addr": "0xf1d81fd12fc7e625637fe141bc3274c7270b3bc6",
+      "v24": "6120.777639079008317855",
+      "pubAt": "1776127092000",
+      "t0": {
+        "addr": "0x152b9d0fdc40c096757f570a51e494bd4b943e50",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/20721.png",
+        "n": "Bitcoin",
+        "sym": "BTC.b",
+        "liq": "0.19441444",
+        "liqUsd": "9881.015182706339473945"
+      },
+      "t1": {
+        "addr": "0xb97ef9ef8734c71904d8002f8b6bc66dd9c48a6e",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3408.png",
+        "n": "USD Coin",
+        "sym": "USDC",
+        "liq": "23166.347523",
+        "liqUsd": "23163.454156918834140463"
+      },
+      "bidx": 0,
+      "liqUsd": "33044.469339625173614407",
+      "fa": "0xae6e5c62328ade73ceefd42228528b70c8157d0d",
+      "mi": false
+    },
+    {
+      "addr": "0xd1356d360f37932059e5b89b7992692aa234eda6",
+      "v24": "9603.399422583596881105",
+      "pubAt": "1689196138000",
+      "t0": {
+        "addr": "0x152b9d0fdc40c096757f570a51e494bd4b943e50",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/20721.png",
+        "n": "Bitcoin",
+        "sym": "BTC.b",
+        "liq": "0.32276381",
+        "liqUsd": "16418.840141609099544265"
+      },
+      "t1": {
+        "addr": "0xb97ef9ef8734c71904d8002f8b6bc66dd9c48a6e",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3408.png",
+        "n": "USD Coin",
+        "sym": "USDC",
+        "liq": "10383.037841",
+        "liqUsd": "10383.498127221740255371"
+      },
+      "bidx": 0,
+      "exid": 7504,
+      "exn": "Uniswap v3 (Avalanche)",
+      "liqUsd": "26802.338268830839799635",
+      "fa": "0x740b1c1de25031c31ff4fc9a62f554a55cdc1bad",
+      "mi": false
+    },
+    {
+      "addr": "0x16396b65d5e0794c44447396f94665d3b9f576a0",
+      "v24": "0",
+      "pubAt": "1681285806000",
+      "t0": {
+        "addr": "0x49d5c2bdffac6ce2bfdb6640f4f80f226bc10bab",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/2396.png",
+        "n": "Wrapped Ether",
+        "sym": "WETH.e",
+        "liq": "0.195491721062247471",
+        "liqUsd": "485.109262712367281016"
+      },
+      "t1": {
+        "addr": "0x152b9d0fdc40c096757f570a51e494bd4b943e50",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/20721.png",
+        "n": "Bitcoin",
+        "sym": "BTC.b",
+        "liq": "0.18589303",
+        "liqUsd": "14633.010283077470863062"
+      },
+      "bidx": 0,
+      "exid": 6800,
+      "exn": "LFJ v2.1 (Avalanche)",
+      "liqUsd": "15118.119545789838144077",
+      "fa": "0x8e42f2f4101563bf679975178e880fd87d3efd4e",
+      "mi": false
+    }
+  ],
+  "status": {
+    "timestamp": "2026-12-09T16:42:00.796Z",
+    "error_code": "0",
+    "error_message": "",
+    "elapsed": 270,
+    "credit_count": 1
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "data": [
+    {
+      "addr": "0x805af256903bfe271255242c3eec2a6dc6eb319d",
+      "v24": "0",
+      "pubAt": "1726233499000",
+      "t0": {
+        "addr": "0xcc0966d8418d412c599a6421b760a847eb169a8c",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/33310.png",
+        "n": "xSolvBTC",
+        "sym": "xSolvBTC",
+        "liq": "0.010223454097718579",
+        "liqUsd": "0"
+      },
+      "t1": {
+        "addr": "0xbc78d84ba0c46dfe32cf2895a19939c86b81a777",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/33312.png",
+        "n": "Solv BTC",
+        "sym": "SolvBTC",
+        "liq": "0.003908666189749425",
+        "liqUsd": "313.412510442232410329"
+      },
+      "bidx": 0,
+      "exid": 10348,
+      "exn": "LFJ v2.2 (Avalanche)",
+      "liqUsd": "313.412510442232410329",
+      "fa": "0xb43120c4745967fa9b93e79c149e66b0f2d6fe0c",
+      "mi": false
+    }
+  ],
+  "status": {
+    "timestamp": "2026-12-09T16:42:06.244Z",
+    "error_code": "0",
+    "error_message": "",
+    "elapsed": 200,
+    "credit_count": 1
+  }
+}

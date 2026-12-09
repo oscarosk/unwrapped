@@ -1,0 +1,302 @@
+{
+  "data": [
+    {
+      "addr": "0x61af05d6abd922cbd50b9de12332dfab34202097511797ab2a7d771e193ad163",
+      "pubAt": "1793202011000",
+      "t0": {
+        "addr": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3408.png",
+        "n": "USD Coin",
+        "sym": "USDC",
+        "liq": "2.047003",
+        "liqUsd": "2.046641583452670249"
+      },
+      "t1": {
+        "addr": "0xb0f70c0bd6fd87dbeb7c10dc692a2a6106817072",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/20721.png",
+        "n": "Bitcoin",
+        "sym": "BTC.b",
+        "liq": "0.00002882",
+        "liqUsd": "0"
+      },
+      "bidx": 1,
+      "exid": 11955,
+      "exn": "Uniswap v4 (Ethereum)",
+      "liqUsd": "2.046641583452670249",
+      "fa": "0x000000000004444c5dc75cb358380d2e3de08a90",
+      "top": true,
+      "mi": false
+    },
+    {
+      "addr": "0x9c25d738109ff9ad10516f5f97ef24b9af51a9aa3db4b3b5728edf18a2d3f11c",
+      "v24": "209800.105890405987869876",
+      "pubAt": "1769083643000",
+      "t0": {
+        "addr": "0xb0f70c0bd6fd87dbeb7c10dc692a2a6106817072",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/20721.png",
+        "n": "Bitcoin",
+        "sym": "BTC.b",
+        "liq": "88.40198831",
+        "liqUsd": "4368971.86471236162663395"
+      },
+      "t1": {
+        "addr": "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/32994.png",
+        "n": "Coinbase Wrapped BTC",
+        "sym": "cbBTC",
+        "liq": "11.86429087",
+        "liqUsd": "586575.611069433432619548"
+      },
+      "bidx": 0,
+      "exid": 11955,
+      "exn": "Uniswap v4 (Ethereum)",
+      "liqUsd": "4955547.475781795059253498",
+      "fa": "0x000000000004444c5dc75cb358380d2e3de08a90",
+      "mi": false
+    },
+    {
+      "addr": "0xde526738c5934f5494f717b7029a1eccb6f60e40c871b66a7db1138457d50a85",
+      "v24": "0",
+      "pubAt": "1794923255000",
+      "t0": {
+        "addr": "0x73e0c0d45e048d25fc26fa3159b0aa04bfa4db98",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/33513.png",
+        "n": "Kraken Wrapped Bitcoin",
+        "sym": "kBTC",
+        "liq": "0.93483853",
+        "liqUsd": "58665.453166304502416123"
+      },
+      "t1": {
+        "addr": "0xb0f70c0bd6fd87dbeb7c10dc692a2a6106817072",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/20721.png",
+        "n": "Bitcoin",
+        "sym": "BTC.b",
+        "liq": "0.06879575",
+        "liqUsd": "4319.02579569270990051"
+      },
+      "bidx": 0,
+      "exid": 11955,
+      "exn": "Uniswap v4 (Ethereum)",
+      "liqUsd": "62984.478961997212316633",
+      "fa": "0x000000000004444c5dc75cb358380d2e3de08a90",
+      "mi": false
+    },
+    {
+      "addr": "0x627bfda0f23d0aad057e59224c9149d6b42848fa7c455f5addffc682b34cc453",
+      "v24": "0",
+      "pubAt": "1769083511000",
+      "t0": {
+        "addr": "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3717.png",
+        "n": "Wrapped BTC",
+        "sym": "WBTC",
+        "liq": "0.0573712",
+        "liqUsd": "3648.49917992667920232"
+      },
+      "t1": {
+        "addr": "0xb0f70c0bd6fd87dbeb7c10dc692a2a6106817072",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/20721.png",
+        "n": "Bitcoin",
+        "sym": "BTC.b",
+        "liq": "0.06126777",
+        "liqUsd": "3894.839118626482438665"
+      },
+      "bidx": 1,
+      "exid": 11955,
+      "exn": "Uniswap v4 (Ethereum)",
+      "liqUsd": "7543.338298553161640985",
+      "fa": "0x000000000004444c5dc75cb358380d2e3de08a90",
+      "mi": false
+    },
+    {
+      "addr": "0x8f0d01376b66cf6d99d8992eb47866f7cdb51748a4b71ae78193af024e1b6a11",
+      "v24": "0",
+      "pubAt": "1795223831000",
+      "t0": {
+        "addr": "0x8660937b811cd410789c4ef62e6a34637265ab8b",
+        "n": "usdt",
+        "sym": "USDT",
+        "liq": "4999.999999999971230842",
+        "liqUsd": "4994.993341417568083376"
+      },
+      "t1": {
+        "addr": "0xb0f70c0bd6fd87dbeb7c10dc692a2a6106817072",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/20721.png",
+        "n": "Bitcoin",
+        "sym": "BTC.b",
+        "liq": "0",
+        "liqUsd": "0"
+      },
+      "bidx": 0,
+      "exid": 11955,
+      "exn": "Uniswap v4 (Ethereum)",
+      "liqUsd": "4994.993341417568083376",
+      "fa": "0x000000000004444c5dc75cb358380d2e3de08a90",
+      "mi": false
+    },
+    {
+      "addr": "0xd516272b00e136d5991e81c7322f43ca75c2db4b9706deda24731fd942f103f0",
+      "pubAt": "1784093231000",
+      "t0": {
+        "addr": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3408.png",
+        "n": "USD Coin",
+        "sym": "USDC",
+        "liq": "49.85971",
+        "liqUsd": "49.851645247249903375"
+      },
+      "t1": {
+        "addr": "0xb0f70c0bd6fd87dbeb7c10dc692a2a6106817072",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/20721.png",
+        "n": "Bitcoin",
+        "sym": "BTC.b",
+        "liq": "0.00076707",
+        "liqUsd": "0"
+      },
+      "bidx": 1,
+      "exid": 11955,
+      "exn": "Uniswap v4 (Ethereum)",
+      "liqUsd": "49.851645247249903375",
+      "fa": "0x000000000004444c5dc75cb358380d2e3de08a90",
+      "mi": false
+    },
+    {
+      "addr": "0xe01aa62bca87d717956e7fa65971d9d16bd093e042c568425e5782fcf43076a6",
+      "pubAt": "1784093711000",
+      "t0": {
+        "addr": "0xb0f70c0bd6fd87dbeb7c10dc692a2a6106817072",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/20721.png",
+        "n": "Bitcoin",
+        "sym": "BTC.b",
+        "liq": "0.00046239",
+        "liqUsd": "0"
+      },
+      "t1": {
+        "addr": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/825.png",
+        "n": "Tether USD",
+        "sym": "USDT",
+        "liq": "29.590233",
+        "liqUsd": "29.566604824423654308"
+      },
+      "bidx": 0,
+      "exid": 11955,
+      "exn": "Uniswap v4 (Ethereum)",
+      "liqUsd": "29.566604824423654308",
+      "fa": "0x000000000004444c5dc75cb358380d2e3de08a90",
+      "mi": false
+    },
+    {
+      "addr": "0xb78af33f29cee29403657bdb56cbccbc1c67769b-0x2260fac5e5542a773aa44fbcfedf7c193bc2c599-0xb0f70c0bd6fd87dbeb7c10dc692a2a6106817072",
+      "v24": "0",
+      "t0": {
+        "addr": "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3717.png",
+        "n": "Wrapped BTC",
+        "sym": "WBTC",
+        "liq": "0.0000301",
+        "liqUsd": "1.432983636408408525"
+      },
+      "t1": {
+        "addr": "0xb0f70c0bd6fd87dbeb7c10dc692a2a6106817072",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/20721.png",
+        "n": "Bitcoin",
+        "sym": "BTC.b",
+        "liq": "0.00003015",
+        "liqUsd": "0"
+      },
+      "bidx": 1,
+      "exid": 1063,
+      "exn": "Curve (Ethereum)",
+      "liqUsd": "1.432983636408408525",
+      "fa": "0xe64608e223433e8a03a1daaefd8cb638c14b552c",
+      "mi": false
+    },
+    {
+      "addr": "0x3124a8526ed3e0513158ac6182725bab1f766033-0x8236a87084f8b84306f72007f36f2618a5634494-0xb0f70c0bd6fd87dbeb7c10dc692a2a6106817072",
+      "v24": "0",
+      "t0": {
+        "addr": "0x8236a87084f8b84306f72007f36f2618a5634494",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/33652.png",
+        "n": "Lombard Staked Bitcoin",
+        "sym": "LBTC",
+        "liq": "0.00001995",
+        "liqUsd": "1.418899406063594092"
+      },
+      "t1": {
+        "addr": "0xb0f70c0bd6fd87dbeb7c10dc692a2a6106817072",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/20721.png",
+        "n": "Bitcoin",
+        "sym": "BTC.b",
+        "liq": "0.00002",
+        "liqUsd": "0"
+      },
+      "bidx": 0,
+      "exid": 1063,
+      "exn": "Curve (Ethereum)",
+      "liqUsd": "1.418899406063594092",
+      "fa": "0xe64608e223433e8a03a1daaefd8cb638c14b552c",
+      "mi": false
+    },
+    {
+      "addr": "0xa7741d3d29a4391a7ca671d00e444342b6a8ad5a-0xb0f70c0bd6fd87dbeb7c10dc692a2a6106817072-0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
+      "v24": "0",
+      "t0": {
+        "addr": "0xb0f70c0bd6fd87dbeb7c10dc692a2a6106817072",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/20721.png",
+        "n": "Bitcoin",
+        "sym": "BTC.b",
+        "liq": "0.00003144",
+        "liqUsd": "0"
+      },
+      "t1": {
+        "addr": "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/32994.png",
+        "n": "Coinbase Wrapped BTC",
+        "sym": "cbBTC",
+        "liq": "0.00001069",
+        "liqUsd": "0.552086441816596988"
+      },
+      "bidx": 0,
+      "exid": 1063,
+      "exn": "Curve (Ethereum)",
+      "liqUsd": "0.552086441816596988",
+      "fa": "0xe64608e223433e8a03a1daaefd8cb638c14b552c",
+      "mi": false
+    },
+    {
+      "addr": "0x50bbc3697f49e6daef7816c4913a267c573944ab",
+      "v24": "0",
+      "pubAt": "1780989599000",
+      "t0": {
+        "addr": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3408.png",
+        "n": "USD Coin",
+        "sym": "USDC",
+        "liq": "0.000001",
+        "liqUsd": "0.000000999740541369"
+      },
+      "t1": {
+        "addr": "0xb0f70c0bd6fd87dbeb7c10dc692a2a6106817072",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/20721.png",
+        "n": "Bitcoin",
+        "sym": "BTC.b",
+        "liq": "0.00000009",
+        "liqUsd": "0.000000999740541369"
+      },
+      "bidx": 1,
+      "exid": 1348,
+      "exn": "Uniswap v3 (Ethereum)",
+      "liqUsd": "0.000001999481082737",
+      "fa": "0x1f98431c8ad98523631ae4a59f267346ea31f984",
+      "mi": false
+    }
+  ],
+  "status": {
+    "timestamp": "2026-12-09T16:42:00.077Z",
+    "error_code": "0",
+    "error_message": "",
+    "elapsed": 214,
+    "credit_count": 1
+  }
+}

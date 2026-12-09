@@ -1,0 +1,526 @@
+{
+  "data": [
+    {
+      "addr": "0x7a6131110b82dacbb5872c7d352bfe071ea6a17c",
+      "v24": "83.979723436582903737",
+      "pubAt": "1612876593000",
+      "t0": {
+        "addr": "0x408d4cd0adb7cebd1f1a1c33a0ba2098e1295bab",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3717.png",
+        "n": "Wrapped BTC",
+        "sym": "WBTC",
+        "liq": "0.03072722",
+        "liqUsd": "2113.706047555032910028"
+      },
+      "t1": {
+        "addr": "0xb31f66aa3c1e785363f0875a1b74e27b85fd66c7",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/9462.png",
+        "n": "Wrapped AVAX",
+        "sym": "WAVAX",
+        "liq": "358.391328242053100812",
+        "liqUsd": "2112.339434286104467302"
+      },
+      "bidx": 0,
+      "exid": 1340,
+      "exn": "Pangolin",
+      "liqUsd": "4226.045481841137377329",
+      "fa": "0xefa94de7a4656d787667c749f7e1223d71e9fd88",
+      "top": true,
+      "mi": false
+    },
+    {
+      "addr": "0x11f793f10b4c50c20a7efaf82ea6d8d0aa6beb5e",
+      "v24": "163.577745379274058442",
+      "pubAt": "1616825261000",
+      "t0": {
+        "addr": "0x408d4cd0adb7cebd1f1a1c33a0ba2098e1295bab",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3717.png",
+        "n": "Wrapped BTC",
+        "sym": "WBTC",
+        "liq": "0.17430462",
+        "liqUsd": "11552.320069462255237118"
+      },
+      "t1": {
+        "addr": "0xba7deebbfc5fa1100fb055a87773e1e99cd3507a",
+        "lg": "",
+        "n": "Dai Stablecoin",
+        "sym": "DAI",
+        "liq": "10055.214871064881038845",
+        "liqUsd": "11524.813693170085276385"
+      },
+      "bidx": 0,
+      "liqUsd": "23077.133762632340513502",
+      "fa": "0xc7e37a28bb17edb59e99d5485dc8c51bc87ae699",
+      "mi": false
+    },
+    {
+      "addr": "0xf372ceae6b2f4a2c4a6c0550044a7eab914405ea",
+      "v24": "213.014993347371506573",
+      "pubAt": "1612891350000",
+      "t0": {
+        "addr": "0x408d4cd0adb7cebd1f1a1c33a0ba2098e1295bab",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3717.png",
+        "n": "Wrapped BTC",
+        "sym": "WBTC",
+        "liq": "0.02522158",
+        "liqUsd": "1733.15011687898178654"
+      },
+      "t1": {
+        "addr": "0x60781c2586d68229fde47564546784ab3faca982",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/8422.png",
+        "n": "Pangolin",
+        "sym": "PNG",
+        "liq": "91817.523411248341816093",
+        "liqUsd": "1733.370999493439732031"
+      },
+      "bidx": 0,
+      "exid": 1340,
+      "exn": "Pangolin",
+      "liqUsd": "3466.521116372421518571",
+      "fa": "0xefa94de7a4656d787667c749f7e1223d71e9fd88",
+      "mi": false
+    },
+    {
+      "addr": "0xb3ec35716877c27fe677fc2f8b2bdf9c0a72bf61",
+      "v24": "0",
+      "pubAt": "1616824159000",
+      "t0": {
+        "addr": "0x408d4cd0adb7cebd1f1a1c33a0ba2098e1295bab",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3717.png",
+        "n": "Wrapped BTC",
+        "sym": "WBTC",
+        "liq": "0.00185287",
+        "liqUsd": "122.610613440488966216"
+      },
+      "t1": {
+        "addr": "0xf20d962a6c8f70c731bd838a3a388d7d48fa6e15",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/1027.png",
+        "n": "Ether",
+        "sym": "ETH",
+        "liq": "0.078554331068267193",
+        "liqUsd": "0"
+      },
+      "bidx": 0,
+      "liqUsd": "122.610613440488966216",
+      "fa": "0xc7e37a28bb17edb59e99d5485dc8c51bc87ae699",
+      "mi": false
+    },
+    {
+      "addr": "0x2036b7453814dc785ab76486f2aa4d3bcdb33a04",
+      "v24": "0",
+      "pubAt": "1617196756000",
+      "t0": {
+        "addr": "0x408d4cd0adb7cebd1f1a1c33a0ba2098e1295bab",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3717.png",
+        "n": "Wrapped BTC",
+        "sym": "WBTC",
+        "liq": "0.00106104",
+        "liqUsd": "70.281762448062901243"
+      },
+      "t1": {
+        "addr": "0x9a928d7dcd8d7e5cb6860b7768ec2d87b8934267",
+        "lg": "",
+        "n": "BambooToken v2",
+        "sym": "BAMBOO-V2",
+        "liq": "11706846.657659221455852471",
+        "liqUsd": "0"
+      },
+      "bidx": 0,
+      "liqUsd": "70.281762448062901243",
+      "fa": "0xc7e37a28bb17edb59e99d5485dc8c51bc87ae699",
+      "mi": false
+    },
+    {
+      "addr": "0x8ad91c059dd4ad6879e1349dc3f0e3645a412667",
+      "v24": "0",
+      "pubAt": "1619813672000",
+      "t0": {
+        "addr": "0x408d4cd0adb7cebd1f1a1c33a0ba2098e1295bab",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3717.png",
+        "n": "Wrapped BTC",
+        "sym": "WBTC",
+        "liq": "0.00027715",
+        "liqUsd": "0"
+      },
+      "t1": {
+        "addr": "0xa1144a6a1304bd9cbb16c800f7a867508726566e",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/6943.png",
+        "n": "Baguette",
+        "sym": "BAG",
+        "liq": "1682152.611161182769661851",
+        "liqUsd": "18.661668864905858782"
+      },
+      "bidx": 0,
+      "liqUsd": "18.661668864905858782",
+      "fa": "0x3587b8c0136c2c3605a9e5b03ab54da3e4044b50",
+      "mi": false
+    },
+    {
+      "addr": "0xb56770816d23dffc93deec1db313159f2a40a029",
+      "v24": "0",
+      "pubAt": "1619794815000",
+      "t0": {
+        "addr": "0x408d4cd0adb7cebd1f1a1c33a0ba2098e1295bab",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3717.png",
+        "n": "Wrapped BTC",
+        "sym": "WBTC",
+        "liq": "0.00024586",
+        "liqUsd": "0"
+      },
+      "t1": {
+        "addr": "0xb31f66aa3c1e785363f0875a1b74e27b85fd66c7",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/9462.png",
+        "n": "Wrapped AVAX",
+        "sym": "WAVAX",
+        "liq": "2.900661108365683364",
+        "liqUsd": "16.308943063602847242"
+      },
+      "bidx": 0,
+      "liqUsd": "16.308943063602847242",
+      "fa": "0x3587b8c0136c2c3605a9e5b03ab54da3e4044b50",
+      "mi": false
+    },
+    {
+      "addr": "0xcc71de5254471a8669cde5443ec960e2519adf0d",
+      "v24": "0",
+      "pubAt": "1627395084000",
+      "t0": {
+        "addr": "0x408d4cd0adb7cebd1f1a1c33a0ba2098e1295bab",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3717.png",
+        "n": "Wrapped BTC",
+        "sym": "WBTC",
+        "liq": "0.00014785",
+        "liqUsd": "0"
+      },
+      "t1": {
+        "addr": "0xde3a24028580884448a5397872046a019649b084",
+        "lg": "",
+        "n": "Tether USD",
+        "sym": "USDT",
+        "liq": "9.564959",
+        "liqUsd": "9.876118050821626906"
+      },
+      "bidx": 0,
+      "exid": 1456,
+      "exn": "LFJ (Avalanche)",
+      "liqUsd": "9.876118050821626906",
+      "fa": "0x9ad6c38be94206ca50bb0d90783181662f0cfa10",
+      "mi": false
+    },
+    {
+      "addr": "0xc66670dc7a9ac15d6bf36cb08e2aff41e4b8657e",
+      "v24": "0",
+      "pubAt": "1616822970000",
+      "t0": {
+        "addr": "0x408d4cd0adb7cebd1f1a1c33a0ba2098e1295bab",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3717.png",
+        "n": "Wrapped BTC",
+        "sym": "WBTC",
+        "liq": "0.00013583",
+        "liqUsd": "8.874329170006568571"
+      },
+      "t1": {
+        "addr": "0xef4988cbe89316fa12650dcc036be2b242895306",
+        "lg": "",
+        "n": "BambooToken",
+        "sym": "BAMBOO",
+        "liq": "2885.420897166654708132",
+        "liqUsd": "0"
+      },
+      "bidx": 0,
+      "liqUsd": "8.874329170006568571",
+      "fa": "0xc7e37a28bb17edb59e99d5485dc8c51bc87ae699",
+      "mi": false
+    },
+    {
+      "addr": "0x9cfb46d0b92ac83aaa9ed0913f3f01cdbe22176d",
+      "v24": "0",
+      "pubAt": "1619118264000",
+      "t0": {
+        "addr": "0x408d4cd0adb7cebd1f1a1c33a0ba2098e1295bab",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3717.png",
+        "n": "Wrapped BTC",
+        "sym": "WBTC",
+        "liq": "0.00007354",
+        "liqUsd": "0"
+      },
+      "t1": {
+        "addr": "0xb31f66aa3c1e785363f0875a1b74e27b85fd66c7",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/9462.png",
+        "n": "Wrapped AVAX",
+        "sym": "WAVAX",
+        "liq": "0.872704998957251739",
+        "liqUsd": "4.947346891543153171"
+      },
+      "bidx": 0,
+      "liqUsd": "4.947346891543153171",
+      "fa": "0xe0c1bb6df4851feeedc3e14bd509feaf428f7655",
+      "mi": false
+    },
+    {
+      "addr": "0x5bae3110066890d0bdb9837c14c2461168a3407e",
+      "v24": "0",
+      "pubAt": "1616115632000",
+      "t0": {
+        "addr": "0x408d4cd0adb7cebd1f1a1c33a0ba2098e1295bab",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3717.png",
+        "n": "Wrapped BTC",
+        "sym": "WBTC",
+        "liq": "0.00002786",
+        "liqUsd": "0"
+      },
+      "t1": {
+        "addr": "0xe1c8f3d529bea8e3fa1fac5b416335a2f998ee1c",
+        "lg": "",
+        "n": "Elk",
+        "sym": "ELK",
+        "liq": "49.502661826382208454",
+        "liqUsd": "1.902669494475176018"
+      },
+      "bidx": 0,
+      "exid": 1513,
+      "exn": "Elk Finance (Avalanche)",
+      "liqUsd": "1.902669494475176018",
+      "fa": "0x091d35d7f63487909c863001ddca481c6de47091",
+      "mi": false
+    },
+    {
+      "addr": "0xe98d0f9ede480b7f027b9406c9f24eaa194ad717",
+      "pubAt": "1616824506000",
+      "t0": {
+        "addr": "0x408d4cd0adb7cebd1f1a1c33a0ba2098e1295bab",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3717.png",
+        "n": "Wrapped BTC",
+        "sym": "WBTC",
+        "liq": "0.00002531",
+        "liqUsd": "0"
+      },
+      "t1": {
+        "addr": "0xb31f66aa3c1e785363f0875a1b74e27b85fd66c7",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/9462.png",
+        "n": "Wrapped AVAX",
+        "sym": "WAVAX",
+        "liq": "0.314118130163711149",
+        "liqUsd": "1.680957833938426781"
+      },
+      "bidx": 0,
+      "liqUsd": "1.680957833938426781",
+      "fa": "0xc7e37a28bb17edb59e99d5485dc8c51bc87ae699",
+      "mi": false
+    },
+    {
+      "addr": "0x288ffb87fc69dc652f9b564faf05db7468013544",
+      "pubAt": "1616116232000",
+      "t0": {
+        "addr": "0x408d4cd0adb7cebd1f1a1c33a0ba2098e1295bab",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3717.png",
+        "n": "Wrapped BTC",
+        "sym": "WBTC",
+        "liq": "0.00001924",
+        "liqUsd": "0"
+      },
+      "t1": {
+        "addr": "0xb31f66aa3c1e785363f0875a1b74e27b85fd66c7",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/9462.png",
+        "n": "Wrapped AVAX",
+        "sym": "WAVAX",
+        "liq": "0.234944284654438131",
+        "liqUsd": "1.277240567403901652"
+      },
+      "bidx": 0,
+      "exid": 1513,
+      "exn": "Elk Finance (Avalanche)",
+      "liqUsd": "1.277240567403901652",
+      "fa": "0x091d35d7f63487909c863001ddca481c6de47091",
+      "mi": false
+    },
+    {
+      "addr": "0xbeb0b5fbd99b8e7498a4063cb419646922f6eef8",
+      "pubAt": "1625029156000",
+      "t0": {
+        "addr": "0x408d4cd0adb7cebd1f1a1c33a0ba2098e1295bab",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3717.png",
+        "n": "Wrapped BTC",
+        "sym": "WBTC",
+        "liq": "0.00001426",
+        "liqUsd": "0"
+      },
+      "t1": {
+        "addr": "0xb31f66aa3c1e785363f0875a1b74e27b85fd66c7",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/9462.png",
+        "n": "Wrapped AVAX",
+        "sym": "WAVAX",
+        "liq": "0.127894128642984931",
+        "liqUsd": "0.844176885733240901"
+      },
+      "bidx": 0,
+      "exid": 1456,
+      "exn": "LFJ (Avalanche)",
+      "liqUsd": "0.844176885733240901",
+      "fa": "0x9ad6c38be94206ca50bb0d90783181662f0cfa10",
+      "mi": false
+    },
+    {
+      "addr": "0xae0ffc93315a5215047ded27880ac50a537e0a2e",
+      "pubAt": "1615852679000",
+      "t0": {
+        "addr": "0x408d4cd0adb7cebd1f1a1c33a0ba2098e1295bab",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3717.png",
+        "n": "Wrapped BTC",
+        "sym": "WBTC",
+        "liq": "0.00000487",
+        "liqUsd": "0"
+      },
+      "t1": {
+        "addr": "0xb31f66aa3c1e785363f0875a1b74e27b85fd66c7",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/9462.png",
+        "n": "Wrapped AVAX",
+        "sym": "WAVAX",
+        "liq": "0.050279234000608289",
+        "liqUsd": "0.524531021907136906"
+      },
+      "bidx": 0,
+      "exid": 1631,
+      "exn": "SushiSwap (Avalanche)",
+      "liqUsd": "0.524531021907136906",
+      "fa": "0xc35dadb65012ec5796536bd9864ed8773abc74c4",
+      "mi": false
+    },
+    {
+      "addr": "0x874dce6eafe72e4cd2b4a091771b500e909b0cb1",
+      "v24": "0",
+      "pubAt": "1614032324000",
+      "t0": {
+        "addr": "0x408d4cd0adb7cebd1f1a1c33a0ba2098e1295bab",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3717.png",
+        "n": "Wrapped BTC",
+        "sym": "WBTC",
+        "liq": "0.00000389",
+        "liqUsd": "0"
+      },
+      "t1": {
+        "addr": "0xba7deebbfc5fa1100fb055a87773e1e99cd3507a",
+        "lg": "",
+        "n": "Dai Stablecoin",
+        "sym": "DAI",
+        "liq": "0.264033765655236391",
+        "liqUsd": "0.28102950936943246"
+      },
+      "bidx": 0,
+      "liqUsd": "0.28102950936943246",
+      "fa": "0xf2abd8fafb2f1afe2465f243ef2093cd0e3cbabf",
+      "mi": false
+    },
+    {
+      "addr": "0xf546e87951169e96ff8c3f839b4895d96187169c",
+      "v24": "0",
+      "pubAt": "1616297476000",
+      "t0": {
+        "addr": "0x1f1fe1ef06ab30a791d6357fdf0a7361b39b1537",
+        "lg": "",
+        "n": "sled.finance",
+        "sym": "SFI",
+        "liq": "220.259200681",
+        "liqUsd": "0"
+      },
+      "t1": {
+        "addr": "0x408d4cd0adb7cebd1f1a1c33a0ba2098e1295bab",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3717.png",
+        "n": "Wrapped BTC",
+        "sym": "WBTC",
+        "liq": "0.0000006",
+        "liqUsd": "0.066454997124805866"
+      },
+      "bidx": 0,
+      "exid": 1340,
+      "exn": "Pangolin",
+      "liqUsd": "0.066454997124805866",
+      "fa": "0xefa94de7a4656d787667c749f7e1223d71e9fd88",
+      "mi": false
+    },
+    {
+      "addr": "0xeb3e3008658b80d398c10718158736f530de0e00",
+      "v24": "0",
+      "pubAt": "1616866432000",
+      "t0": {
+        "addr": "0x408d4cd0adb7cebd1f1a1c33a0ba2098e1295bab",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3717.png",
+        "n": "Wrapped BTC",
+        "sym": "WBTC",
+        "liq": "0.00000054",
+        "liqUsd": "0.039790168223210647"
+      },
+      "t1": {
+        "addr": "0x60781c2586d68229fde47564546784ab3faca982",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/8422.png",
+        "n": "Pangolin",
+        "sym": "PNG",
+        "liq": "1.842746965554807468",
+        "liqUsd": "0"
+      },
+      "bidx": 0,
+      "liqUsd": "0.039790168223210647",
+      "fa": "0xc7e37a28bb17edb59e99d5485dc8c51bc87ae699",
+      "mi": false
+    },
+    {
+      "addr": "0x2545b379dcbb673e36c612cfdb8d6f1d61480bca",
+      "v24": "0",
+      "pubAt": "1616825110000",
+      "t0": {
+        "addr": "0x408d4cd0adb7cebd1f1a1c33a0ba2098e1295bab",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3717.png",
+        "n": "Wrapped BTC",
+        "sym": "WBTC",
+        "liq": "0.0000004",
+        "liqUsd": "0"
+      },
+      "t1": {
+        "addr": "0xde3a24028580884448a5397872046a019649b084",
+        "lg": "",
+        "n": "Tether USD",
+        "sym": "USDT",
+        "liq": "0.031316",
+        "liqUsd": "0.032851792463023676"
+      },
+      "bidx": 0,
+      "liqUsd": "0.032851792463023676",
+      "fa": "0xc7e37a28bb17edb59e99d5485dc8c51bc87ae699",
+      "mi": false
+    },
+    {
+      "addr": "0xd98f4bc18f7c837418ca1b92b60f081ec6683846",
+      "v24": "0",
+      "pubAt": "1621105537000",
+      "t0": {
+        "addr": "0x408d4cd0adb7cebd1f1a1c33a0ba2098e1295bab",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3717.png",
+        "n": "Wrapped BTC",
+        "sym": "WBTC",
+        "liq": "0.0000004",
+        "liqUsd": "0"
+      },
+      "t1": {
+        "addr": "0xde3a24028580884448a5397872046a019649b084",
+        "lg": "",
+        "n": "Tether USD",
+        "sym": "USDT",
+        "liq": "0.027045",
+        "liqUsd": "0.028889462134926198"
+      },
+      "bidx": 0,
+      "exid": 1340,
+      "exn": "Pangolin",
+      "liqUsd": "0.028889462134926198",
+      "fa": "0xefa94de7a4656d787667c749f7e1223d71e9fd88",
+      "mi": false
+    }
+  ],
+  "status": {
+    "timestamp": "2026-12-09T16:41:01.230Z",
+    "error_code": "0",
+    "error_message": "",
+    "elapsed": 233,
+    "credit_count": 1
+  }
+}

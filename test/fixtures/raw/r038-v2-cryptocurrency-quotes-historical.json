@@ -1,0 +1,8 @@
+{
+  "status": {
+    "error_code": 1006,
+    "error_message": "Not captured in replay",
+    "credit_count": 0
+  },
+  "data": null
+}

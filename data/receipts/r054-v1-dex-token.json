@@ -1,0 +1,243 @@
+{
+  "data": {
+    "n": "BTCB Token",
+    "sym": "BTCB",
+    "addr": "0x7130d2a12b9bcbfae4f2634d864a1ee1ce3ead9c",
+    "plt": "BNB Smart Chain (BEP20)",
+    "pdex": "BSC",
+    "pcid": 1839,
+    "pid": 14,
+    "dec": 18,
+    "crt": "0xf07c30e4cd6cfff525791b4b601bd345bded7f47",
+    "own": "0xf68a4b64162906eff0ff6ae34e2bb1cd42fef62d",
+    "web": "https://bitcoin.org/en/",
+    "tw": "",
+    "tg": "",
+    "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/4023.png",
+    "pubAt": "1599043687000",
+    "mcap": "3314599941.386635324665757439",
+    "ts": "65300.969964784133902393",
+    "liqUsd": "30091674.249893341689229667",
+    "hld": "0",
+    "p": "50758.81634184225753818205701263782",
+    "ph24h": "51311.160468844250890321004120658019469177",
+    "pl24h": "40313.647043583222900375704316416078223732",
+    "pt": "1796834453000",
+    "fpt": "1740155523000",
+    "fpct": "1599754351000",
+    "sts": [
+      {
+        "tp": "5m",
+        "vu": "47183.813519941457789282",
+        "txs": "203",
+        "nb": "103",
+        "ns": "100",
+        "bvu": "23732.228233619236658277",
+        "svu": "23451.585286322221131005",
+        "but": "85",
+        "sut": "84",
+        "pc": 0.002,
+        "ut": "142"
+      },
+      {
+        "tp": "1h",
+        "vu": "1657434.319757107408668245",
+        "txs": "4116",
+        "nb": "2081",
+        "ns": "2035",
+        "bvu": "939949.208671582322130959",
+        "svu": "717485.111085525086537287",
+        "but": "874",
+        "sut": "895",
+        "pc": 0.0012,
+        "ut": "1769"
+      },
+      {
+        "tp": "4h",
+        "vu": "9445327.725387575831388876",
+        "txs": "26033",
+        "nb": "12315",
+        "ns": "13718",
+        "bvu": "5028920.532716401875780695",
+        "svu": "4416407.192671173955608181",
+        "but": "4084",
+        "sut": "4119",
+        "pc": 0.0294,
+        "ut": "6094"
+      },
+      {
+        "tp": "24h",
+        "vu": "33810610.415305574311498373",
+        "txs": "84119",
+        "nb": "40089",
+        "ns": "44030",
+        "bvu": "18310544.875653687378486082",
+        "svu": "15500065.539651886933012292",
+        "but": "9117",
+        "sut": "8165",
+        "pc": 0.0925,
+        "ut": "13088"
+      },
+      {
+        "tp": "1m",
+        "vu": "7482.379985006355694103",
+        "txs": "29",
+        "nb": "16",
+        "ns": "13",
+        "bvu": "6535.052392376723215036",
+        "svu": "947.327592629632479068",
+        "but": "15",
+        "sut": "12",
+        "pc": 0.0006,
+        "ut": "26"
+      }
+    ],
+    "pls": [
+      {
+        "addr": "0x6bbc40579ad1bbd243895ca0acb086bb6300d636",
+        "v24": "15774195.38853108464452884",
+        "pubAt": "1681855575000",
+        "t0": {
+          "addr": "0x7130d2a12b9bcbfae4f2634d864a1ee1ce3ead9c",
+          "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/4023.png",
+          "n": "BTCB Token",
+          "sym": "BTCB",
+          "liq": "123.018176070027697633",
+          "liqUsd": "6240043.004946466911206796"
+        },
+        "t1": {
+          "addr": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+          "lg": "https://dex-static.sintral.io/token-logo/14/0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c/1766048587507.png",
+          "n": "Wrapped BNB",
+          "sym": "WBNB",
+          "liq": "17872.36201578809016108",
+          "liqUsd": "8286223.943942555272932387"
+        },
+        "bidx": 0,
+        "exid": 6706,
+        "exn": "PancakeSwap v3 (BSC)",
+        "liqUsd": "14526266.948889022184139183",
+        "fa": "0x0bfbcf9fa4f9c56b0f40a671ad40e0805a091865",
+        "mi": false
+      },
+      {
+        "addr": "0x46cf1cf8c69595804ba91dfdd8d6b960c9b0a7c4",
+        "v24": "13350107.834271393796576274",
+        "pubAt": "1680355070000",
+        "t0": {
+          "addr": "0x55d398326f99059ff775485246999027b3197955",
+          "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/825.png",
+          "n": "Tether USD",
+          "sym": "USDT",
+          "liq": "1484624.241975218545726395",
+          "liqUsd": "1484049.142371756422815757"
+        },
+        "t1": {
+          "addr": "0x7130d2a12b9bcbfae4f2634d864a1ee1ce3ead9c",
+          "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/4023.png",
+          "n": "BTCB Token",
+          "sym": "BTCB",
+          "liq": "248.901441248163943221",
+          "liqUsd": "12626395.836341746298436274"
+        },
+        "bidx": 1,
+        "exid": 6706,
+        "exn": "PancakeSwap v3 (BSC)",
+        "liqUsd": "14110444.97871350272125203",
+        "fa": "0x0bfbcf9fa4f9c56b0f40a671ad40e0805a091865",
+        "mi": false
+      },
+      {
+        "addr": "0xd4dca84e1808da3354924cd243c66828cf775470",
+        "v24": "32921.864986617022994977",
+        "pubAt": "1680355343000",
+        "t0": {
+          "addr": "0x2170ed0880ac9a755fd29b2688956bd959f933f8",
+          "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/1027.png",
+          "n": "Ethereum Token",
+          "sym": "ETH",
+          "liq": "415.866964138682136083",
+          "liqUsd": "628077.488609245454508447"
+        },
+        "t1": {
+          "addr": "0x7130d2a12b9bcbfae4f2634d864a1ee1ce3ead9c",
+          "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/4023.png",
+          "n": "BTCB Token",
+          "sym": "BTCB",
+          "liq": "2.407310868094297019",
+          "liqUsd": "122061.874228361061795218"
+        },
+        "bidx": 0,
+        "exid": 6706,
+        "exn": "PancakeSwap v3 (BSC)",
+        "liqUsd": "750139.362837606516303665",
+        "fa": "0x0bfbcf9fa4f9c56b0f40a671ad40e0805a091865",
+        "mi": false
+      }
+    ],
+    "turl": "https://pancakeswap.finance/swap?outputCurrency=0x7130d2a12b9bcbfae4f2634d864a1ee1ce3ead9c",
+    "nps": "4",
+    "rl": "safe",
+    "lf": 1,
+    "cid": 4023,
+    "lmc": "3308730235.242937438148584776",
+    "lsmc": "3308730235.242937438148584776",
+    "ltcs": "65216.22518306170665",
+    "ltda": "1560816000000",
+    "cexs": [
+      {
+        "id": 1234,
+        "slug": "venus",
+        "n": "Venus",
+        "lg": "https://s2.coinmarketcap.com/static/img/exchanges/64x64/1234.png",
+        "wst": "https://app.venus.io",
+        "cat": [
+          "SPOT"
+        ]
+      },
+      {
+        "id": 42,
+        "slug": "hitbtc",
+        "n": "HitBTC",
+        "lg": "https://s2.coinmarketcap.com/static/img/exchanges/64x64/42.png",
+        "wst": "https://hitbtc.com",
+        "cat": [
+          "SPOT"
+        ]
+      },
+      {
+        "id": 9108,
+        "slug": "changenow",
+        "n": "ChangeNOW",
+        "lg": "https://s2.coinmarketcap.com/static/img/exchanges/64x64/9108.png",
+        "wst": "https://changenow.io/currencies",
+        "cat": [
+          "SPOT"
+        ]
+      },
+      {
+        "id": 369,
+        "slug": "rudex",
+        "n": "RuDEX",
+        "lg": "https://s2.coinmarketcap.com/static/img/exchanges/64x64/369.png",
+        "wst": "https://rudex.org/",
+        "cat": [
+          "SPOT"
+        ]
+      }
+    ],
+    "sig": {
+      "mtp": 0,
+      "psc": "1"
+    },
+    "ecs": 0,
+    "la": 0
+  },
+  "status": {
+    "timestamp": "2026-12-09T16:41:11.970Z",
+    "error_code": "0",
+    "error_message": "",
+    "elapsed": 187,
+    "credit_count": 1
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "name": "unwrapped",
+  "version": "1.0.0",
+  "description": "Which bitcoin is actually bitcoin? Peg, custody and exit capacity for every wrapped BTC on CoinMarketCap.",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=18" },
+  "bin": { "unwrapped": "bin/unwrapped.js" },
+  "scripts": {
+    "collect": "node bin/unwrapped.js collect",
+    "serve": "node bin/unwrapped.js serve",
+    "start": "node bin/unwrapped.js serve",
+    "verdict": "node bin/unwrapped.js verdict",
+    "headline": "node bin/unwrapped.js headline",
+    "watch": "node bin/unwrapped.js watch",
+    "mcp": "node src/mcp.js",
+    "test": "node --test",
+    "build": "node scripts/build-static.js",
+    "replay": "node scripts/make-replay.js"
+  },
+  "keywords": ["coinmarketcap", "BuildwithCMC", "wrapped-bitcoin", "wbtc", "cbbtc", "defi", "collateral"]
+}

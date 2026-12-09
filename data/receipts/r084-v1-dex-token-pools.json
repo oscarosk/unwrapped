@@ -1,0 +1,539 @@
+{
+  "data": [
+    {
+      "addr": "0xcfbcc53e96908cc3719f2807457db0b89870c4de",
+      "v24": "0.285875815506762168",
+      "pubAt": "1715311385000",
+      "t0": {
+        "addr": "0x2f2a2543b76a4166549f7aab2e75bef0aefc5b0f",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3717.png",
+        "n": "Wrapped BTC",
+        "sym": "WBTC",
+        "liq": "0.00200491",
+        "liqUsd": "101.623276820507542242"
+      },
+      "t1": {
+        "addr": "0x3647c54c4c2c65bc7a2d63c0da2809b399dbbdc0",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/33312.png",
+        "n": "Solv BTC",
+        "sym": "SolvBTC",
+        "liq": "0.0021828584118271",
+        "liqUsd": "0"
+      },
+      "bidx": 0,
+      "exid": 7930,
+      "exn": "PancakeSwap v3 (Arbitrum)",
+      "liqUsd": "101.623276820507542242",
+      "fa": "0x0bfbcf9fa4f9c56b0f40a671ad40e0805a091865",
+      "top": true,
+      "mi": false
+    },
+    {
+      "addr": "0x545f9cb52363d9ea32de477db86b761f4a8ab2fe58d9d00162448dd6d9a569dc",
+      "v24": "0",
+      "pubAt": "1790001695000",
+      "t0": {
+        "addr": "0x3647c54c4c2c65bc7a2d63c0da2809b399dbbdc0",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/33312.png",
+        "n": "Solv BTC",
+        "sym": "SolvBTC",
+        "liq": "0",
+        "liqUsd": "0"
+      },
+      "t1": {
+        "addr": "0x7cdb1864c521976a6a024bcb3a2277c2972224f0",
+        "n": "mmm",
+        "sym": "MM",
+        "liq": "5099.999999999999999741",
+        "liqUsd": "5095.615430800709012561"
+      },
+      "bidx": 0,
+      "exid": 11950,
+      "exn": "Uniswap v4 (Arbitrum)",
+      "liqUsd": "5095.615430800709012561",
+      "fa": "0x360e68faccca8ca495c1b759fd9eee466db9fb32",
+      "mi": false
+    },
+    {
+      "addr": "0x16885b706e62861a5862fc8a80faf76d56a0e67ea61daca219a481bfa5dc51c1",
+      "v24": "0",
+      "pubAt": "1793981011000",
+      "t0": {
+        "addr": "0x3647c54c4c2c65bc7a2d63c0da2809b399dbbdc0",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/33312.png",
+        "n": "Solv BTC",
+        "sym": "SolvBTC",
+        "liq": "0.000509520356231434",
+        "liqUsd": "31.735228476561239455"
+      },
+      "t1": {
+        "addr": "0x7cdb1864c521976a6a024bcb3a2277c2972224f0",
+        "n": "mmm",
+        "sym": "MM",
+        "liq": "4078.712760661816290158",
+        "liqUsd": "4074.023975623183596479"
+      },
+      "bidx": 0,
+      "exid": 11950,
+      "exn": "Uniswap v4 (Arbitrum)",
+      "liqUsd": "4105.759204099744835933",
+      "fa": "0x360e68faccca8ca495c1b759fd9eee466db9fb32",
+      "mi": false
+    },
+    {
+      "addr": "0xb08ec0d9443a6dc629f87fe1284ab8a7f94df57205b7ee2d0634f99b4bcad1f2",
+      "v24": "0",
+      "pubAt": "1796213263000",
+      "t0": {
+        "addr": "0x3647c54c4c2c65bc7a2d63c0da2809b399dbbdc0",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/33312.png",
+        "n": "Solv BTC",
+        "sym": "SolvBTC",
+        "liq": "0.002000049834354532",
+        "liqUsd": "83.905973690673827403"
+      },
+      "t1": {
+        "addr": "0x4798c1f275f862c3abfe297e5bb34432ee7538f3",
+        "n": "SPOK TOKEN",
+        "sym": "SPOK",
+        "liq": "3914.328822479851770034",
+        "liqUsd": "3914.147767653428548651"
+      },
+      "bidx": 0,
+      "exid": 11950,
+      "exn": "Uniswap v4 (Arbitrum)",
+      "liqUsd": "3998.053741344102376054",
+      "fa": "0x360e68faccca8ca495c1b759fd9eee466db9fb32",
+      "mi": false
+    },
+    {
+      "addr": "0xf9d4479e6fe1f61e63a8f22ea2b310f79c10f5f3103b4fdf9811af3f17fd9e96",
+      "v24": "0",
+      "pubAt": "1791175654000",
+      "t0": {
+        "addr": "0x3647c54c4c2c65bc7a2d63c0da2809b399dbbdc0",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/33312.png",
+        "n": "Solv BTC",
+        "sym": "SolvBTC",
+        "liq": "0.01520970259832388",
+        "liqUsd": "485.245745671213374953"
+      },
+      "t1": {
+        "addr": "0x7cdb1864c521976a6a024bcb3a2277c2972224f0",
+        "n": "mmm",
+        "sym": "MM",
+        "liq": "4566.172444196846516149",
+        "liqUsd": "3496.62381750666279766"
+      },
+      "bidx": 0,
+      "exid": 11950,
+      "exn": "Uniswap v4 (Arbitrum)",
+      "liqUsd": "3981.869563177876172612",
+      "fa": "0x360e68faccca8ca495c1b759fd9eee466db9fb32",
+      "mi": false
+    },
+    {
+      "addr": "0x0df1e19434579f264ff7f0c0c7989209c7c81ea8e9c39b97162d34b345ea6f14",
+      "v24": "0",
+      "pubAt": "1791559010000",
+      "t0": {
+        "addr": "0x3647c54c4c2c65bc7a2d63c0da2809b399dbbdc0",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/33312.png",
+        "n": "Solv BTC",
+        "sym": "SolvBTC",
+        "liq": "0.000064718232070466",
+        "liqUsd": "3.206603386109860017"
+      },
+      "t1": {
+        "addr": "0x7cdb1864c521976a6a024bcb3a2277c2972224f0",
+        "n": "mmm",
+        "sym": "MM",
+        "liq": "3097.789751502875508594",
+        "liqUsd": "3094.340692802817720429"
+      },
+      "bidx": 0,
+      "exid": 11950,
+      "exn": "Uniswap v4 (Arbitrum)",
+      "liqUsd": "3097.547296188927580445",
+      "fa": "0x360e68faccca8ca495c1b759fd9eee466db9fb32",
+      "mi": false
+    },
+    {
+      "addr": "0xf3e2439668e2a8a7756babf3907f30b9e918163def80791f13c3650561bcae7c",
+      "v24": "0",
+      "pubAt": "1791559134000",
+      "t0": {
+        "addr": "0x3647c54c4c2c65bc7a2d63c0da2809b399dbbdc0",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/33312.png",
+        "n": "Solv BTC",
+        "sym": "SolvBTC",
+        "liq": "0.007276683127690255",
+        "liqUsd": "0"
+      },
+      "t1": {
+        "addr": "0x7cdb1864c521976a6a024bcb3a2277c2972224f0",
+        "n": "mmm",
+        "sym": "MM",
+        "liq": "582.500210013192665897",
+        "liqUsd": "581.693239732699414507"
+      },
+      "bidx": 0,
+      "exid": 11950,
+      "exn": "Uniswap v4 (Arbitrum)",
+      "liqUsd": "581.693239732699414507",
+      "fa": "0x360e68faccca8ca495c1b759fd9eee466db9fb32",
+      "mi": false
+    },
+    {
+      "addr": "0x75634d12a0aea79a6d9ae003f57a98d44f2a05d919a8e576cb9b4904d4ded5fc",
+      "pubAt": "1783243758000",
+      "t0": {
+        "addr": "0x3647c54c4c2c65bc7a2d63c0da2809b399dbbdc0",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/33312.png",
+        "n": "Solv BTC",
+        "sym": "SolvBTC",
+        "liq": "0.000000046098067882",
+        "liqUsd": "0"
+      },
+      "t1": {
+        "addr": "0xaf88d065e77c8cc2239327c5edb3a432268e5831",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3408.png",
+        "n": "USD Coin",
+        "sym": "USDC",
+        "liq": "400",
+        "liqUsd": "399.88792364049792"
+      },
+      "bidx": 0,
+      "exid": 11950,
+      "exn": "Uniswap v4 (Arbitrum)",
+      "liqUsd": "399.88792364049792",
+      "fa": "0x360e68faccca8ca495c1b759fd9eee466db9fb32",
+      "mi": false
+    },
+    {
+      "addr": "0xcf53950bfa8a8c4c4976886173e23f9795b3f2049f74e09c1eb97576c597d260",
+      "v24": "0",
+      "pubAt": "1791001775000",
+      "t0": {
+        "addr": "0x1d831888ce3b00d9c2c63a3b841a55e5de793813",
+        "n": "Uds My",
+        "sym": "UDS",
+        "liq": "10.835649412615300037",
+        "liqUsd": "0"
+      },
+      "t1": {
+        "addr": "0x3647c54c4c2c65bc7a2d63c0da2809b399dbbdc0",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/33312.png",
+        "n": "Solv BTC",
+        "sym": "SolvBTC",
+        "liq": "0.006300854786235332",
+        "liqUsd": "240.048381192704316447"
+      },
+      "bidx": 0,
+      "exid": 11950,
+      "exn": "Uniswap v4 (Arbitrum)",
+      "liqUsd": "240.048381192704316447",
+      "fa": "0x360e68faccca8ca495c1b759fd9eee466db9fb32",
+      "mi": false
+    },
+    {
+      "addr": "0xfb5076b8649022e9057fb6eb7cbac686cacc2448",
+      "v24": "0.269599494984826889",
+      "pubAt": "1721393786000",
+      "t0": {
+        "addr": "0x346c574c56e1a4aaa8dc88cda8f7eb12b39947ab",
+        "lg": "",
+        "n": "xSolvBTC",
+        "sym": "xSolvBTC",
+        "liq": "0.004014575479758469",
+        "liqUsd": "0"
+      },
+      "t1": {
+        "addr": "0x3647c54c4c2c65bc7a2d63c0da2809b399dbbdc0",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/33312.png",
+        "n": "Solv BTC",
+        "sym": "SolvBTC",
+        "liq": "0.002106187070935358",
+        "liqUsd": "89.348006834177236089"
+      },
+      "bidx": 0,
+      "exid": 7930,
+      "exn": "PancakeSwap v3 (Arbitrum)",
+      "liqUsd": "89.348006834177236089",
+      "fa": "0x0bfbcf9fa4f9c56b0f40a671ad40e0805a091865",
+      "mi": false
+    },
+    {
+      "addr": "0x04a35d7920f2f2ff9faa447ff8cfad47fc7ced2b",
+      "v24": "0",
+      "pubAt": "1718961999000",
+      "t0": {
+        "addr": "0x3647c54c4c2c65bc7a2d63c0da2809b399dbbdc0",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/33312.png",
+        "n": "Solv BTC",
+        "sym": "SolvBTC",
+        "liq": "0.002876117513631322",
+        "liqUsd": "57.740943216925183852"
+      },
+      "t1": {
+        "addr": "0xafafd68afe3fe65d376eec9eab1802616cfaccb8",
+        "lg": "",
+        "n": "SolvBTC Trading Strategy Vault",
+        "sym": "SolvBTC.TRADING",
+        "liq": "0.001537660840261529",
+        "liqUsd": "0"
+      },
+      "bidx": 0,
+      "exid": 7930,
+      "exn": "PancakeSwap v3 (Arbitrum)",
+      "liqUsd": "57.740943216925183852",
+      "fa": "0x0bfbcf9fa4f9c56b0f40a671ad40e0805a091865",
+      "mi": false
+    },
+    {
+      "addr": "0x902186f0ae1ef19acbab3b0513bf0c0779c88760681b60564e275973e656c7e2",
+      "t0": {
+        "addr": "0x3647c54c4c2c65bc7a2d63c0da2809b399dbbdc0",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/33312.png",
+        "n": "Solv BTC",
+        "sym": "SolvBTC",
+        "liq": "0.000000000000000001",
+        "liqUsd": "0"
+      },
+      "t1": {
+        "addr": "0xaf88d065e77c8cc2239327c5edb3a432268e5831",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3408.png",
+        "n": "USD Coin",
+        "sym": "USDC",
+        "liq": "33.251513",
+        "liqUsd": "33.245492747694383487"
+      },
+      "bidx": 0,
+      "exid": 11950,
+      "exn": "Uniswap v4 (Arbitrum)",
+      "liqUsd": "33.245492747694383487",
+      "fa": "0x360e68faccca8ca495c1b759fd9eee466db9fb32",
+      "mi": false
+    },
+    {
+      "addr": "0xffe96eacb6117b28613ec0d98afffacaaaeb7d2e",
+      "v24": "0",
+      "pubAt": "1738745020000",
+      "t0": {
+        "addr": "0x2f2a2543b76a4166549f7aab2e75bef0aefc5b0f",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3717.png",
+        "n": "Wrapped BTC",
+        "sym": "WBTC",
+        "liq": "0.00004694",
+        "liqUsd": "2.235126592094188112"
+      },
+      "t1": {
+        "addr": "0x3647c54c4c2c65bc7a2d63c0da2809b399dbbdc0",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/33312.png",
+        "n": "Solv BTC",
+        "sym": "SolvBTC",
+        "liq": "0.000052814203083398",
+        "liqUsd": "0"
+      },
+      "bidx": 0,
+      "exid": 7932,
+      "exn": "PancakeSwap v2 (Arbitrum)",
+      "liqUsd": "2.235126592094188112",
+      "fa": "0x02a84c1b3bbd7401a5f7fa98a384ebc70bb5749e",
+      "mi": false
+    },
+    {
+      "addr": "0x95b067bb4453978999a1511eb35a397fe9a1e65c397781beb0790e5c1bcfa1b6",
+      "v24": "0",
+      "pubAt": "1793371500000",
+      "t0": {
+        "addr": "0x3647c54c4c2c65bc7a2d63c0da2809b399dbbdc0",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/33312.png",
+        "n": "Solv BTC",
+        "sym": "SolvBTC",
+        "liq": "0.000000000000000001",
+        "liqUsd": "0"
+      },
+      "t1": {
+        "addr": "0xaf88d065e77c8cc2239327c5edb3a432268e5831",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3408.png",
+        "n": "USD Coin",
+        "sym": "USDC",
+        "liq": "1.92704",
+        "liqUsd": "1.926721067287756852"
+      },
+      "bidx": 0,
+      "exid": 11950,
+      "exn": "Uniswap v4 (Arbitrum)",
+      "liqUsd": "1.926721067287756852",
+      "fa": "0x360e68faccca8ca495c1b759fd9eee466db9fb32",
+      "mi": false
+    },
+    {
+      "addr": "0x2c95ed1958b2f0991da1e2b5220ee42787d14f3f",
+      "pubAt": "1728758658000",
+      "t0": {
+        "addr": "0x2f2a2543b76a4166549f7aab2e75bef0aefc5b0f",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3717.png",
+        "n": "Wrapped BTC",
+        "sym": "WBTC",
+        "liq": "0.00000474",
+        "liqUsd": "0.487882593144148354"
+      },
+      "t1": {
+        "addr": "0x3647c54c4c2c65bc7a2d63c0da2809b399dbbdc0",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/33312.png",
+        "n": "Solv BTC",
+        "sym": "SolvBTC",
+        "liq": "0.000011563617813279",
+        "liqUsd": "0"
+      },
+      "bidx": 0,
+      "exid": 7930,
+      "exn": "PancakeSwap v3 (Arbitrum)",
+      "liqUsd": "0.487882593144148354",
+      "fa": "0x0bfbcf9fa4f9c56b0f40a671ad40e0805a091865",
+      "mi": false
+    },
+    {
+      "addr": "0x622f5814882b920ca10131af616f7af1b5d0670b",
+      "v24": "0",
+      "pubAt": "1722487535000",
+      "t0": {
+        "addr": "0x2f2a2543b76a4166549f7aab2e75bef0aefc5b0f",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3717.png",
+        "n": "Wrapped BTC",
+        "sym": "WBTC",
+        "liq": "0.00000837",
+        "liqUsd": "0.454747835916895792"
+      },
+      "t1": {
+        "addr": "0x3647c54c4c2c65bc7a2d63c0da2809b399dbbdc0",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/33312.png",
+        "n": "Solv BTC",
+        "sym": "SolvBTC",
+        "liq": "0.000019370750224513",
+        "liqUsd": "0"
+      },
+      "bidx": 0,
+      "exid": 6713,
+      "exn": "Sushiswap v3 (Arbitrum)",
+      "liqUsd": "0.454747835916895792",
+      "fa": "0x1af415a1eba07a4986a52b6f2e7de7003d82231e",
+      "mi": false
+    },
+    {
+      "addr": "0xa6b297888623b1ec4b2f14c925f573d13182bab2dd9a8266611df4ae040bda8a",
+      "pubAt": "1775324884000",
+      "t0": {
+        "addr": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/1027.png",
+        "n": "Ethereum",
+        "sym": "ETH",
+        "liq": "0.000076251919607983",
+        "liqUsd": "0.198940147984367681"
+      },
+      "t1": {
+        "addr": "0x3647c54c4c2c65bc7a2d63c0da2809b399dbbdc0",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/33312.png",
+        "n": "Solv BTC",
+        "sym": "SolvBTC",
+        "liq": "0.000004574892773559",
+        "liqUsd": "0"
+      },
+      "bidx": 0,
+      "exid": 11950,
+      "exn": "Uniswap v4 (Arbitrum)",
+      "liqUsd": "0.198940147984367681",
+      "fa": "0x360e68faccca8ca495c1b759fd9eee466db9fb32",
+      "mi": false
+    },
+    {
+      "addr": "0xd1b12bf56ba4e99b07016c7223c8f42eb41f2398",
+      "pubAt": "1748258303000",
+      "t0": {
+        "addr": "0x2f2a2543b76a4166549f7aab2e75bef0aefc5b0f",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3717.png",
+        "n": "Wrapped BTC",
+        "sym": "WBTC",
+        "liq": "0.00000007",
+        "liqUsd": "0.007452732384960596"
+      },
+      "t1": {
+        "addr": "0x3647c54c4c2c65bc7a2d63c0da2809b399dbbdc0",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/33312.png",
+        "n": "Solv BTC",
+        "sym": "SolvBTC",
+        "liq": "0.000000000000000007",
+        "liqUsd": "0"
+      },
+      "bidx": 0,
+      "exid": 7475,
+      "exn": "Camelot v3",
+      "liqUsd": "0.007452732384960596",
+      "fa": "0x1a3c9b1d2f0529d97f2afc5136cc23e58f1fd35b",
+      "mi": false
+    },
+    {
+      "addr": "0x86337c08eee14ea9f35537e7e31e4f1c7729b7bd",
+      "v24": "0",
+      "pubAt": "1722261669000",
+      "t0": {
+        "addr": "0x3647c54c4c2c65bc7a2d63c0da2809b399dbbdc0",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/33312.png",
+        "n": "Solv BTC",
+        "sym": "SolvBTC",
+        "liq": "0.000000113320220149",
+        "liqUsd": "0"
+      },
+      "t1": {
+        "addr": "0x82af49447d8a07e3bd95bd0d56f35241523fbab1",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/2396.png",
+        "n": "Wrapped Ether",
+        "sym": "WETH",
+        "liq": "0.000002512158875619",
+        "liqUsd": "0.00506242796440987"
+      },
+      "bidx": 0,
+      "exid": 1478,
+      "exn": "Uniswap v3 (Arbitrum)",
+      "liqUsd": "0.00506242796440987",
+      "fa": "0x1f98431c8ad98523631ae4a59f267346ea31f984",
+      "mi": false
+    },
+    {
+      "addr": "0x70168e9a9918ff74f020f722f2b81b9119912665ff5442d075dbb467f43dae7e",
+      "v24": "0",
+      "pubAt": "1780647910000",
+      "t0": {
+        "addr": "0x3647c54c4c2c65bc7a2d63c0da2809b399dbbdc0",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/33312.png",
+        "n": "Solv BTC",
+        "sym": "SolvBTC",
+        "liq": "0.000091858080038434",
+        "liqUsd": "0.000989720283292455"
+      },
+      "t1": {
+        "addr": "0xaf88d065e77c8cc2239327c5edb3a432268e5831",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3408.png",
+        "n": "USD Coin",
+        "sym": "USDC",
+        "liq": "0.00099",
+        "liqUsd": "0.000989720283292455"
+      },
+      "bidx": 0,
+      "exid": 11950,
+      "exn": "Uniswap v4 (Arbitrum)",
+      "liqUsd": "0.00197944056658491",
+      "fa": "0x360e68faccca8ca495c1b759fd9eee466db9fb32",
+      "mi": false
+    }
+  ],
+  "status": {
+    "timestamp": "2026-12-09T16:41:32.053Z",
+    "error_code": "0",
+    "error_message": "",
+    "elapsed": 221,
+    "credit_count": 1
+  }
+}

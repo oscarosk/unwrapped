@@ -1,0 +1,251 @@
+{
+  "data": [
+    {
+      "addr": "0x9dbe5dffaeb4ac2e0ac14f8b4e08b3bc55de5232",
+      "v24": "2875.725848463383172786",
+      "pubAt": "1724726735000",
+      "t0": {
+        "addr": "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3717.png",
+        "n": "Wrapped BTC",
+        "sym": "WBTC",
+        "liq": "30.02479348",
+        "liqUsd": "1431889.685423305860546525"
+      },
+      "t1": {
+        "addr": "0xc96de26018a54d51c097160568752c4e3bd6c364",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/32306.png",
+        "n": "Fire Bitcoin",
+        "sym": "FBTC",
+        "liq": "3.54019141",
+        "liqUsd": "167945.162334226194313974"
+      },
+      "bidx": 1,
+      "exid": 1348,
+      "exn": "Uniswap v3 (Ethereum)",
+      "liqUsd": "1599834.847757532054860498",
+      "fa": "0x1f98431c8ad98523631ae4a59f267346ea31f984",
+      "top": true,
+      "mi": false
+    },
+    {
+      "addr": "0xbc15ddb819ce347f8a67b5485910b8a37911f283",
+      "v24": "0",
+      "pubAt": "1736483483000",
+      "t0": {
+        "addr": "0x7a56e1c57c7475ccf742a1832b028f0456652f97",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/33312.png",
+        "n": "Solv BTC",
+        "sym": "SolvBTC",
+        "liq": "0.281590219082745521",
+        "liqUsd": "21407.880022384148577"
+      },
+      "t1": {
+        "addr": "0xc96de26018a54d51c097160568752c4e3bd6c364",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/32306.png",
+        "n": "Fire Bitcoin",
+        "sym": "FBTC",
+        "liq": "0.28213423",
+        "liqUsd": "21344.460579722440433"
+      },
+      "bidx": 0,
+      "exid": 1069,
+      "exn": "Uniswap v2",
+      "liqUsd": "42752.34060210658901",
+      "fa": "0x5c69bee701ef814a2b6a3edd4b1652cb9cc5aa6f",
+      "mi": false
+    },
+    {
+      "addr": "0xfff8634de89271b6075c55fa89b4e9a087fdb9fe-0x6bf340db729d82af1f6443a0ea0d79647b1c3ddf-0xc96de26018a54d51c097160568752c4e3bd6c364",
+      "v24": "0",
+      "t0": {
+        "addr": "0x6bf340db729d82af1f6443a0ea0d79647b1c3ddf",
+        "lg": "",
+        "n": "Turtle TAC BTC Vault",
+        "sym": "tacBTC",
+        "liq": "0.01193597",
+        "liqUsd": "0"
+      },
+      "t1": {
+        "addr": "0xc96de26018a54d51c097160568752c4e3bd6c364",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/32306.png",
+        "n": "Fire Bitcoin",
+        "sym": "FBTC",
+        "liq": "0.00632338",
+        "liqUsd": "473.98956003056264841"
+      },
+      "bidx": 0,
+      "exid": 1063,
+      "exn": "Curve (Ethereum)",
+      "liqUsd": "473.98956003056264841",
+      "fa": "0xe64608e223433e8a03a1daaefd8cb638c14b552c",
+      "mi": false
+    },
+    {
+      "addr": "0x1e3faa3f597c6168f35e75ff5dae9d2ea02ae1aabaf0fce03f06a8af373aaf0c",
+      "pubAt": "1765765835000",
+      "t0": {
+        "addr": "0xc96de26018a54d51c097160568752c4e3bd6c364",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/32306.png",
+        "n": "Fire Bitcoin",
+        "sym": "FBTC",
+        "liq": "0.00019344",
+        "liqUsd": "0"
+      },
+      "t1": {
+        "addr": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/825.png",
+        "n": "Tether USD",
+        "sym": "USDT",
+        "liq": "17.146288",
+        "liqUsd": "17.142659143490704244"
+      },
+      "bidx": 0,
+      "exid": 11955,
+      "exn": "Uniswap v4 (Ethereum)",
+      "liqUsd": "17.142659143490704244",
+      "fa": "0x000000000004444c5dc75cb358380d2e3de08a90",
+      "mi": false
+    },
+    {
+      "addr": "0xfb82dd4d657033133eea6e5b7015042984c5825f",
+      "v24": "0",
+      "pubAt": "1720875995000",
+      "t0": {
+        "addr": "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3717.png",
+        "n": "Wrapped BTC",
+        "sym": "WBTC",
+        "liq": "0.0001682",
+        "liqUsd": "13.52348918021880889"
+      },
+      "t1": {
+        "addr": "0xc96de26018a54d51c097160568752c4e3bd6c364",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/32306.png",
+        "n": "Fire Bitcoin",
+        "sym": "FBTC",
+        "liq": "0.00035377",
+        "liqUsd": "0"
+      },
+      "bidx": 1,
+      "exid": 1348,
+      "exn": "Uniswap v3 (Ethereum)",
+      "liqUsd": "13.52348918021880889",
+      "fa": "0x1f98431c8ad98523631ae4a59f267346ea31f984",
+      "mi": false
+    },
+    {
+      "addr": "0xfff8634de89271b6075c55fa89b4e9a087fdb9fe-0xc96de26018a54d51c097160568752c4e3bd6c364-0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
+      "v24": "0",
+      "t0": {
+        "addr": "0xc96de26018a54d51c097160568752c4e3bd6c364",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/32306.png",
+        "n": "Fire Bitcoin",
+        "sym": "FBTC",
+        "liq": "0.00000899",
+        "liqUsd": "0"
+      },
+      "t1": {
+        "addr": "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/32994.png",
+        "n": "Coinbase Wrapped BTC",
+        "sym": "cbBTC",
+        "liq": "0.00003181",
+        "liqUsd": "2.565935572671763206"
+      },
+      "bidx": 0,
+      "exid": 1063,
+      "exn": "Curve (Ethereum)",
+      "liqUsd": "2.565935572671763206",
+      "fa": "0xe64608e223433e8a03a1daaefd8cb638c14b552c",
+      "mi": false
+    },
+    {
+      "addr": "0xbafc759ca196e83900721d3b840dfbcd40e59617",
+      "v24": "0",
+      "pubAt": "1737625979000",
+      "t0": {
+        "addr": "0xadc9c900b05f39f48bb6f402a1bae60929f4f9a8",
+        "lg": "",
+        "n": "pumpBTC.bera",
+        "sym": "pumpBTC.bera",
+        "liq": "0.00000885",
+        "liqUsd": "0"
+      },
+      "t1": {
+        "addr": "0xc96de26018a54d51c097160568752c4e3bd6c364",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/32306.png",
+        "n": "Fire Bitcoin",
+        "sym": "FBTC",
+        "liq": "0.00001131",
+        "liqUsd": "0.924160774996377196"
+      },
+      "bidx": 0,
+      "exid": 1069,
+      "exn": "Uniswap v2",
+      "liqUsd": "0.924160774996377196",
+      "fa": "0x5c69bee701ef814a2b6a3edd4b1652cb9cc5aa6f",
+      "mi": false
+    },
+    {
+      "addr": "0xa259c4614d02d3a548de5c95d12fc71d296662ff",
+      "v24": "0",
+      "pubAt": "1737706103000",
+      "t0": {
+        "addr": "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3717.png",
+        "n": "Wrapped BTC",
+        "sym": "WBTC",
+        "liq": "0.00000922",
+        "liqUsd": "0.742292942699339621"
+      },
+      "t1": {
+        "addr": "0xc96de26018a54d51c097160568752c4e3bd6c364",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/32306.png",
+        "n": "Fire Bitcoin",
+        "sym": "FBTC",
+        "liq": "0.00001089",
+        "liqUsd": "0"
+      },
+      "bidx": 1,
+      "exid": 1069,
+      "exn": "Uniswap v2",
+      "liqUsd": "0.742292942699339621",
+      "fa": "0x5c69bee701ef814a2b6a3edd4b1652cb9cc5aa6f",
+      "mi": false
+    },
+    {
+      "addr": "0xbdcd7627b6a63a127bdb31cdb294be304649c67405f2414d74d7815454780e4f",
+      "pubAt": "1772263703000",
+      "t0": {
+        "addr": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3408.png",
+        "n": "USD Coin",
+        "sym": "USDC",
+        "liq": "0.000001",
+        "liqUsd": "0.000000999685044213"
+      },
+      "t1": {
+        "addr": "0xc96de26018a54d51c097160568752c4e3bd6c364",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/32306.png",
+        "n": "Fire Bitcoin",
+        "sym": "FBTC",
+        "liq": "0",
+        "liqUsd": "0"
+      },
+      "bidx": 1,
+      "exid": 11955,
+      "exn": "Uniswap v4 (Ethereum)",
+      "liqUsd": "0.000000999685044213",
+      "fa": "0x000000000004444c5dc75cb358380d2e3de08a90",
+      "mi": false
+    }
+  ],
+  "status": {
+    "timestamp": "2026-12-09T16:41:20.428Z",
+    "error_code": "0",
+    "error_message": "",
+    "elapsed": 219,
+    "credit_count": 1
+  }
+}

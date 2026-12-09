@@ -1,0 +1,38 @@
+{
+  "data": [
+    {
+      "addr": "3CVr2Sjmbe8ZoA6du97SmccV7G96Ug3yAvuwZH9r5RFf",
+      "v24": "0",
+      "pubAt": "1760690540000",
+      "t0": {
+        "addr": "CtzPWv73Sn1dMGVU3ZtLv9yWSyUAanBni19YWDaznnkn",
+        "lg": "https://bin.bnbstatic.com/images/web3-data/public/token/logos/B7AF62D90C1AAFAA2077566329C54344.jpg",
+        "n": "OKX Wrapped BTC",
+        "sym": "xBTC",
+        "liq": "0.00003534",
+        "liqUsd": "3.076687325566928251"
+      },
+      "t1": {
+        "addr": "uniBKsEV37qLRFZD7v3Z9drX6voyiCM8WcaePqeSSLc",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/36175.png",
+        "n": "uniBTC",
+        "sym": "uniBTC",
+        "liq": "24.14666332",
+        "liqUsd": "3.076687325566928251"
+      },
+      "bidx": 0,
+      "exid": 9882,
+      "exn": "Meteora DLMM",
+      "liqUsd": "6.153374651133856501",
+      "fa": "LBUZKhRxPF3XUpBCjp4YzTKgLccjZhTSDM9YuVaPwxo",
+      "mi": false
+    }
+  ],
+  "status": {
+    "timestamp": "2026-12-09T16:41:45.643Z",
+    "error_code": "0",
+    "error_message": "",
+    "elapsed": 187,
+    "credit_count": 1
+  }
+}

@@ -1,0 +1,549 @@
+{
+  "data": [
+    {
+      "addr": "0x73a38006d23517a1d383c88929b2014f8835b38b",
+      "v24": "2696105.670303892034047371",
+      "pubAt": "1714714343000",
+      "t0": {
+        "addr": "0x18084fba666a33d37592fa2633fd49a74dd93a88",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/26133.png",
+        "n": "tBTC v2",
+        "sym": "tBTC",
+        "liq": "87.394605810544534159",
+        "liqUsd": "4418429.615094554417212833"
+      },
+      "t1": {
+        "addr": "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3717.png",
+        "n": "Wrapped BTC",
+        "sym": "WBTC",
+        "liq": "1.73110254",
+        "liqUsd": "87745.53505479600903925"
+      },
+      "bidx": 0,
+      "exid": 1348,
+      "exn": "Uniswap v3 (Ethereum)",
+      "liqUsd": "4506175.150149350426252083",
+      "fa": "0x1f98431c8ad98523631ae4a59f267346ea31f984",
+      "top": true,
+      "mi": false
+    },
+    {
+      "addr": "0xdbac78be00503d10ae0074e5e5873a61fc56647c",
+      "v24": "312981.907849679051200817",
+      "pubAt": "1675343891000",
+      "t0": {
+        "addr": "0x18084fba666a33d37592fa2633fd49a74dd93a88",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/26133.png",
+        "n": "tBTC v2",
+        "sym": "tBTC",
+        "liq": "15.124485546139319162",
+        "liqUsd": "749891.58295172635682681"
+      },
+      "t1": {
+        "addr": "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3717.png",
+        "n": "Wrapped BTC",
+        "sym": "WBTC",
+        "liq": "7.38184143",
+        "liqUsd": "366857.517962178351002854"
+      },
+      "bidx": 0,
+      "exid": 1348,
+      "exn": "Uniswap v3 (Ethereum)",
+      "liqUsd": "1116749.100913904707829664",
+      "fa": "0x1f98431c8ad98523631ae4a59f267346ea31f984",
+      "top": true,
+      "mi": false
+    },
+    {
+      "addr": "0x97944213d2caeea773da1c9b11b0525f25b749cc",
+      "v24": "12575.172660142951809947",
+      "pubAt": "1679526119000",
+      "t0": {
+        "addr": "0x18084fba666a33d37592fa2633fd49a74dd93a88",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/26133.png",
+        "n": "tBTC v2",
+        "sym": "tBTC",
+        "liq": "0.890472334240516917",
+        "liqUsd": "45182.087263959153851091"
+      },
+      "t1": {
+        "addr": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/2396.png",
+        "n": "Wrapped Ether",
+        "sym": "WETH",
+        "liq": "101.469387377975348246",
+        "liqUsd": "154432.659884661893852979"
+      },
+      "bidx": 0,
+      "exid": 1348,
+      "exn": "Uniswap v3 (Ethereum)",
+      "liqUsd": "199614.74714862104770407",
+      "fa": "0x1f98431c8ad98523631ae4a59f267346ea31f984",
+      "top": true,
+      "mi": false
+    },
+    {
+      "addr": "0xe1a0d17214b515da2e3309dfcee379424b7c9ac68ec7530dc1e650f05a3415c0",
+      "v24": "2036.417777344618682168",
+      "pubAt": "1738896935000",
+      "t0": {
+        "addr": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/1027.png",
+        "n": "Ethereum",
+        "sym": "ETH",
+        "liq": "23.967298617318064742",
+        "liqUsd": "36276.845333900210292442"
+      },
+      "t1": {
+        "addr": "0x18084fba666a33d37592fa2633fd49a74dd93a88",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/26133.png",
+        "n": "tBTC v2",
+        "sym": "tBTC",
+        "liq": "0.292016500877637971",
+        "liqUsd": "14747.912742578334577007"
+      },
+      "bidx": 1,
+      "exid": 11955,
+      "exn": "Uniswap v4 (Ethereum)",
+      "liqUsd": "51024.758076478544869448",
+      "fa": "0x000000000004444c5dc75cb358380d2e3de08a90",
+      "top": true,
+      "mi": false
+    },
+    {
+      "addr": "0x4f52c3a81e33521e5a9a47fd9d3be475d2279c2e-0x18084fba666a33d37592fa2633fd49a74dd93a88-0xf939e0a03fb07f59a73314e73794be0e57ac1b4e",
+      "v24": "1169123.42846747318298601",
+      "t0": {
+        "addr": "0x18084fba666a33d37592fa2633fd49a74dd93a88",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/26133.png",
+        "n": "tBTC v2",
+        "sym": "tBTC",
+        "liq": "334.668307126529488711",
+        "liqUsd": "16860692.761979039035057257"
+      },
+      "t1": {
+        "addr": "0xf939e0a03fb07f59a73314e73794be0e57ac1b4e",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/24927.png",
+        "n": "Curve.Fi USD Stablecoin",
+        "sym": "crvUSD",
+        "liq": "6887261.288458672761424737",
+        "liqUsd": "6846305.087006814751689212"
+      },
+      "bidx": 0,
+      "exid": 1063,
+      "exn": "Curve (Ethereum)",
+      "liqUsd": "23706997.848985853786746468",
+      "fa": "0xe64608e223433e8a03a1daaefd8cb638c14b552c",
+      "mi": false
+    },
+    {
+      "addr": "0xb7ecb2aa52aa64a717180e030241bc75cd946726-0x18084fba666a33d37592fa2633fd49a74dd93a88-0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
+      "v24": "1934005.736727585332081309",
+      "t0": {
+        "addr": "0x18084fba666a33d37592fa2633fd49a74dd93a88",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/26133.png",
+        "n": "tBTC v2",
+        "sym": "tBTC",
+        "liq": "87.031541390305415017",
+        "liqUsd": "4400205.596933949584890146"
+      },
+      "t1": {
+        "addr": "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3717.png",
+        "n": "Wrapped BTC",
+        "sym": "WBTC",
+        "liq": "46.52740454",
+        "liqUsd": "2358365.21045902051518373"
+      },
+      "bidx": 0,
+      "exid": 1063,
+      "exn": "Curve (Ethereum)",
+      "liqUsd": "6758570.807392970100073876",
+      "fa": "0xe64608e223433e8a03a1daaefd8cb638c14b552c",
+      "mi": false
+    },
+    {
+      "addr": "0xae6ee608b297305abf3eb609b81febbb8f6a0bb3-0x18084fba666a33d37592fa2633fd49a74dd93a88-0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
+      "v24": "997391.280105878380912353",
+      "t0": {
+        "addr": "0x18084fba666a33d37592fa2633fd49a74dd93a88",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/26133.png",
+        "n": "tBTC v2",
+        "sym": "tBTC",
+        "liq": "26.143879537325074669",
+        "liqUsd": "1321074.380626827001234985"
+      },
+      "t1": {
+        "addr": "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/32994.png",
+        "n": "Coinbase Wrapped BTC",
+        "sym": "cbBTC",
+        "liq": "14.87023635",
+        "liqUsd": "753141.060993373545136451"
+      },
+      "bidx": 0,
+      "exid": 1063,
+      "exn": "Curve (Ethereum)",
+      "liqUsd": "2074215.441620200546371436",
+      "fa": "0xe64608e223433e8a03a1daaefd8cb638c14b552c",
+      "mi": false
+    },
+    {
+      "addr": "0x2889302a794da87fbf1d6db415c1492194663d13-0x18084fba666a33d37592fa2633fd49a74dd93a88-0xf939e0a03fb07f59a73314e73794be0e57ac1b4e",
+      "v24": "100301.779839432671173958",
+      "t0": {
+        "addr": "0x18084fba666a33d37592fa2633fd49a74dd93a88",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/26133.png",
+        "n": "tBTC v2",
+        "sym": "tBTC",
+        "liq": "14.103269186324163707",
+        "liqUsd": "698298.685324340455062277"
+      },
+      "t1": {
+        "addr": "0xf939e0a03fb07f59a73314e73794be0e57ac1b4e",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/24927.png",
+        "n": "Curve.Fi USD Stablecoin",
+        "sym": "crvUSD",
+        "liq": "703171.375415417966012024",
+        "liqUsd": "700309.876926919958059328"
+      },
+      "bidx": 0,
+      "exid": 1063,
+      "exn": "Curve (Ethereum)",
+      "liqUsd": "1398608.562251260413121605",
+      "fa": "0xe64608e223433e8a03a1daaefd8cb638c14b552c",
+      "mi": false
+    },
+    {
+      "addr": "0x2889302a794da87fbf1d6db415c1492194663d13-0x18084fba666a33d37592fa2633fd49a74dd93a88-0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0",
+      "v24": "5270.716934439540920348",
+      "t0": {
+        "addr": "0x18084fba666a33d37592fa2633fd49a74dd93a88",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/26133.png",
+        "n": "tBTC v2",
+        "sym": "tBTC",
+        "liq": "14.275393897466056408",
+        "liqUsd": "678809.69022532040649435"
+      },
+      "t1": {
+        "addr": "0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/12409.png",
+        "n": "Wrapped liquid staked Ether 2.0",
+        "sym": "wstETH",
+        "liq": "384.713461953513859772",
+        "liqUsd": "683695.813142418909236399"
+      },
+      "bidx": 0,
+      "exid": 1063,
+      "exn": "Curve (Ethereum)",
+      "liqUsd": "1362505.503367739315730749",
+      "fa": "0xe64608e223433e8a03a1daaefd8cb638c14b552c",
+      "mi": false
+    },
+    {
+      "addr": "0x5747b262c16bdefe080764359657065cae836e08557d5b49b8811af9a8820008",
+      "v24": "0",
+      "pubAt": "1770391847000",
+      "t0": {
+        "addr": "0x18084fba666a33d37592fa2633fd49a74dd93a88",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/26133.png",
+        "n": "tBTC v2",
+        "sym": "tBTC",
+        "liq": "0.007587425460692585",
+        "liqUsd": "512.25848104787182713"
+      },
+      "t1": {
+        "addr": "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/32994.png",
+        "n": "Coinbase Wrapped BTC",
+        "sym": "cbBTC",
+        "liq": "10.80606559",
+        "liqUsd": "729687.25079448687329"
+      },
+      "bidx": 0,
+      "exid": 11955,
+      "exn": "Uniswap v4 (Ethereum)",
+      "liqUsd": "730199.50927553474512",
+      "fa": "0x000000000004444c5dc75cb358380d2e3de08a90",
+      "mi": false
+    },
+    {
+      "addr": "0xf1f435b05d255a5dbde37333c0f61da6f69c6127-0x18084fba666a33d37592fa2633fd49a74dd93a88-0xf939e0a03fb07f59a73314e73794be0e57ac1b4e",
+      "v24": "33134.255070105333832063",
+      "t0": {
+        "addr": "0x18084fba666a33d37592fa2633fd49a74dd93a88",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/26133.png",
+        "n": "tBTC v2",
+        "sym": "tBTC",
+        "liq": "7.131398163377333577",
+        "liqUsd": "361098.106813346131562261"
+      },
+      "t1": {
+        "addr": "0xf939e0a03fb07f59a73314e73794be0e57ac1b4e",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/24927.png",
+        "n": "Curve.Fi USD Stablecoin",
+        "sym": "crvUSD",
+        "liq": "161828.49881749284026765",
+        "liqUsd": "161682.108845865744341355"
+      },
+      "bidx": 0,
+      "exid": 1063,
+      "exn": "Curve (Ethereum)",
+      "liqUsd": "522780.215659211875903616",
+      "fa": "0xe64608e223433e8a03a1daaefd8cb638c14b552c",
+      "mi": false
+    },
+    {
+      "addr": "0x1b74e5fb1a8971feab86a8f0758eadcbcd73c5624f598ca31f669d59d3d8037b",
+      "v24": "483954.7315667994361757",
+      "pubAt": "1796823707000",
+      "t0": {
+        "addr": "0x18084fba666a33d37592fa2633fd49a74dd93a88",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/26133.png",
+        "n": "tBTC v2",
+        "sym": "tBTC",
+        "liq": "9.776379292785942372",
+        "liqUsd": "483880.328787222403748383"
+      },
+      "t1": {
+        "addr": "0x73e0c0d45e048d25fc26fa3159b0aa04bfa4db98",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/33513.png",
+        "n": "Kraken Wrapped Bitcoin",
+        "sym": "kBTC",
+        "liq": "0.26012833",
+        "liqUsd": "12926.314736941305287374"
+      },
+      "bidx": 0,
+      "exid": 11955,
+      "exn": "Uniswap v4 (Ethereum)",
+      "liqUsd": "496806.643524163709035757",
+      "fa": "0x000000000004444c5dc75cb358380d2e3de08a90",
+      "mi": false
+    },
+    {
+      "addr": "0xf65a3d850c8eaaf62a2eac6fe9a1641276c4f2e9d0d26d7a18bbdd5144031eeb",
+      "v24": "0",
+      "pubAt": "1796286431000",
+      "t0": {
+        "addr": "0x18084fba666a33d37592fa2633fd49a74dd93a88",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/26133.png",
+        "n": "tBTC v2",
+        "sym": "tBTC",
+        "liq": "7.641987834245986989",
+        "liqUsd": "426114.402230790748065887"
+      },
+      "t1": {
+        "addr": "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/32994.png",
+        "n": "Coinbase Wrapped BTC",
+        "sym": "cbBTC",
+        "liq": "0.59730229",
+        "liqUsd": "33497.564551448284658605"
+      },
+      "bidx": 0,
+      "exid": 11955,
+      "exn": "Uniswap v4 (Ethereum)",
+      "liqUsd": "459611.966782239032724492",
+      "fa": "0x000000000004444c5dc75cb358380d2e3de08a90",
+      "mi": false
+    },
+    {
+      "addr": "0x9b32cd3afdcf3fa17aee831bd2f60db534846f0622c2753b9eaef8b6da1e7786",
+      "v24": "0",
+      "pubAt": "1769392127000",
+      "t0": {
+        "addr": "0x18084fba666a33d37592fa2633fd49a74dd93a88",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/26133.png",
+        "n": "tBTC v2",
+        "sym": "tBTC",
+        "liq": "0.226064274341018745",
+        "liqUsd": "19802.707257347111434"
+      },
+      "t1": {
+        "addr": "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/32994.png",
+        "n": "Coinbase Wrapped BTC",
+        "sym": "cbBTC",
+        "liq": "4.77485047",
+        "liqUsd": "418361.74531745576211"
+      },
+      "bidx": 0,
+      "exid": 11955,
+      "exn": "Uniswap v4 (Ethereum)",
+      "liqUsd": "438164.45257480287354",
+      "fa": "0x000000000004444c5dc75cb358380d2e3de08a90",
+      "mi": false
+    },
+    {
+      "addr": "0x7cbc26e14d7f5507554daedfbe59853da9f2fcec14e0b0ed1cf26055b206a3fe",
+      "v24": "0",
+      "pubAt": "1796287091000",
+      "t0": {
+        "addr": "0x18084fba666a33d37592fa2633fd49a74dd93a88",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/26133.png",
+        "n": "tBTC v2",
+        "sym": "tBTC",
+        "liq": "6.723382375283680201",
+        "liqUsd": "372457.255045993107793145"
+      },
+      "t1": {
+        "addr": "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/32994.png",
+        "n": "Coinbase Wrapped BTC",
+        "sym": "cbBTC",
+        "liq": "0.33306163",
+        "liqUsd": "18633.618258354189439793"
+      },
+      "bidx": 0,
+      "exid": 11955,
+      "exn": "Uniswap v4 (Ethereum)",
+      "liqUsd": "391090.873304347297232938",
+      "fa": "0x000000000004444c5dc75cb358380d2e3de08a90",
+      "mi": false
+    },
+    {
+      "addr": "0x5459f9d1f649b9f1353a50fd0c8d796b4feb11926bec295cb0614a135febdf9a",
+      "v24": "1.706786620403229606",
+      "pubAt": "1760681519000",
+      "t0": {
+        "addr": "0x18084fba666a33d37592fa2633fd49a74dd93a88",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/26133.png",
+        "n": "tBTC v2",
+        "sym": "tBTC",
+        "liq": "7.02921237768336847",
+        "liqUsd": "333419.920907939510155307"
+      },
+      "t1": {
+        "addr": "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/32994.png",
+        "n": "Coinbase Wrapped BTC",
+        "sym": "cbBTC",
+        "liq": "0.20625974",
+        "liqUsd": "9795.252213685276393076"
+      },
+      "bidx": 0,
+      "exid": 11955,
+      "exn": "Uniswap v4 (Ethereum)",
+      "liqUsd": "343215.173121624786548383",
+      "fa": "0x000000000004444c5dc75cb358380d2e3de08a90",
+      "mi": false
+    },
+    {
+      "addr": "0x6c558f4b3d16d3c867c2783a04eebd8b04fd1d44fe92677008d55852b1d91fe6",
+      "v24": "0",
+      "pubAt": "1796286071000",
+      "t0": {
+        "addr": "0x18084fba666a33d37592fa2633fd49a74dd93a88",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/26133.png",
+        "n": "tBTC v2",
+        "sym": "tBTC",
+        "liq": "0.863017279960446837",
+        "liqUsd": "48286.914244937231237815"
+      },
+      "t1": {
+        "addr": "0x73e0c0d45e048d25fc26fa3159b0aa04bfa4db98",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/33513.png",
+        "n": "Kraken Wrapped Bitcoin",
+        "sym": "kBTC",
+        "liq": "5.13996818",
+        "liqUsd": "288700.035787938010408559"
+      },
+      "bidx": 0,
+      "exid": 11955,
+      "exn": "Uniswap v4 (Ethereum)",
+      "liqUsd": "336986.950032875241646374",
+      "fa": "0x000000000004444c5dc75cb358380d2e3de08a90",
+      "mi": false
+    },
+    {
+      "addr": "0x9a23f7543f0ee000c11a5eb04bd80c9427947b1c923575e4cfbc8b2b4db1f1b0",
+      "v24": "0",
+      "pubAt": "1770313871000",
+      "t0": {
+        "addr": "0x18084fba666a33d37592fa2633fd49a74dd93a88",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/26133.png",
+        "n": "tBTC v2",
+        "sym": "tBTC",
+        "liq": "1.993544967528277503",
+        "liqUsd": "130193.67336353829441"
+      },
+      "t1": {
+        "addr": "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/32994.png",
+        "n": "Coinbase Wrapped BTC",
+        "sym": "cbBTC",
+        "liq": "3.00975891",
+        "liqUsd": "197256.23965983959785"
+      },
+      "bidx": 0,
+      "exid": 11955,
+      "exn": "Uniswap v4 (Ethereum)",
+      "liqUsd": "327449.91302337789226",
+      "fa": "0x000000000004444c5dc75cb358380d2e3de08a90",
+      "mi": false
+    },
+    {
+      "addr": "0x2e3b33365f5c627b14d688e6e5b2e017762c4fc54cb9cd2d4d8b07bf5640277f",
+      "v24": "0",
+      "pubAt": "1795363715000",
+      "t0": {
+        "addr": "0x18084fba666a33d37592fa2633fd49a74dd93a88",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/26133.png",
+        "n": "tBTC v2",
+        "sym": "tBTC",
+        "liq": "0",
+        "liqUsd": "0"
+      },
+      "t1": {
+        "addr": "0x73e0c0d45e048d25fc26fa3159b0aa04bfa4db98",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/33513.png",
+        "n": "Kraken Wrapped Bitcoin",
+        "sym": "kBTC",
+        "liq": "3.2",
+        "liqUsd": "195660.01872225245946301"
+      },
+      "bidx": 0,
+      "exid": 11955,
+      "exn": "Uniswap v4 (Ethereum)",
+      "liqUsd": "195660.01872225245946301",
+      "fa": "0x000000000004444c5dc75cb358380d2e3de08a90",
+      "mi": false
+    },
+    {
+      "addr": "0x04c4109cd51b1db1e8056dd096ea021bb5e9007ef30d14560460617c960677b7",
+      "v24": "0",
+      "pubAt": "1795490315000",
+      "t0": {
+        "addr": "0x18084fba666a33d37592fa2633fd49a74dd93a88",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/26133.png",
+        "n": "tBTC v2",
+        "sym": "tBTC",
+        "liq": "0.100852002353142446",
+        "liqUsd": "6103.783418659687587164"
+      },
+      "t1": {
+        "addr": "0x73e0c0d45e048d25fc26fa3159b0aa04bfa4db98",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/33513.png",
+        "n": "Kraken Wrapped Bitcoin",
+        "sym": "kBTC",
+        "liq": "2.40004154",
+        "liqUsd": "145736.767687593900636489"
+      },
+      "bidx": 0,
+      "exid": 11955,
+      "exn": "Uniswap v4 (Ethereum)",
+      "liqUsd": "151840.551106253588223652",
+      "fa": "0x000000000004444c5dc75cb358380d2e3de08a90",
+      "mi": false
+    }
+  ],
+  "status": {
+    "timestamp": "2026-12-09T16:41:24.251Z",
+    "error_code": "0",
+    "error_message": "",
+    "elapsed": 218,
+    "credit_count": 1
+  }
+}

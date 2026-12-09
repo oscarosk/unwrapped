@@ -1,0 +1,3865 @@
+{
+  "data": {
+    "3626": {
+      "id": 3626,
+      "name": "Bitcoin on Rootstock",
+      "symbol": "rBTC",
+      "category": "coin",
+      "description": "Bitcoin on Rootstock (rBTC) is a cryptocurrency launched in 2018. Users are able to generate rBTC through the process of mining. Bitcoin on Rootstock has a current supply of 20,999,763.5577 with 2,793.930055 in circulation. The last known price of Bitcoin on Rootstock is 50,259.23952118 USD and is up 6.13 over the last 24 hours. It is currently trading on 19 active market(s) with $4,501.88 traded over the last 24 hours. More information can be found at https://rootstock.io/.",
+      "slug": "rsk-smart-bitcoin",
+      "logo": "https://s2.coinmarketcap.com/static/img/coins/64x64/3626.png",
+      "subreddit": "rootstock",
+      "notice": "",
+      "tags": [
+        "mineable",
+        "defi",
+        "ethereum-ecosystem",
+        "solana-ecosystem",
+        "arbitrum-ecosystem",
+        "bitcoin-ecosystem",
+        "base-ecosystem",
+        "rehypothecated-crypto",
+        "rootstock-rsk-ecosystem"
+      ],
+      "tag-names": [
+        "Mineable",
+        "DeFi",
+        "Ethereum Ecosystem",
+        "Solana Ecosystem",
+        "Arbitrum Ecosystem",
+        "Bitcoin Ecosystem",
+        "Base Ecosystem",
+        "Rehypothecated Crypto",
+        "Rootstock RSK Ecosystem"
+      ],
+      "tag-groups": [
+        "OTHERS",
+        "CATEGORY",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "CATEGORY",
+        "PLATFORM"
+      ],
+      "urls": {
+        "website": [
+          "https://rootstock.io/",
+          "https://rootstock.io/rbtc/"
+        ],
+        "twitter": [
+          "https://twitter.com/rootstock_io"
+        ],
+        "message_board": [
+          "https://rootstock.io/blog/"
+        ],
+        "chat": [
+          "http://discord.gg/rootstock",
+          "https://t.me/rskofficialcommunity"
+        ],
+        "facebook": [],
+        "explorer": [
+          "https://rootstock.blockscout.com/",
+          "https://explorer.rootstock.io/",
+          "https://explorer.testnet.rsk.co",
+          "https://solscan.io/token/8yev7nLen2PFN2uYGhzsUbu243wMa9z4ZrCwuXs6DEQw"
+        ],
+        "reddit": [
+          "https://reddit.com/r/rootstock"
+        ],
+        "technical_doc": [
+          "https://dev.rootstock.io/"
+        ],
+        "source_code": [
+          "https://github.com/rsksmart"
+        ],
+        "announcement": [
+          "https://rootstock.io/rbtc/"
+        ]
+      },
+      "platform": {
+        "id": "3626",
+        "name": "Bitcoin on Rootstock",
+        "symbol": "rBTC",
+        "slug": "rsk-smart-bitcoin"
+      },
+      "date_added": "2018-12-05T00:00:00.000Z",
+      "twitter_username": "rootstock_io",
+      "is_hidden": 0,
+      "date_launched": "2018-01-16T00:00:00.000Z",
+      "contract_address": [
+        {
+          "contract_address": "0x1e44f98cC78d505A61F63b26D13b116CF51dbB87",
+          "platform": {
+            "name": "Ethereum",
+            "coin": {
+              "id": "1027",
+              "name": "Ethereum",
+              "symbol": "ETH",
+              "slug": "ethereum"
+            }
+          }
+        },
+        {
+          "contract_address": "8yev7nLen2PFN2uYGhzsUbu243wMa9z4ZrCwuXs6DEQw",
+          "platform": {
+            "name": "Solana",
+            "coin": {
+              "id": "5426",
+              "name": "Solana",
+              "symbol": "SOL",
+              "slug": "solana"
+            }
+          }
+        },
+        {
+          "contract_address": "0x441Fcb23dFe8289cf572126FEDCf450974ADc891",
+          "platform": {
+            "name": "Arbitrum",
+            "coin": {
+              "id": "11841",
+              "name": "Arbitrum",
+              "symbol": "ARB",
+              "slug": "arbitrum"
+            }
+          }
+        },
+        {
+          "contract_address": "0x0000000000000000000000000000000001000006",
+          "platform": {
+            "name": "Rootstock RSK",
+            "coin": {
+              "id": "15164",
+              "name": "RSK blockchain",
+              "symbol": "RSK",
+              "slug": "rsk"
+            }
+          }
+        },
+        {
+          "contract_address": "0x441Fcb23dFe8289cf572126FEDCf450974ADc891",
+          "platform": {
+            "name": "Base",
+            "coin": {
+              "id": "27716",
+              "name": "Base",
+              "symbol": "-",
+              "slug": "base"
+            }
+          }
+        }
+      ],
+      "self_reported_circulating_supply": 1006.7,
+      "self_reported_tags": [
+        "PoW",
+        "Asset Management",
+        "Store Of Value",
+        "AI & Big Data",
+        "Distributed Computing",
+        "DeFi",
+        "Smart Contracts",
+        "Ethereum Ecosystem",
+        "Binance Chain",
+        "Sidechain",
+        "Solana Ecosystem",
+        "Wrapped Tokens",
+        "Web3",
+        "Arbitrum Ecosystem",
+        "Base Ecosystem",
+        "Rootstock RSK Ecosystem"
+      ],
+      "self_reported_market_cap": 50595976.42597608,
+      "infinite_supply": false
+    },
+    "3717": {
+      "id": 3717,
+      "name": "Wrapped Bitcoin",
+      "symbol": "WBTC",
+      "category": "token",
+      "description": "Wrapped Bitcoin (WBTC) is a cryptocurrency launched in 2019and operates on the Ethereum platform. Wrapped Bitcoin has a current supply of 117,788.12594476. The last known price of Wrapped Bitcoin is 50,488.51437386 USD and is up 7.73 over the last 24 hours. It is currently trading on 2743 active market(s) with $228,371,223.63 traded over the last 24 hours. More information can be found at https://wbtc.network.",
+      "slug": "wrapped-bitcoin",
+      "logo": "https://s2.coinmarketcap.com/static/img/coins/64x64/3717.png",
+      "subreddit": "",
+      "notice": "",
+      "tags": [
+        "medium-of-exchange",
+        "defi",
+        "privacy",
+        "ethereum-ecosystem",
+        "waves-ecosystem",
+        "avalanche-ecosystem",
+        "solana-ecosystem",
+        "wrapped-tokens",
+        "polygon-ecosystem",
+        "fantom-ecosystem",
+        "terra-ecosystem",
+        "near-protocol-ecosystem",
+        "arbitrum-ecosystem",
+        "iotex-ecosystem",
+        "zilliqa-ecosystem",
+        "harmony-ecosystem",
+        "moonriver-ecosystem",
+        "cronos-ecosystem",
+        "moonbeam-ecosystem",
+        "everscale-ecosystem",
+        "velas-ecosystem",
+        "ethereum-pow-ecosystem",
+        "sui-ecosystem",
+        "optimism-ecosystem",
+        "osmosis-ecosystem",
+        "bitcoin-ecosystem",
+        "ftx-bankruptcy-estate",
+        "zksync-era-ecosystem",
+        "toncoin-ecosystem",
+        "move-vm",
+        "rehypothecated-crypto",
+        "viction-ecosystem",
+        "conflux-ecosystem",
+        "kcc-ecosystem",
+        "tron20-ecosystem",
+        "telos-ecosystem",
+        "aurora-ecosystem",
+        "metis-andromeda-ecosystem",
+        "stacks-ecosystem",
+        "starknet-ecosystem",
+        "merlin-ecosystem",
+        "b²-network-ecosystem",
+        "world-liberty-financial-portfolio",
+        "binance-ecosystem",
+        "binance-listing",
+        "etherlink-ecosystem",
+        "unichain-ecosystem",
+        "monad-ecosystem",
+        "xlayer-ecosystem"
+      ],
+      "tag-names": [
+        "Medium of Exchange",
+        "DeFi",
+        "Privacy",
+        "Ethereum Ecosystem",
+        "Waves Ecosystem",
+        "Avalanche Ecosystem",
+        "Solana Ecosystem",
+        "Wrapped Tokens",
+        "Polygon Ecosystem",
+        "Fantom Ecosystem",
+        "Terra Ecosystem",
+        "Near Protocol Ecosystem",
+        "Arbitrum Ecosystem",
+        "IoTeX Ecosystem",
+        "Zilliqa Ecosystem",
+        "Harmony Ecosystem",
+        "Moonriver Ecosystem",
+        "Cronos Ecosystem",
+        "Moonbeam Ecosystem",
+        "Everscale Ecosystem",
+        "Velas Ecosystem",
+        "Ethereum PoW Ecosystem",
+        "Sui Ecosystem",
+        "Optimism Ecosystem",
+        "Osmosis Ecosystem",
+        "Bitcoin Ecosystem",
+        "FTX Bankruptcy Estate ",
+        "zkSync Era Ecosystem",
+        "Toncoin Ecosystem",
+        "MoveVM (MVM)",
+        "Rehypothecated Crypto",
+        "Viction Ecosystem",
+        "Conflux Ecosystem",
+        "KCC Ecosystem",
+        "Tron20 Ecosystem",
+        "Telos Ecosystem",
+        "Aurora Ecosystem",
+        "Metis Andromeda Ecosystem",
+        "Stacks Ecosystem",
+        "Starknet Ecosystem",
+        "Merlin Ecosystem",
+        "B² Network Ecosystem",
+        "World Liberty Financial Portfolio",
+        "Binance Ecosystem",
+        "Binance Listing",
+        "Etherlink Ecosystem",
+        "Unichain Ecosystem",
+        "Monad Ecosystem",
+        "Xlayer Ecosystem"
+      ],
+      "tag-groups": [
+        "INDUSTRY",
+        "CATEGORY",
+        "CATEGORY",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "CATEGORY",
+        "PLATFORM",
+        "PLATFORM",
+        "CATEGORY",
+        "CATEGORY",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "CATEGORY",
+        "CATEGORY",
+        "CATEGORY",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "CATEGORY"
+      ],
+      "urls": {
+        "website": [
+          "https://wbtc.network"
+        ],
+        "twitter": [
+          "https://twitter.com/WrappedBTC"
+        ],
+        "message_board": [
+          "https://wbtc-network.medium.com/"
+        ],
+        "chat": [
+          "https://t.me/wbtc_community"
+        ],
+        "facebook": [],
+        "explorer": [
+          "https://etherscan.io/token/0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
+          "https://solscan.io/token/5XZw2LKTyrfvfiskJ78AMpackRjPcyCif1WhUsPDuVqQ",
+          "https://nearblocks.io/token/2260fac5e5542a773aa44fbcfedf7c193bc2c599.factory.bridge.near",
+          "https://enjinx.io/en-GB/eth/token/0x2260fac5e5542a773aa44fbcfedf7c193bc2c599"
+        ],
+        "reddit": [],
+        "technical_doc": [
+          "https://www.wbtc.network/assets/wrapped-tokens-whitepaper.pdf"
+        ],
+        "source_code": [],
+        "announcement": [
+          "https://wbtc.network/"
+        ]
+      },
+      "platform": {
+        "id": "1027",
+        "name": "Ethereum",
+        "symbol": "ETH",
+        "slug": "ethereum",
+        "token_address": "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599"
+      },
+      "date_added": "2019-01-30T00:00:00.000Z",
+      "twitter_username": "WrappedBTC",
+      "is_hidden": 0,
+      "date_launched": "2019-01-30T00:00:00.000Z",
+      "contract_address": [
+        {
+          "contract_address": "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
+          "platform": {
+            "name": "Ethereum",
+            "coin": {
+              "id": "1027",
+              "name": "Ethereum",
+              "symbol": "ETH",
+              "slug": "ethereum"
+            }
+          }
+        },
+        {
+          "contract_address": "0x503b2ddc059b81788fd1239561596614b27faade",
+          "platform": {
+            "name": "Viction",
+            "coin": {
+              "id": "2570",
+              "name": "Viction",
+              "symbol": "VIC",
+              "slug": "viction"
+            }
+          }
+        },
+        {
+          "contract_address": "5XZw2LKTyrfvfiskJ78AMpackRjPcyCif1WhUsPDuVqQ",
+          "platform": {
+            "name": "Solana",
+            "coin": {
+              "id": "5426",
+              "name": "Solana",
+              "symbol": "SOL",
+              "slug": "solana"
+            }
+          }
+        },
+        {
+          "contract_address": "terra1aa7upykmmqqc63l924l5qfap8mrmx5rfdm0v55",
+          "platform": {
+            "name": "Terra Classic",
+            "coin": {
+              "id": "4172",
+              "name": "Terra Classic",
+              "symbol": "LUNC",
+              "slug": "terra-luna"
+            }
+          }
+        },
+        {
+          "contract_address": "CPhNn4f754kvEvt7UFbC5NScGT7BNWuZivuEwPF2BpPY",
+          "platform": {
+            "name": "Waves",
+            "coin": {
+              "id": "1274",
+              "name": "Waves",
+              "symbol": "WAVES",
+              "slug": "waves"
+            }
+          }
+        },
+        {
+          "contract_address": "0x321162Cd933E2Be498Cd2267a90534A804051b11",
+          "platform": {
+            "name": "Fantom",
+            "coin": {
+              "id": "3513",
+              "name": "Fantom (Migrated to Sonic)",
+              "symbol": "FTM",
+              "slug": "fantom"
+            }
+          }
+        },
+        {
+          "contract_address": "0x1bfd67037b42cf73acf2047067bd4f2c47d9bfd6",
+          "platform": {
+            "name": "Polygon",
+            "coin": {
+              "id": "28321",
+              "name": "Polygon (prev. MATIC)",
+              "symbol": "POL",
+              "slug": "polygon-ecosystem-token"
+            }
+          }
+        },
+        {
+          "contract_address": "0x408d4cd0adb7cebd1f1a1c33a0ba2098e1295bab",
+          "platform": {
+            "name": "Avalanche C-Chain",
+            "coin": {
+              "id": "5805",
+              "name": "Avalanche",
+              "symbol": "AVAX",
+              "slug": "avalanche"
+            }
+          }
+        },
+        {
+          "contract_address": "0x1f545487c62e5acfea45dcadd9c627361d1616d8",
+          "platform": {
+            "name": "Conflux",
+            "coin": {
+              "id": "7334",
+              "name": "Conflux",
+              "symbol": "CFX",
+              "slug": "conflux-network"
+            }
+          }
+        },
+        {
+          "contract_address": "0x68f180fcce6836688e9084f035309e29bf0a2095",
+          "platform": {
+            "name": "Optimism",
+            "coin": {
+              "id": "11840",
+              "name": "Optimism",
+              "symbol": "OP",
+              "slug": "optimism-ethereum"
+            }
+          }
+        },
+        {
+          "contract_address": "0xfA93C12Cd345c658bc4644D1D4E1B9615952258C",
+          "platform": {
+            "name": "KCC",
+            "coin": {
+              "id": "2087",
+              "name": "KuCoin Token",
+              "symbol": "KCS",
+              "slug": "kucoin-token"
+            }
+          }
+        },
+        {
+          "contract_address": "TYhWwKpw43ENFWBTGpzLHn3882f2au7SMi",
+          "platform": {
+            "name": "Tron20",
+            "coin": {
+              "id": "1958",
+              "name": "TRON",
+              "symbol": "TRX",
+              "slug": "tron"
+            }
+          }
+        },
+        {
+          "contract_address": "0x3095c7557bcb296ccc6e363de01b760ba031f2d9",
+          "platform": {
+            "name": "Harmony",
+            "coin": {
+              "id": "3945",
+              "name": "Harmony",
+              "symbol": "ONE",
+              "slug": "harmony"
+            }
+          }
+        },
+        {
+          "contract_address": "zil1wha8mzaxhm22dpm5cav2tepuldnr8kwkvmqtjq",
+          "platform": {
+            "name": "Zilliqa",
+            "coin": {
+              "id": "2469",
+              "name": "Zilliqa",
+              "symbol": "ZIL",
+              "slug": "zilliqa"
+            }
+          }
+        },
+        {
+          "contract_address": "0x922d641a426dcffaef11680e5358f34d97d112e1",
+          "platform": {
+            "name": "Moonbeam",
+            "coin": {
+              "id": "6836",
+              "name": "Moonbeam",
+              "symbol": "GLMR",
+              "slug": "moonbeam"
+            }
+          }
+        },
+        {
+          "contract_address": "0x2f2a2543B76A4166549F7aaB2e75Bef0aefC5B0f",
+          "platform": {
+            "name": "Arbitrum",
+            "coin": {
+              "id": "11841",
+              "name": "Arbitrum",
+              "symbol": "ARB",
+              "slug": "arbitrum"
+            }
+          }
+        },
+        {
+          "contract_address": "0x78f811a431d248c1edcf6d95ec8551879b2897c3",
+          "platform": {
+            "name": "Moonriver",
+            "coin": {
+              "id": "9285",
+              "name": "Moonriver",
+              "symbol": "MOVR",
+              "slug": "moonriver"
+            }
+          }
+        },
+        {
+          "contract_address": "0xC7b93720F73b037394cE00f954f849Ed484a3dEA",
+          "platform": {
+            "name": "IoTex",
+            "coin": {
+              "id": "2777",
+              "name": "IoTeX",
+              "symbol": "IOTX",
+              "slug": "iotex"
+            }
+          }
+        },
+        {
+          "contract_address": "2260fac5e5542a773aa44fbcfedf7c193bc2c599.factory.bridge.near",
+          "platform": {
+            "name": "Near",
+            "coin": {
+              "id": "6535",
+              "name": "NEAR Protocol",
+              "symbol": "NEAR",
+              "slug": "near-protocol"
+            }
+          }
+        },
+        {
+          "contract_address": "0x7627b27594bc71e6Ab0fCE755aE8931EB1E12DAC",
+          "platform": {
+            "name": "Telos",
+            "coin": {
+              "id": "4660",
+              "name": "Telos",
+              "symbol": "TLOS",
+              "slug": "telos"
+            }
+          }
+        },
+        {
+          "contract_address": "0x313dbD8e65C6499dE939e5317cA97Ccc6eD4c621",
+          "platform": {
+            "name": "Velas",
+            "coin": {
+              "id": "4747",
+              "name": "Velas",
+              "symbol": "VLX",
+              "slug": "velas"
+            }
+          }
+        },
+        {
+          "contract_address": "0x062E66477Faf219F25D27dCED647BF57C3107d52",
+          "platform": {
+            "name": "Cronos",
+            "coin": {
+              "id": "3635",
+              "name": "Cronos",
+              "symbol": "CRO",
+              "slug": "cronos"
+            }
+          }
+        },
+        {
+          "contract_address": "factory/osmo1z0qrq605sjgcqpylfl4aa6s90x738j7m58wyatt0tdzflg2ha26q67k743/wbtc",
+          "platform": {
+            "name": "Osmosis",
+            "coin": {
+              "id": "12220",
+              "name": "Osmosis",
+              "symbol": "OSMO",
+              "slug": "osmosis"
+            }
+          }
+        },
+        {
+          "contract_address": "0xf4eb217ba2454613b15dbdea6e5f22276410e89e",
+          "platform": {
+            "name": "Aurora",
+            "coin": {
+              "id": "14803",
+              "name": "Aurora",
+              "symbol": "AURORA",
+              "slug": "aurora-near"
+            }
+          }
+        },
+        {
+          "contract_address": "0xa5B55ab1dAF0F8e1EFc0eB1931a957fd89B918f4",
+          "platform": {
+            "name": "Metis Andromeda",
+            "coin": {
+              "id": "9640",
+              "name": "Metis",
+              "symbol": "METIS",
+              "slug": "metisdao"
+            }
+          }
+        },
+        {
+          "contract_address": "SP3K8BC0PPEVCV7NZ6QSRWPQ2JE9E5B6N3PA0KBR9.token-wbtc",
+          "platform": {
+            "name": "Stacks",
+            "coin": {
+              "id": "4847",
+              "name": "Stacks",
+              "symbol": "STX",
+              "slug": "stacks"
+            }
+          }
+        },
+        {
+          "contract_address": "0:2ba32b75870d572e255809b7b423f30f36dd5dea075bd5f026863fceb81f2bcf",
+          "platform": {
+            "name": "Everscale",
+            "coin": {
+              "id": "7505",
+              "name": "Everscale",
+              "symbol": "EVER",
+              "slug": "everscale"
+            }
+          }
+        },
+        {
+          "contract_address": "0x4bbd68d8b1f25ae7b460e3347c637fe9e7338e0c",
+          "platform": {
+            "name": "EthereumPoW",
+            "coin": {
+              "id": "21296",
+              "name": "EthereumPoW",
+              "symbol": "ETHW",
+              "slug": "ethereum-pow"
+            }
+          }
+        },
+        {
+          "contract_address": "EQDcBkGHmC4pTf34x3Gm05XvepO5w60DNxZ-XT4I6-UGG5L5",
+          "platform": {
+            "name": "TON",
+            "coin": {
+              "id": "11419",
+              "name": "Gram (prev. Toncoin)",
+              "symbol": "GRAM",
+              "slug": "gram"
+            }
+          }
+        },
+        {
+          "contract_address": "0xaafb102dd0902f5055cadecd687fb5b71ca82ef0e0285d90afde828ec58ca96b::btc::BTC",
+          "platform": {
+            "name": "Sui Network",
+            "coin": {
+              "id": "20947",
+              "name": "Sui",
+              "symbol": "SUI",
+              "slug": "sui"
+            }
+          }
+        },
+        {
+          "contract_address": "0xBBeB516fb02a01611cBBE0453Fe3c580D7281011",
+          "platform": {
+            "name": "zkSync Era",
+            "coin": {
+              "id": "24091",
+              "name": "ZKsync",
+              "symbol": "ZK",
+              "slug": "zksync"
+            }
+          }
+        },
+        {
+          "contract_address": "0x03fe2b97c1fd336e750087d68b9b867997fd64a2661ff3ca5a7c771641e8e7ac",
+          "platform": {
+            "name": "Starknet",
+            "coin": {
+              "id": "22691",
+              "name": "Starknet",
+              "symbol": "STRK",
+              "slug": "starknet-token"
+            }
+          }
+        },
+        {
+          "contract_address": "0xf6d226f9dc15d9bb51182815b320d3fbe324e1ba",
+          "platform": {
+            "name": "Merlin",
+            "coin": {
+              "id": "30712",
+              "name": "Merlin Chain",
+              "symbol": "MERL",
+              "slug": "merlin-chain"
+            }
+          }
+        },
+        {
+          "contract_address": "0x0555E30da8f98308EdB960aa94C0Db47230d2B9c",
+          "platform": {
+            "name": "Unichain",
+            "coin": {
+              "id": "7083",
+              "name": "Uniswap",
+              "symbol": "UNI",
+              "slug": "uniswap"
+            }
+          }
+        },
+        {
+          "contract_address": "0x0555E30da8f98308EdB960aa94C0Db47230d2B9c",
+          "platform": {
+            "name": "Monad",
+            "coin": {
+              "id": "30495",
+              "name": "Monad",
+              "symbol": "MON",
+              "slug": "monad"
+            }
+          }
+        },
+        {
+          "contract_address": "0xbfc94cd2b1e55999cfc7347a9313e88702b83d0f",
+          "platform": {
+            "name": "Etherlink",
+            "coin": {
+              "id": "2011",
+              "name": "Tezos",
+              "symbol": "XTZ",
+              "slug": "tezos"
+            }
+          }
+        }
+      ],
+      "self_reported_circulating_supply": 125330,
+      "self_reported_tags": [
+        "Store Of Value",
+        "DeFi",
+        "Smart Contracts",
+        "Stablecoin",
+        "Token"
+      ],
+      "self_reported_market_cap": 6331168654.029783,
+      "infinite_supply": false
+    },
+    "4023": {
+      "id": 4023,
+      "name": "Bitcoin BEP2",
+      "symbol": "BTCB",
+      "category": "token",
+      "description": "Bitcoin BEP2 (BTCB) is a cryptocurrency and operates on the BNB Smart Chain (BEP20) platform. Bitcoin BEP2 has a current supply of 65,300.96996478 with 65,216.22518306 in circulation. The last known price of Bitcoin BEP2 is 50,598.6785095 USD and is up 8.17 over the last 24 hours. It is currently trading on 1079 active market(s) with $81,425,263.36 traded over the last 24 hours. More information can be found at https://bitcoin.org/en/.",
+      "slug": "bitcoin-bep2",
+      "logo": "https://s2.coinmarketcap.com/static/img/coins/64x64/4023.png",
+      "subreddit": "",
+      "notice": "",
+      "tags": [
+        "defi",
+        "bnb-chain-ecosystem",
+        "bitcoin-ecosystem",
+        "rehypothecated-crypto"
+      ],
+      "tag-names": [
+        "DeFi",
+        "BNB Chain Ecosystem",
+        "Bitcoin Ecosystem",
+        "Rehypothecated Crypto"
+      ],
+      "tag-groups": [
+        "CATEGORY",
+        "PLATFORM",
+        "PLATFORM",
+        "CATEGORY"
+      ],
+      "urls": {
+        "website": [
+          "https://bitcoin.org/en/"
+        ],
+        "twitter": [],
+        "message_board": [],
+        "chat": [],
+        "facebook": [],
+        "explorer": [
+          "https://explorer.bnbchain.org/asset/BTCB-1DE",
+          "https://explorer.binance.org/asset/BTCB-1DE",
+          "https://bscscan.com/token/0x7130d2a12b9bcbfae4f2634d864a1ee1ce3ead9c"
+        ],
+        "reddit": [],
+        "technical_doc": [],
+        "source_code": [
+          "https://github.com/bitcoin/"
+        ],
+        "announcement": []
+      },
+      "platform": {
+        "id": "1839",
+        "name": "BNB",
+        "symbol": "BNB",
+        "slug": "bnb",
+        "token_address": "0x7130d2a12b9bcbfae4f2634d864a1ee1ce3ead9c"
+      },
+      "date_added": "2019-06-18T00:00:00.000Z",
+      "twitter_username": "",
+      "is_hidden": 0,
+      "contract_address": [
+        {
+          "contract_address": "0x7130d2a12b9bcbfae4f2634d864a1ee1ce3ead9c",
+          "platform": {
+            "name": "BNB Smart Chain (BEP20)",
+            "coin": {
+              "id": "1839",
+              "name": "BNB",
+              "symbol": "BNB",
+              "slug": "bnb"
+            }
+          }
+        },
+        {
+          "contract_address": "BTCB-1DE",
+          "platform": {
+            "name": "BNB Beacon Chain (BEP2)",
+            "coin": {
+              "id": "1839",
+              "name": "BNB",
+              "symbol": "BNB",
+              "slug": "bnb"
+            }
+          }
+        }
+      ],
+      "infinite_supply": false
+    },
+    "9486": {
+      "id": 9486,
+      "name": "Bitcoin TRC20",
+      "symbol": "BTCT",
+      "category": "token",
+      "description": "Bitcoin TRC20 (BTCT) is a cryptocurrency launched in 2020and operates on the Tron20 platform. Bitcoin TRC20 has a current supply of 17,545.3638369. The last known price of Bitcoin TRC20 is 50,695.49052618 USD and is up 7.80 over the last 24 hours. It is currently trading on 10 active market(s) with $369,312.29 traded over the last 24 hours. More information can be found at https://bitcoin.org/en/.",
+      "slug": "bitcoin-trc20",
+      "logo": "https://s2.coinmarketcap.com/static/img/coins/64x64/9486.png",
+      "subreddit": "",
+      "notice": "",
+      "tags": [
+        "defi",
+        "rehypothecated-crypto",
+        "tron20-ecosystem"
+      ],
+      "tag-names": [
+        "DeFi",
+        "Rehypothecated Crypto",
+        "Tron20 Ecosystem"
+      ],
+      "tag-groups": [
+        "CATEGORY",
+        "CATEGORY",
+        "PLATFORM"
+      ],
+      "urls": {
+        "website": [
+          "https://bitcoin.org/en/"
+        ],
+        "twitter": [],
+        "message_board": [],
+        "chat": [],
+        "facebook": [],
+        "explorer": [
+          "https://tronscan.org/#/token20/TN3W4H6rK2ce4vX9YnFQHwKENnHjoxb3m9"
+        ],
+        "reddit": [],
+        "technical_doc": [
+          "https://bitcoin.org/bitcoin.pdf"
+        ],
+        "source_code": [
+          "https://github.com/bitcoin/"
+        ],
+        "announcement": []
+      },
+      "platform": {
+        "id": "1958",
+        "name": "TRON",
+        "symbol": "TRX",
+        "slug": "tron",
+        "token_address": "TN3W4H6rK2ce4vX9YnFQHwKENnHjoxb3m9"
+      },
+      "date_added": "2021-04-29T00:00:00.000Z",
+      "twitter_username": "",
+      "is_hidden": 0,
+      "date_launched": "2020-09-29T00:00:00.000Z",
+      "contract_address": [
+        {
+          "contract_address": "TN3W4H6rK2ce4vX9YnFQHwKENnHjoxb3m9",
+          "platform": {
+            "name": "Tron20",
+            "coin": {
+              "id": "1958",
+              "name": "TRON",
+              "symbol": "TRX",
+              "slug": "tron"
+            }
+          }
+        }
+      ],
+      "self_reported_circulating_supply": 25000,
+      "self_reported_market_cap": 1267394557.1639504,
+      "infinite_supply": false
+    },
+    "20721": {
+      "id": 20721,
+      "name": "Lombard Bridged BTC",
+      "symbol": "BTC.b",
+      "category": "token",
+      "description": "Lombard Bridged BTC (BTC.b) is a cryptocurrency launched in 2025and operates on the Ethereum platform. Lombard Bridged BTC has a current supply of 2,025.49554104. The last known price of Lombard Bridged BTC is 50,320.18873084 USD and is up 7.44 over the last 24 hours. It is currently trading on 128 active market(s) with $1,313,351.74 traded over the last 24 hours. More information can be found at https://www.lombard.finance/.",
+      "slug": "bitcoin-avalanche-bridged",
+      "logo": "https://s2.coinmarketcap.com/static/img/coins/64x64/20721.png",
+      "subreddit": "",
+      "notice": "",
+      "tags": [
+        "defi",
+        "ethereum-ecosystem",
+        "avalanche-ecosystem",
+        "bitcoin-ecosystem",
+        "rehypothecated-crypto",
+        "monad-ecosystem"
+      ],
+      "tag-names": [
+        "DeFi",
+        "Ethereum Ecosystem",
+        "Avalanche Ecosystem",
+        "Bitcoin Ecosystem",
+        "Rehypothecated Crypto",
+        "Monad Ecosystem"
+      ],
+      "tag-groups": [
+        "CATEGORY",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "CATEGORY",
+        "PLATFORM"
+      ],
+      "urls": {
+        "website": [
+          "https://www.lombard.finance/"
+        ],
+        "twitter": [
+          "https://twitter.com/Lombard_Finance"
+        ],
+        "message_board": [
+          "https://www.lombard.finance/blog/"
+        ],
+        "chat": [
+          "https://t.me/+yKL57AkmSg84YTgx"
+        ],
+        "facebook": [],
+        "explorer": [
+          "https://snowscan.xyz/token/0x152b9d0FdC40C096757F570A51E494bd4b943E50",
+          "https://etherscan.io/token/0xb0f70c0bd6fd87dbeb7c10dc692a2a6106817072",
+          "https://monadscan.com/address/0xB0F70C0bD6FD87dbEb7C10dC692a2a6106817072",
+          "https://mega.etherscan.io/address/0xB0F70C0bD6FD87dbEb7C10dC692a2a6106817072",
+          "https://katanascan.com/address/0xB0F70C0bD6FD87dbEb7C10dC692a2a6106817072"
+        ],
+        "reddit": [],
+        "technical_doc": [
+          "https://docs.lombard.finance/"
+        ],
+        "source_code": [
+          "https://github.com/lombard-finance"
+        ],
+        "announcement": [
+          "https://www.lombard.finance/blog/lombard-acquires-btcb-from-ava-labs/"
+        ]
+      },
+      "platform": {
+        "id": "1027",
+        "name": "Ethereum",
+        "symbol": "ETH",
+        "slug": "ethereum",
+        "token_address": "0xB0F70C0bD6FD87dbEb7C10dC692a2a6106817072"
+      },
+      "date_added": "2022-06-22T17:15:22.000Z",
+      "twitter_username": "Lombard_Finance",
+      "is_hidden": 0,
+      "date_launched": "2025-10-14T00:00:00.000Z",
+      "contract_address": [
+        {
+          "contract_address": "0xB0F70C0bD6FD87dbEb7C10dC692a2a6106817072",
+          "platform": {
+            "name": "Ethereum",
+            "coin": {
+              "id": "1027",
+              "name": "Ethereum",
+              "symbol": "ETH",
+              "slug": "ethereum"
+            }
+          }
+        },
+        {
+          "contract_address": "0x152b9d0FdC40C096757F570A51E494bd4b943E50",
+          "platform": {
+            "name": "Avalanche C-Chain",
+            "coin": {
+              "id": "5805",
+              "name": "Avalanche",
+              "symbol": "AVAX",
+              "slug": "avalanche"
+            }
+          }
+        },
+        {
+          "contract_address": "0xB0F70C0bD6FD87dbEb7C10dC692a2a6106817072",
+          "platform": {
+            "name": "Monad",
+            "coin": {
+              "id": "30495",
+              "name": "Monad",
+              "symbol": "MON",
+              "slug": "monad"
+            }
+          }
+        },
+        {
+          "contract_address": "0xB0F70C0bD6FD87dbEb7C10dC692a2a6106817072",
+          "platform": {
+            "name": "MegaETH",
+            "coin": {
+              "id": "38770",
+              "name": "MegaETH",
+              "symbol": "MEGA",
+              "slug": "megaeth"
+            }
+          }
+        },
+        {
+          "contract_address": "0xB0F70C0bD6FD87dbEb7C10dC692a2a6106817072",
+          "platform": {
+            "name": "Katana",
+            "coin": {
+              "id": "38769",
+              "name": "Katana",
+              "symbol": "KAT",
+              "slug": "katana-network"
+            }
+          }
+        },
+        {
+          "contract_address": "0xB0F70C0bD6FD87dbEb7C10dC692a2a6106817072",
+          "platform": {
+            "name": "Stable",
+            "coin": {
+              "id": "38517",
+              "name": "USDT0",
+              "symbol": "USDT0",
+              "slug": "usdt0"
+            }
+          }
+        }
+      ],
+      "self_reported_tags": [
+        "DeFi"
+      ],
+      "infinite_supply": false
+    },
+    "23047": {
+      "id": 23047,
+      "name": "Indigo Protocol - iBTC",
+      "symbol": "IBTC",
+      "category": "token",
+      "description": "Indigo Protocol - iBTC (IBTC) is a cryptocurrency launched in 2022and operates on the Cardano platform. Indigo Protocol - iBTC has a current supply of 0. The last known price of Indigo Protocol - iBTC is 47,888.83071715 USD and is down -0.21 over the last 24 hours. It is currently trading on 11 active market(s) with $2,494.94 traded over the last 24 hours. More information can be found at https://indigoprotocol.io/.",
+      "slug": "indigo-protocol-ibtc",
+      "logo": "https://s2.coinmarketcap.com/static/img/coins/64x64/23047.png",
+      "subreddit": "",
+      "notice": "",
+      "tags": [
+        "cardano-ecosystem"
+      ],
+      "tag-names": [
+        "Cardano Ecosystem"
+      ],
+      "tag-groups": [
+        "PLATFORM"
+      ],
+      "urls": {
+        "website": [
+          "https://indigoprotocol.io/"
+        ],
+        "twitter": [
+          "https://twitter.com/Indigo_protocol"
+        ],
+        "message_board": [
+          "https://indigoprotocol1.medium.com/"
+        ],
+        "chat": [
+          "https://discord.gg/indigoprotocol",
+          "https://t.me/indigo_protocol"
+        ],
+        "facebook": [],
+        "explorer": [
+          "https://cardanoscan.io/token/f66d78b4a3cb3d37afa0ec36461e51ecbde00f26c8f0a68f94b6988069425443",
+          "https://cexplorer.io/asset/asset1kfw6plmuzggq7uv90hhvky5p6xycax3l4mru58"
+        ],
+        "reddit": [],
+        "technical_doc": [
+          "https://indigoprotocol.io/paper"
+        ],
+        "source_code": [],
+        "announcement": []
+      },
+      "platform": {
+        "id": "2010",
+        "name": "Cardano",
+        "symbol": "ADA",
+        "slug": "cardano",
+        "token_address": "f66d78b4a3cb3d37afa0ec36461e51ecbde00f26c8f0a68f94b6988069425443"
+      },
+      "date_added": "2022-12-22T09:28:22.000Z",
+      "twitter_username": "Indigo_protocol",
+      "is_hidden": 0,
+      "date_launched": "2022-11-20T00:00:00.000Z",
+      "contract_address": [
+        {
+          "contract_address": "f66d78b4a3cb3d37afa0ec36461e51ecbde00f26c8f0a68f94b6988069425443",
+          "platform": {
+            "name": "Cardano",
+            "coin": {
+              "id": "2010",
+              "name": "Cardano",
+              "symbol": "ADA",
+              "slug": "cardano"
+            }
+          }
+        }
+      ],
+      "infinite_supply": false
+    },
+    "26133": {
+      "id": 26133,
+      "name": "tBTC",
+      "symbol": "tBTC",
+      "category": "token",
+      "description": "tBTC (tBTC) is a cryptocurrency launched in 2023and operates on the Ethereum platform. tBTC has a current supply of 6,814.80704346. The last known price of tBTC is 50,006.00303782 USD and is up 6.83 over the last 24 hours. It is currently trading on 210 active market(s) with $7,813,773.66 traded over the last 24 hours. More information can be found at https://www.threshold.network.",
+      "slug": "tbtc-token",
+      "logo": "https://s2.coinmarketcap.com/static/img/coins/64x64/26133.png",
+      "subreddit": "thresholdnetwork",
+      "notice": "",
+      "tags": [
+        "defi",
+        "ethereum-ecosystem",
+        "solana-ecosystem",
+        "polygon-ecosystem",
+        "arbitrum-ecosystem",
+        "optimism-ecosystem",
+        "bitcoin-ecosystem",
+        "base-ecosystem",
+        "rehypothecated-crypto",
+        "starknet-ecosystem"
+      ],
+      "tag-names": [
+        "DeFi",
+        "Ethereum Ecosystem",
+        "Solana Ecosystem",
+        "Polygon Ecosystem",
+        "Arbitrum Ecosystem",
+        "Optimism Ecosystem",
+        "Bitcoin Ecosystem",
+        "Base Ecosystem",
+        "Rehypothecated Crypto",
+        "Starknet Ecosystem"
+      ],
+      "tag-groups": [
+        "CATEGORY",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "CATEGORY",
+        "PLATFORM"
+      ],
+      "urls": {
+        "website": [
+          "https://www.threshold.network",
+          "https://dashboard.threshold.network/tbtc"
+        ],
+        "twitter": [
+          "https://twitter.com/tBTC_project"
+        ],
+        "message_board": [
+          "https://forum.threshold.network/"
+        ],
+        "chat": [
+          "https://discord.gg/threshold",
+          "https://t.me/@thresholdnetwork"
+        ],
+        "facebook": [],
+        "explorer": [
+          "https://etherscan.io/token/0x18084fba666a33d37592fa2633fd49a74dd93a88",
+          "https://solscan.io/token/6DNSN2BJsaPFdFFc1zP37kkeNe4Usc1Sqkzr9C9vPWcU",
+          "https://etherscan.io/address/0x18084fba666a33d37592fa2633fd49a74dd93a88"
+        ],
+        "reddit": [
+          "https://reddit.com/r/thresholdnetwork"
+        ],
+        "technical_doc": [
+          "https://docs.threshold.network/applications/tbtc-v2"
+        ],
+        "source_code": [
+          "https://github.com/keep-network/tbtc-v2"
+        ],
+        "announcement": [
+          "https://threshold.network/blog"
+        ]
+      },
+      "platform": {
+        "id": "1027",
+        "name": "Ethereum",
+        "symbol": "ETH",
+        "slug": "ethereum",
+        "token_address": "0x18084fba666a33d37592fa2633fd49a74dd93a88"
+      },
+      "date_added": "2023-05-29T05:04:40.000Z",
+      "twitter_username": "tBTC_project",
+      "is_hidden": 0,
+      "date_launched": "2023-01-30T00:00:00.000Z",
+      "contract_address": [
+        {
+          "contract_address": "0x18084fba666a33d37592fa2633fd49a74dd93a88",
+          "platform": {
+            "name": "Ethereum",
+            "coin": {
+              "id": "1027",
+              "name": "Ethereum",
+              "symbol": "ETH",
+              "slug": "ethereum"
+            }
+          }
+        },
+        {
+          "contract_address": "6DNSN2BJsaPFdFFc1zP37kkeNe4Usc1Sqkzr9C9vPWcU",
+          "platform": {
+            "name": "Solana",
+            "coin": {
+              "id": "5426",
+              "name": "Solana",
+              "symbol": "SOL",
+              "slug": "solana"
+            }
+          }
+        },
+        {
+          "contract_address": "0x236aa50979D5f3De3Bd1Eeb40E81137F22ab794b",
+          "platform": {
+            "name": "Polygon",
+            "coin": {
+              "id": "28321",
+              "name": "Polygon (prev. MATIC)",
+              "symbol": "POL",
+              "slug": "polygon-ecosystem-token"
+            }
+          }
+        },
+        {
+          "contract_address": "0x6c84a8f1c29108F47a79964b5Fe888D4f4D0dE40",
+          "platform": {
+            "name": "Optimism",
+            "coin": {
+              "id": "11840",
+              "name": "Optimism",
+              "symbol": "OP",
+              "slug": "optimism-ethereum"
+            }
+          }
+        },
+        {
+          "contract_address": "0x6c84a8f1c29108f47a79964b5fe888d4f4d0de40",
+          "platform": {
+            "name": "Arbitrum",
+            "coin": {
+              "id": "11841",
+              "name": "Arbitrum",
+              "symbol": "ARB",
+              "slug": "arbitrum"
+            }
+          }
+        },
+        {
+          "contract_address": "0x04daa17763b286d1e59b97c283c0b8c949994c361e426a28f743c67bdfe9a32f",
+          "platform": {
+            "name": "Starknet",
+            "coin": {
+              "id": "22691",
+              "name": "Starknet",
+              "symbol": "STRK",
+              "slug": "starknet-token"
+            }
+          }
+        },
+        {
+          "contract_address": "0x236aa50979d5f3de3bd1eeb40e81137f22ab794b",
+          "platform": {
+            "name": "Base",
+            "coin": {
+              "id": "27716",
+              "name": "Base",
+              "symbol": "-",
+              "slug": "base"
+            }
+          }
+        }
+      ],
+      "self_reported_circulating_supply": 6080.1,
+      "self_reported_tags": [
+        "DeFi",
+        "Ethereum Ecosystem",
+        "Polkadot Ecosystem",
+        "Solana Ecosystem",
+        "Lending & Borrowing",
+        "Wrapped Tokens",
+        "Polygon Ecosystem",
+        "Web3",
+        "Arbitrum Ecosystem",
+        "Sui Ecosystem",
+        "Optimism Ecosystem",
+        "Bitcoin Ecosystem",
+        "Base Ecosystem",
+        "Starknet Ecosystem",
+        "BTCfi",
+        "Tokenized Assets"
+      ],
+      "self_reported_market_cap": 304130748.19378716,
+      "infinite_supply": false
+    },
+    "26597": {
+      "id": 26597,
+      "name": "XenBitcoin",
+      "symbol": "XBTC",
+      "category": "token",
+      "description": "XenBitcoin (XBTC) is a cryptocurrency and operates on the PulseChain platform. XenBitcoin has a current supply of 10,500,000 with 0 in circulation. The last known price of XenBitcoin is 50,513.60368139 USD and is up 8.20 over the last 24 hours. It is currently trading on 9 active market(s) with $1,132,941.87 traded over the last 24 hours. More information can be found at https://www.xenbtc.info/.",
+      "slug": "xen-bitcoin",
+      "logo": "https://s2.coinmarketcap.com/static/img/coins/64x64/26597.png",
+      "subreddit": "",
+      "notice": "",
+      "tags": [
+        "pulsechain-ecosystem"
+      ],
+      "tag-names": [
+        "Pulsechain Ecosystem"
+      ],
+      "tag-groups": [
+        "PLATFORM"
+      ],
+      "urls": {
+        "website": [
+          "https://www.xenbtc.info/"
+        ],
+        "twitter": [
+          "https://twitter.com/Xen_Bitcoin"
+        ],
+        "message_board": [],
+        "chat": [
+          "https://t.me/Xen_Bitcoin"
+        ],
+        "facebook": [],
+        "explorer": [
+          "https://scan.pulsechain.com/token/0xB971a3429c04d96F8a75EDaC7bc79e7C4672b4E6",
+          "https://scan.pulsechain.com/address/0xB971a3429c04d96F8a75EDaC7bc79e7C4672b4E6"
+        ],
+        "reddit": [],
+        "technical_doc": [],
+        "source_code": [],
+        "announcement": []
+      },
+      "platform": {
+        "id": "11145",
+        "name": "Pulsechain",
+        "symbol": "PLS",
+        "slug": "pulsechain",
+        "token_address": "0xB971a3429c04d96F8a75EDaC7bc79e7C4672b4E6"
+      },
+      "date_added": "2023-06-02T08:11:04.000Z",
+      "twitter_username": "Xen_Bitcoin",
+      "is_hidden": 0,
+      "contract_address": [
+        {
+          "contract_address": "0xB971a3429c04d96F8a75EDaC7bc79e7C4672b4E6",
+          "platform": {
+            "name": "PulseChain",
+            "coin": {
+              "id": "11145",
+              "name": "Pulsechain",
+              "symbol": "PLS",
+              "slug": "pulsechain"
+            }
+          }
+        }
+      ],
+      "infinite_supply": false
+    },
+    "28909": {
+      "id": 28909,
+      "name": "Chain-key Bitcoin",
+      "symbol": "CKBTC",
+      "category": "token",
+      "description": "Chain-key Bitcoin (CKBTC) is a cryptocurrency launched in 2023and operates on the ICP platform. Chain-key Bitcoin has a current supply of 233.38571394 with 253.07 in circulation. The last known price of Chain-key Bitcoin is 49,976.86253176 USD and is up 9.52 over the last 24 hours. It is currently trading on 7 active market(s) with $6,382.17 traded over the last 24 hours. More information can be found at https://internetcomputer.org/ckbtc/.",
+      "slug": "chain-key-bitcoin",
+      "logo": "https://s2.coinmarketcap.com/static/img/coins/64x64/28909.png",
+      "subreddit": "",
+      "notice": "",
+      "tags": [
+        "defi",
+        "icp-ecosystem",
+        "internet-computer-ecosystem",
+        "depin",
+        "rehypothecated-crypto"
+      ],
+      "tag-names": [
+        "DeFi",
+        "[Deprecated] ICP Ecosystem",
+        "Internet Computer Ecosystem",
+        "DePIN",
+        "Rehypothecated Crypto"
+      ],
+      "tag-groups": [
+        "CATEGORY",
+        "PLATFORM",
+        "PLATFORM",
+        "INDUSTRY",
+        "CATEGORY"
+      ],
+      "urls": {
+        "website": [
+          "https://internetcomputer.org/ckbtc/"
+        ],
+        "twitter": [
+          "https://twitter.com/dfinity"
+        ],
+        "message_board": [],
+        "chat": [
+          "https://medium.com/dfinity"
+        ],
+        "facebook": [],
+        "explorer": [
+          "https://dashboard.internetcomputer.org/canister/mxzaz-hqaaa-aaaar-qaada-cai"
+        ],
+        "reddit": [],
+        "technical_doc": [
+          "https://docs.internetcomputer.org/defi/chain-key-tokens/ckbtc/overview"
+        ],
+        "source_code": [
+          "https://github.com/dfinity/ic/tree/master/rs/bitcoin/ckbtc"
+        ],
+        "announcement": []
+      },
+      "platform": {
+        "id": "8916",
+        "name": "Internet Computer",
+        "symbol": "ICP",
+        "slug": "internet-computer",
+        "token_address": "mxzaz-hqaaa-aaaar-qaada-cai"
+      },
+      "date_added": "2024-01-02T05:48:53.000Z",
+      "twitter_username": "dfinity",
+      "is_hidden": 0,
+      "date_launched": "2023-02-03T00:00:00.000Z",
+      "contract_address": [
+        {
+          "contract_address": "mxzaz-hqaaa-aaaar-qaada-cai",
+          "platform": {
+            "name": "ICP",
+            "coin": {
+              "id": "8916",
+              "name": "Internet Computer",
+              "symbol": "ICP",
+              "slug": "internet-computer"
+            }
+          }
+        }
+      ],
+      "self_reported_circulating_supply": 233.44,
+      "self_reported_tags": [
+        "Cross-Chain",
+        "Rehypothecated Crypto",
+        "BTCfi"
+      ],
+      "self_reported_market_cap": 11697032.107515048,
+      "infinite_supply": false
+    },
+    "28970": {
+      "id": 28970,
+      "name": "teleBTC",
+      "symbol": "TELEBTC",
+      "category": "token",
+      "description": "teleBTC (TELEBTC) is a cryptocurrency launched in 2023and operates on the Polygon platform. teleBTC has a current supply of 0.79515124. The last known price of teleBTC is 50,636.43293132 USD and is up 8.19 over the last 24 hours. It is currently trading on 9 active market(s) with $1,851,383.39 traded over the last 24 hours. More information can be found at http://teleswap.xyz/.",
+      "slug": "telebtc-new",
+      "logo": "https://s2.coinmarketcap.com/static/img/coins/64x64/28970.png",
+      "subreddit": "",
+      "notice": "",
+      "tags": [
+        "defi",
+        "wrapped-tokens",
+        "polygon-ecosystem",
+        "bnb-chain-ecosystem",
+        "rehypothecated-crypto"
+      ],
+      "tag-names": [
+        "DeFi",
+        "Wrapped Tokens",
+        "Polygon Ecosystem",
+        "BNB Chain Ecosystem",
+        "Rehypothecated Crypto"
+      ],
+      "tag-groups": [
+        "CATEGORY",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "CATEGORY"
+      ],
+      "urls": {
+        "website": [
+          "http://teleswap.xyz/"
+        ],
+        "twitter": [
+          "https://twitter.com/teleport_dao"
+        ],
+        "message_board": [
+          "https://blog.teleportdao.xyz/"
+        ],
+        "chat": [
+          "https://discord.com/invite/6RSsgfQgcb"
+        ],
+        "facebook": [],
+        "explorer": [
+          "https://polygonscan.com/token/0x3BF668Fe1ec79a84cA8481CEAD5dbb30d61cC685",
+          "https://bscscan.com/token/0xC58C1117DA964aEbe91fEF88f6f5703e79bdA574"
+        ],
+        "reddit": [],
+        "technical_doc": [
+          "https://docs.teleswap.xyz"
+        ],
+        "source_code": [
+          "https://github.com/TeleportDAO/teleswap-contracts"
+        ],
+        "announcement": []
+      },
+      "platform": {
+        "id": "28321",
+        "name": "Polygon (prev. MATIC)",
+        "symbol": "POL",
+        "slug": "polygon-ecosystem-token",
+        "token_address": "0x3BF668Fe1ec79a84cA8481CEAD5dbb30d61cC685"
+      },
+      "date_added": "2024-01-09T07:40:01.000Z",
+      "twitter_username": "teleport_dao",
+      "is_hidden": 0,
+      "date_launched": "2023-03-15T00:00:00.000Z",
+      "contract_address": [
+        {
+          "contract_address": "0x3BF668Fe1ec79a84cA8481CEAD5dbb30d61cC685",
+          "platform": {
+            "name": "Polygon",
+            "coin": {
+              "id": "28321",
+              "name": "Polygon (prev. MATIC)",
+              "symbol": "POL",
+              "slug": "polygon-ecosystem-token"
+            }
+          }
+        },
+        {
+          "contract_address": "0xC58C1117DA964aEbe91fEF88f6f5703e79bdA574",
+          "platform": {
+            "name": "BNB Smart Chain (BEP20)",
+            "coin": {
+              "id": "1839",
+              "name": "BNB",
+              "symbol": "BNB",
+              "slug": "bnb"
+            }
+          }
+        }
+      ],
+      "infinite_supply": false
+    },
+    "32306": {
+      "id": 32306,
+      "name": "Function",
+      "symbol": "FBTC",
+      "category": "token",
+      "description": "Function (FBTC) is a cryptocurrency launched in 2024and operates on the Ethereum platform. Function has a current supply of 8,175.98292575. The last known price of Function is 50,377.00853864 USD and is up 7.91 over the last 24 hours. It is currently trading on 20 active market(s) with $516,159.60 traded over the last 24 hours. More information can be found at https://www.fxn.xyz/.",
+      "slug": "ignition-fbtc",
+      "logo": "https://s2.coinmarketcap.com/static/img/coins/64x64/32306.png",
+      "subreddit": "",
+      "notice": "",
+      "tags": [
+        "defi",
+        "interoperability",
+        "ethereum-ecosystem",
+        "bitcoin-ecosystem",
+        "rehypothecated-crypto",
+        "mantle-ecosystem"
+      ],
+      "tag-names": [
+        "DeFi",
+        "Interoperability",
+        "Ethereum Ecosystem",
+        "Bitcoin Ecosystem",
+        "Rehypothecated Crypto",
+        "Mantle Ecosystem"
+      ],
+      "tag-groups": [
+        "CATEGORY",
+        "CATEGORY",
+        "PLATFORM",
+        "PLATFORM",
+        "CATEGORY",
+        "PLATFORM"
+      ],
+      "urls": {
+        "website": [
+          "https://www.fxn.xyz/"
+        ],
+        "twitter": [
+          "https://twitter.com/FunctionBTC"
+        ],
+        "message_board": [],
+        "chat": [
+          "https://discord.com/invite/functionbtc",
+          "https://medium.com/@FunctionBTC"
+        ],
+        "facebook": [],
+        "explorer": [
+          "https://etherscan.io/token/0xC96dE26018A54D51c097160568752c4E3BD6C364",
+          "https://etherscan.io/address/0xc96de26018a54d51c097160568752c4e3bd6c364",
+          "https://mantlescan.xyz/address/0xc96de26018a54d51c097160568752c4e3bd6c364"
+        ],
+        "reddit": [],
+        "technical_doc": [
+          "https://fbtc.com/home/FBTC-Whitepaper.pdf"
+        ],
+        "source_code": [
+          "https://github.com/fbtc-xyz/fbtc-contract"
+        ],
+        "announcement": []
+      },
+      "platform": {
+        "id": "1027",
+        "name": "Ethereum",
+        "symbol": "ETH",
+        "slug": "ethereum",
+        "token_address": "0xC96dE26018A54D51c097160568752c4E3BD6C364"
+      },
+      "date_added": "2024-07-21T13:18:42.000Z",
+      "twitter_username": "FunctionBTC",
+      "is_hidden": 0,
+      "date_launched": "2024-07-11T00:00:00.000Z",
+      "contract_address": [
+        {
+          "contract_address": "0xC96dE26018A54D51c097160568752c4E3BD6C364",
+          "platform": {
+            "name": "Ethereum",
+            "coin": {
+              "id": "1027",
+              "name": "Ethereum",
+              "symbol": "ETH",
+              "slug": "ethereum"
+            }
+          }
+        },
+        {
+          "contract_address": "0xc96de26018a54d51c097160568752c4e3bd6c364",
+          "platform": {
+            "name": "Mantle",
+            "coin": {
+              "id": "27075",
+              "name": "Mantle",
+              "symbol": "MNT",
+              "slug": "mantle"
+            }
+          }
+        }
+      ],
+      "infinite_supply": false
+    },
+    "32994": {
+      "id": 32994,
+      "name": "Coinbase Wrapped BTC",
+      "symbol": "CBBTC",
+      "category": "token",
+      "description": "Coinbase Wrapped BTC (CBBTC) is a cryptocurrency launched in 2024and operates on the Ethereum platform. Coinbase Wrapped BTC has a current supply of 103,352.05801572. The last known price of Coinbase Wrapped BTC is 50,164.28770703 USD and is up 6.78 over the last 24 hours. It is currently trading on 796 active market(s) with $455,232,874.53 traded over the last 24 hours. More information can be found at https://coinbase.com/campaigns/cbbtc.",
+      "slug": "coinbase-wrapped-btc",
+      "logo": "https://s2.coinmarketcap.com/static/img/coins/64x64/32994.png",
+      "subreddit": "",
+      "notice": "",
+      "tags": [
+        "defi",
+        "ethereum-ecosystem",
+        "solana-ecosystem",
+        "wrapped-tokens",
+        "arbitrum-ecosystem",
+        "bitcoin-ecosystem",
+        "base-ecosystem",
+        "rehypothecated-crypto",
+        "monad-ecosystem",
+        "robinhood-ecosystem"
+      ],
+      "tag-names": [
+        "DeFi",
+        "Ethereum Ecosystem",
+        "Solana Ecosystem",
+        "Wrapped Tokens",
+        "Arbitrum Ecosystem",
+        "Bitcoin Ecosystem",
+        "Base Ecosystem",
+        "Rehypothecated Crypto",
+        "Monad Ecosystem",
+        "Robinhood Ecosystem"
+      ],
+      "tag-groups": [
+        "CATEGORY",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "CATEGORY",
+        "PLATFORM",
+        "CATEGORY"
+      ],
+      "urls": {
+        "website": [
+          "https://coinbase.com/campaigns/cbbtc"
+        ],
+        "twitter": [
+          "https://twitter.com/coinbase"
+        ],
+        "message_board": [],
+        "chat": [],
+        "facebook": [],
+        "explorer": [
+          "https://etherscan.io/token/0xcbB7C0000aB88B473b1f5aFd9ef808440eed33Bf",
+          "https://solscan.io/token/cbbtcf3aa214zXHbiAZQwf4122FBYbraNdFqgw4iMij",
+          "https://basescan.org/token/0xcbB7C0000aB88B473b1f5aFd9ef808440eed33Bf",
+          "https://monadvision.com/token/0xd18B7EC58Cdf4876f6AFebd3Ed1730e4Ce10414b"
+        ],
+        "reddit": [],
+        "technical_doc": [
+          "https://coinbase.bynder.com/m/1303c2f4d78fc966/original/cbBTC-White-Paper.pdf"
+        ],
+        "source_code": [],
+        "announcement": []
+      },
+      "platform": {
+        "id": "1027",
+        "name": "Ethereum",
+        "symbol": "ETH",
+        "slug": "ethereum",
+        "token_address": "0xcbB7C0000aB88B473b1f5aFd9ef808440eed33Bf"
+      },
+      "date_added": "2024-09-12T12:53:48.000Z",
+      "twitter_username": "coinbase",
+      "is_hidden": 0,
+      "date_launched": "2024-09-11T00:00:00.000Z",
+      "contract_address": [
+        {
+          "contract_address": "0xcbB7C0000aB88B473b1f5aFd9ef808440eed33Bf",
+          "platform": {
+            "name": "Ethereum",
+            "coin": {
+              "id": "1027",
+              "name": "Ethereum",
+              "symbol": "ETH",
+              "slug": "ethereum"
+            }
+          }
+        },
+        {
+          "contract_address": "0xcbB7C0000aB88B473b1f5aFd9ef808440eed33Bf",
+          "platform": {
+            "name": "Base",
+            "coin": {
+              "id": "27716",
+              "name": "Base",
+              "symbol": "-",
+              "slug": "base"
+            }
+          }
+        },
+        {
+          "contract_address": "cbbtcf3aa214zXHbiAZQwf4122FBYbraNdFqgw4iMij",
+          "platform": {
+            "name": "Solana",
+            "coin": {
+              "id": "5426",
+              "name": "Solana",
+              "symbol": "SOL",
+              "slug": "solana"
+            }
+          }
+        },
+        {
+          "contract_address": "0xd18B7EC58Cdf4876f6AFebd3Ed1730e4Ce10414b",
+          "platform": {
+            "name": "Monad",
+            "coin": {
+              "id": "30495",
+              "name": "Monad",
+              "symbol": "MON",
+              "slug": "monad"
+            }
+          }
+        },
+        {
+          "contract_address": "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
+          "platform": {
+            "name": "Arbitrum",
+            "coin": {
+              "id": "11841",
+              "name": "Arbitrum",
+              "symbol": "ARB",
+              "slug": "arbitrum"
+            }
+          }
+        },
+        {
+          "contract_address": "0xcec185eb182c47d1ba1efc84e6959e18cd620be4",
+          "platform": {
+            "name": "Robinhood Chain",
+            "coin": {
+              "id": "40670",
+              "name": "Robinhood",
+              "symbol": "-",
+              "slug": "robinhood-placeholder"
+            }
+          }
+        }
+      ],
+      "infinite_supply": false
+    },
+    "33310": {
+      "id": 33310,
+      "name": "xSolvBTC",
+      "symbol": "xSolvBTC",
+      "category": "token",
+      "description": "xSolvBTC (xSolvBTC) is a cryptocurrency launched in 2021and operates on the Ethereum platform. xSolvBTC has a current supply of 21,000,000 with 884.1605 in circulation. The last known price of xSolvBTC is 48,385.19517761 USD and is up 3.18 over the last 24 hours. It is currently trading on 25 active market(s) with $0.00 traded over the last 24 hours. More information can be found at https://solv.finance/.",
+      "slug": "xsolvbtc",
+      "logo": "https://s2.coinmarketcap.com/static/img/coins/64x64/33310.png",
+      "subreddit": "",
+      "notice": "",
+      "tags": [
+        "defi",
+        "ethereum-ecosystem",
+        "avalanche-ecosystem",
+        "bnb-chain-ecosystem",
+        "bitcoin-ecosystem",
+        "rehypothecated-crypto",
+        "merlin-ecosystem",
+        "corn-ecosystem"
+      ],
+      "tag-names": [
+        "DeFi",
+        "Ethereum Ecosystem",
+        "Avalanche Ecosystem",
+        "BNB Chain Ecosystem",
+        "Bitcoin Ecosystem",
+        "Rehypothecated Crypto",
+        "Merlin Ecosystem",
+        "Corn Ecosystem"
+      ],
+      "tag-groups": [
+        "CATEGORY",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "CATEGORY",
+        "PLATFORM",
+        "CATEGORY"
+      ],
+      "urls": {
+        "website": [
+          "https://solv.finance/"
+        ],
+        "twitter": [
+          "https://twitter.com/SolvProtocol"
+        ],
+        "message_board": [
+          "https://medium.com/@solvprotocol/introducing-solvbtc-bbn-a-liquid-staking-token-for-bitcoin-aac3001b43e4"
+        ],
+        "chat": [
+          "https://discord.com/invite/solvprotocol",
+          "https://t.me/Solv_Protocol"
+        ],
+        "facebook": [],
+        "explorer": [
+          "https://etherscan.io/token/0xd9d920aa40f578ab794426f5c90f6c731d159def",
+          "https://scan.merlinchain.io/token/0x1760900aCA15B90Fa2ECa70CE4b4EC441c2CF6c5",
+          "https://bscscan.com/token/0x1346b618dc92810ec74163e4c27004c921d446a5"
+        ],
+        "reddit": [],
+        "technical_doc": [
+          "https://docs.solv.finance/developer-guide/technical-architecture"
+        ],
+        "source_code": [
+          "https://github.com/orgs/solv-finance/repositories"
+        ],
+        "announcement": [
+          "https://medium.com/@solvprotocol/introducing-solvbtc-bbn-a-liquid-staking-token-for-bitcoin-aac3001b43e4"
+        ]
+      },
+      "platform": {
+        "id": "1027",
+        "name": "Ethereum",
+        "symbol": "ETH",
+        "slug": "ethereum",
+        "token_address": "0xd9d920aa40f578ab794426f5c90f6c731d159def"
+      },
+      "date_added": "2024-10-04T10:40:57.000Z",
+      "twitter_username": "SolvProtocol",
+      "is_hidden": 0,
+      "date_launched": "2021-05-01T00:00:00.000Z",
+      "contract_address": [
+        {
+          "contract_address": "0xd9d920aa40f578ab794426f5c90f6c731d159def",
+          "platform": {
+            "name": "Ethereum",
+            "coin": {
+              "id": "1027",
+              "name": "Ethereum",
+              "symbol": "ETH",
+              "slug": "ethereum"
+            }
+          }
+        },
+        {
+          "contract_address": "0x1346b618dc92810ec74163e4c27004c921d446a5",
+          "platform": {
+            "name": "BNB Smart Chain (BEP20)",
+            "coin": {
+              "id": "1839",
+              "name": "BNB",
+              "symbol": "BNB",
+              "slug": "bnb"
+            }
+          }
+        },
+        {
+          "contract_address": "0xcc0966d8418d412c599a6421b760a847eb169a8c",
+          "platform": {
+            "name": "Avalanche C-Chain",
+            "coin": {
+              "id": "5805",
+              "name": "Avalanche",
+              "symbol": "AVAX",
+              "slug": "avalanche"
+            }
+          }
+        },
+        {
+          "contract_address": "0x1760900aCA15B90Fa2ECa70CE4b4EC441c2CF6c5",
+          "platform": {
+            "name": "Merlin",
+            "coin": {
+              "id": "30712",
+              "name": "Merlin Chain",
+              "symbol": "MERL",
+              "slug": "merlin-chain"
+            }
+          }
+        }
+      ],
+      "self_reported_circulating_supply": 21000000,
+      "self_reported_tags": [
+        "Platform",
+        "DeFi"
+      ],
+      "self_reported_market_cap": 1016089098729.8461,
+      "infinite_supply": false
+    },
+    "33312": {
+      "id": 33312,
+      "name": "SolvBTC",
+      "symbol": "SolvBTC",
+      "category": "token",
+      "description": "SolvBTC (SolvBTC) is a cryptocurrency launched in 2021and operates on the Ethereum platform. SolvBTC has a current supply of 21,000,000 with 5,845.15845608 in circulation. The last known price of SolvBTC is 48,499.07842449 USD and is up 2.16 over the last 24 hours. It is currently trading on 53 active market(s) with $42.98 traded over the last 24 hours. More information can be found at https://solv.finance/.",
+      "slug": "solv-btc",
+      "logo": "https://s2.coinmarketcap.com/static/img/coins/64x64/33312.png",
+      "subreddit": "",
+      "notice": "",
+      "tags": [
+        "defi",
+        "ethereum-ecosystem",
+        "avalanche-ecosystem",
+        "arbitrum-ecosystem",
+        "bnb-chain-ecosystem",
+        "bitcoin-ecosystem",
+        "rehypothecated-crypto",
+        "starknet-ecosystem",
+        "merlin-ecosystem",
+        "corn-ecosystem"
+      ],
+      "tag-names": [
+        "DeFi",
+        "Ethereum Ecosystem",
+        "Avalanche Ecosystem",
+        "Arbitrum Ecosystem",
+        "BNB Chain Ecosystem",
+        "Bitcoin Ecosystem",
+        "Rehypothecated Crypto",
+        "Starknet Ecosystem",
+        "Merlin Ecosystem",
+        "Corn Ecosystem"
+      ],
+      "tag-groups": [
+        "CATEGORY",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "CATEGORY",
+        "PLATFORM",
+        "PLATFORM",
+        "CATEGORY"
+      ],
+      "urls": {
+        "website": [
+          "https://solv.finance/"
+        ],
+        "twitter": [
+          "https://twitter.com/SolvProtocol"
+        ],
+        "message_board": [],
+        "chat": [
+          "https://discord.com/invite/solvprotocol",
+          "https://t.me/Solv_Protocol"
+        ],
+        "facebook": [],
+        "explorer": [
+          "https://etherscan.io/token/0x7a56e1c57c7475ccf742a1832b028f0456652f97",
+          "https://bscscan.com/token/0x4aae823a6a0b376De6A78e74eCC5b079d38cBCf7",
+          "https://arbiscan.io/token/0x3647c54c4c2c65bc7a2d63c0da2809b399dbbdc0",
+          "https://scan.merlinchain.io/token/0x41D9036454BE47d3745A823C4aaCD0e29cFB0f71"
+        ],
+        "reddit": [],
+        "technical_doc": [],
+        "source_code": [],
+        "announcement": []
+      },
+      "platform": {
+        "id": "1027",
+        "name": "Ethereum",
+        "symbol": "ETH",
+        "slug": "ethereum",
+        "token_address": "0x7a56e1c57c7475ccf742a1832b028f0456652f97"
+      },
+      "date_added": "2024-10-04T11:10:16.000Z",
+      "twitter_username": "SolvProtocol",
+      "is_hidden": 0,
+      "date_launched": "2021-04-30T00:00:00.000Z",
+      "contract_address": [
+        {
+          "contract_address": "0x7a56e1c57c7475ccf742a1832b028f0456652f97",
+          "platform": {
+            "name": "Ethereum",
+            "coin": {
+              "id": "1027",
+              "name": "Ethereum",
+              "symbol": "ETH",
+              "slug": "ethereum"
+            }
+          }
+        },
+        {
+          "contract_address": "0x4aae823a6a0b376De6A78e74eCC5b079d38cBCf7",
+          "platform": {
+            "name": "BNB Smart Chain (BEP20)",
+            "coin": {
+              "id": "1839",
+              "name": "BNB",
+              "symbol": "BNB",
+              "slug": "bnb"
+            }
+          }
+        },
+        {
+          "contract_address": "0x3647c54c4c2c65bc7a2d63c0da2809b399dbbdc0",
+          "platform": {
+            "name": "Arbitrum",
+            "coin": {
+              "id": "11841",
+              "name": "Arbitrum",
+              "symbol": "ARB",
+              "slug": "arbitrum"
+            }
+          }
+        },
+        {
+          "contract_address": "0x41D9036454BE47d3745A823C4aaCD0e29cFB0f71",
+          "platform": {
+            "name": "Merlin",
+            "coin": {
+              "id": "30712",
+              "name": "Merlin Chain",
+              "symbol": "MERL",
+              "slug": "merlin-chain"
+            }
+          }
+        },
+        {
+          "contract_address": "0xbc78d84ba0c46dfe32cf2895a19939c86b81a777",
+          "platform": {
+            "name": "Avalanche C-Chain",
+            "coin": {
+              "id": "5805",
+              "name": "Avalanche",
+              "symbol": "AVAX",
+              "slug": "avalanche"
+            }
+          }
+        },
+        {
+          "contract_address": "0x0593e034dda23eea82d2ba9a30960ed42cf4a01502cc2351dc9b9881f9931a68",
+          "platform": {
+            "name": "Starknet",
+            "coin": {
+              "id": "22691",
+              "name": "Starknet",
+              "symbol": "STRK",
+              "slug": "starknet-token"
+            }
+          }
+        }
+      ],
+      "self_reported_circulating_supply": 21000000,
+      "self_reported_market_cap": 1018480646914.3131,
+      "infinite_supply": false
+    },
+    "33513": {
+      "id": 33513,
+      "name": "Kraken Wrapped Bitcoin",
+      "symbol": "kBTC",
+      "category": "token",
+      "description": "Kraken Wrapped Bitcoin (kBTC) is a cryptocurrency and operates on the Ethereum platform. Kraken Wrapped Bitcoin has a current supply of 21,000,000 with 0 in circulation. The last known price of Kraken Wrapped Bitcoin is 50,627.54341689 USD and is up 7.03 over the last 24 hours. It is currently trading on 19 active market(s) with $1,277,527.68 traded over the last 24 hours. More information can be found at www.kraken.com.",
+      "slug": "kraken-wrapped-bitcoin",
+      "logo": "https://s2.coinmarketcap.com/static/img/coins/64x64/33513.png",
+      "subreddit": "",
+      "notice": "",
+      "tags": [
+        "defi",
+        "ethereum-ecosystem",
+        "optimism-ecosystem",
+        "rehypothecated-crypto"
+      ],
+      "tag-names": [
+        "DeFi",
+        "Ethereum Ecosystem",
+        "Optimism Ecosystem",
+        "Rehypothecated Crypto"
+      ],
+      "tag-groups": [
+        "CATEGORY",
+        "PLATFORM",
+        "PLATFORM",
+        "CATEGORY"
+      ],
+      "urls": {
+        "website": [
+          "www.kraken.com",
+          "https://www.kraken.com/kbtc"
+        ],
+        "twitter": [
+          "https://twitter.com/krakenfx"
+        ],
+        "message_board": [],
+        "chat": [
+          "https://t.me/kraken_exchange_official"
+        ],
+        "facebook": [],
+        "explorer": [
+          "https://etherscan.io/token/0x73e0c0d45e048d25fc26fa3159b0aa04bfa4db98",
+          "https://optimistic.etherscan.io/token/0x73e0c0d45e048d25fc26fa3159b0aa04bfa4db98"
+        ],
+        "reddit": [],
+        "technical_doc": [
+          "https://blog.kraken.com/news/kbtc"
+        ],
+        "source_code": [],
+        "announcement": []
+      },
+      "platform": {
+        "id": "1027",
+        "name": "Ethereum",
+        "symbol": "ETH",
+        "slug": "ethereum",
+        "token_address": "0x73e0c0d45e048d25fc26fa3159b0aa04bfa4db98"
+      },
+      "date_added": "2024-10-18T01:53:04.000Z",
+      "twitter_username": "krakenfx",
+      "is_hidden": 0,
+      "contract_address": [
+        {
+          "contract_address": "0x73e0c0d45e048d25fc26fa3159b0aa04bfa4db98",
+          "platform": {
+            "name": "Ethereum",
+            "coin": {
+              "id": "1027",
+              "name": "Ethereum",
+              "symbol": "ETH",
+              "slug": "ethereum"
+            }
+          }
+        },
+        {
+          "contract_address": "0x73e0c0d45e048d25fc26fa3159b0aa04bfa4db98",
+          "platform": {
+            "name": "Optimism",
+            "coin": {
+              "id": "11840",
+              "name": "Optimism",
+              "symbol": "OP",
+              "slug": "optimism-ethereum"
+            }
+          }
+        }
+      ],
+      "infinite_supply": false
+    },
+    "33652": {
+      "id": 33652,
+      "name": "Lombard BTC",
+      "symbol": "LBTC",
+      "category": "token",
+      "description": "Lombard BTC (LBTC) is a cryptocurrency launched in 2024and operates on the Ethereum platform. Lombard BTC has a current supply of 11,784.25882022. The last known price of Lombard BTC is 49,670.78571997 USD and is up 4.24 over the last 24 hours. It is currently trading on 40 active market(s) with $2,529,465.55 traded over the last 24 hours. More information can be found at https://www.lombard.finance/.",
+      "slug": "lombard-staked-btc",
+      "logo": "https://s2.coinmarketcap.com/static/img/coins/64x64/33652.png",
+      "subreddit": "",
+      "notice": "",
+      "tags": [
+        "defi",
+        "ethereum-ecosystem",
+        "bnb-chain-ecosystem",
+        "bitcoin-ecosystem",
+        "base-ecosystem",
+        "restaking",
+        "rehypothecated-crypto",
+        "starknet-ecosystem",
+        "corn-ecosystem",
+        "etherlink-ecosystem"
+      ],
+      "tag-names": [
+        "DeFi",
+        "Ethereum Ecosystem",
+        "BNB Chain Ecosystem",
+        "Bitcoin Ecosystem",
+        "Base Ecosystem",
+        "Restaking",
+        "Rehypothecated Crypto",
+        "Starknet Ecosystem",
+        "Corn Ecosystem",
+        "Etherlink Ecosystem"
+      ],
+      "tag-groups": [
+        "CATEGORY",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "CATEGORY",
+        "CATEGORY",
+        "PLATFORM",
+        "CATEGORY",
+        "PLATFORM"
+      ],
+      "urls": {
+        "website": [
+          "https://www.lombard.finance/"
+        ],
+        "twitter": [
+          "https://twitter.com/Lombard_Finance"
+        ],
+        "message_board": [
+          "https://www.linkedin.com/company/lombard-labs/",
+          "https://www.lombard.finance/blog/"
+        ],
+        "chat": [
+          "https://discord.com/invite/2HG7G69twc"
+        ],
+        "facebook": [],
+        "explorer": [
+          "https://etherscan.io/token/0x8236a87084f8b84306f72007f36f2618a5634494",
+          "https://bscscan.com/token/0xecac9c5f704e954931349da37f60e39f515c11c1"
+        ],
+        "reddit": [],
+        "technical_doc": [
+          "https://docs.lombard.finance/"
+        ],
+        "source_code": [
+          "https://github.com/lombard-finance"
+        ],
+        "announcement": [
+          "https://www.lombard.finance/blog/LBTC-Moves-to-Institutional-Yield-Managed-by-Bitwise"
+        ]
+      },
+      "platform": {
+        "id": "1027",
+        "name": "Ethereum",
+        "symbol": "ETH",
+        "slug": "ethereum",
+        "token_address": "0x8236a87084f8b84306f72007f36f2618a5634494"
+      },
+      "date_added": "2024-10-25T16:21:54.000Z",
+      "twitter_username": "Lombard_Finance",
+      "is_hidden": 0,
+      "date_launched": "2024-09-03T00:00:00.000Z",
+      "contract_address": [
+        {
+          "contract_address": "0x8236a87084f8b84306f72007f36f2618a5634494",
+          "platform": {
+            "name": "Ethereum",
+            "coin": {
+              "id": "1027",
+              "name": "Ethereum",
+              "symbol": "ETH",
+              "slug": "ethereum"
+            }
+          }
+        },
+        {
+          "contract_address": "0xecac9c5f704e954931349da37f60e39f515c11c1",
+          "platform": {
+            "name": "BNB Smart Chain (BEP20)",
+            "coin": {
+              "id": "1839",
+              "name": "BNB",
+              "symbol": "BNB",
+              "slug": "bnb"
+            }
+          }
+        },
+        {
+          "contract_address": "0x036834a40984312f7f7de8d31e3f6305b325389eaeea5b1c0664b2fb936461a4",
+          "platform": {
+            "name": "Starknet",
+            "coin": {
+              "id": "22691",
+              "name": "Starknet",
+              "symbol": "STRK",
+              "slug": "starknet-token"
+            }
+          }
+        },
+        {
+          "contract_address": "0xecac9c5f704e954931349da37f60e39f515c11c1",
+          "platform": {
+            "name": "Base",
+            "coin": {
+              "id": "27716",
+              "name": "Base",
+              "symbol": "-",
+              "slug": "base"
+            }
+          }
+        }
+      ],
+      "self_reported_circulating_supply": 10343.91,
+      "self_reported_tags": [
+        "DeFi"
+      ],
+      "self_reported_market_cap": 513790137.11666065,
+      "infinite_supply": false
+    },
+    "33696": {
+      "id": 33696,
+      "name": "ether.fi Staked BTC",
+      "symbol": "EBTC",
+      "category": "token",
+      "description": "ether.fi Staked BTC (EBTC) is a cryptocurrency launched in 2024and operates on the Ethereum platform. ether.fi Staked BTC has a current supply of 159.11536445. The last known price of ether.fi Staked BTC is 47,808.47285333 USD and is up 0.60 over the last 24 hours. It is currently trading on 18 active market(s) with $0.00 traded over the last 24 hours. More information can be found at https://www.ether.fi/.",
+      "slug": "etherfi-ebtc",
+      "logo": "https://s2.coinmarketcap.com/static/img/coins/64x64/33696.png",
+      "subreddit": "",
+      "notice": "",
+      "tags": [
+        "defi",
+        "ethereum-ecosystem",
+        "rehypothecated-crypto"
+      ],
+      "tag-names": [
+        "DeFi",
+        "Ethereum Ecosystem",
+        "Rehypothecated Crypto"
+      ],
+      "tag-groups": [
+        "CATEGORY",
+        "PLATFORM",
+        "CATEGORY"
+      ],
+      "urls": {
+        "website": [
+          "https://www.ether.fi/",
+          "https://app.ether.fi/ebtc"
+        ],
+        "twitter": [
+          "https://twitter.com/ether_fi"
+        ],
+        "message_board": [
+          "https://medium.com/etherfi"
+        ],
+        "chat": [
+          "https://discord.com/invite/zqGzcuQWvD",
+          "https://t.me/+C3fpSjmPqzA5NTVh"
+        ],
+        "facebook": [],
+        "explorer": [
+          "https://etherscan.io/token/0x657e8C867D8B37dCC18fA4Caead9C45EB088C642"
+        ],
+        "reddit": [],
+        "technical_doc": [
+          "https://etherfi.gitbook.io/etherfi/ether.fi-whitepaper"
+        ],
+        "source_code": [
+          "https://github.com/etherfi-protocol"
+        ],
+        "announcement": [
+          "https://x.com/ether_fi/status/1823762364489191447"
+        ]
+      },
+      "platform": {
+        "id": "1027",
+        "name": "Ethereum",
+        "symbol": "ETH",
+        "slug": "ethereum",
+        "token_address": "0x657e8C867D8B37dCC18fA4Caead9C45EB088C642"
+      },
+      "date_added": "2024-10-29T12:30:45.000Z",
+      "twitter_username": "ether_fi",
+      "is_hidden": 0,
+      "date_launched": "2024-08-13T00:00:00.000Z",
+      "contract_address": [
+        {
+          "contract_address": "0x657e8C867D8B37dCC18fA4Caead9C45EB088C642",
+          "platform": {
+            "name": "Ethereum",
+            "coin": {
+              "id": "1027",
+              "name": "Ethereum",
+              "symbol": "ETH",
+              "slug": "ethereum"
+            }
+          }
+        }
+      ],
+      "infinite_supply": false
+    },
+    "34686": {
+      "id": 34686,
+      "name": "Merlin Chain (M-BTC)",
+      "symbol": "M-BTC",
+      "category": "token",
+      "description": "Merlin Chain (M-BTC) (M-BTC) is a cryptocurrency launched in 2024and operates on the Merlin platform. Merlin Chain (M-BTC) has a current supply of 18,865 with 0 in circulation. The last known price of Merlin Chain (M-BTC) is 46,941.51943042 USD and is up 0.00 over the last 24 hours. It is currently trading on 8 active market(s) with $0.00 traded over the last 24 hours. More information can be found at https://merlinchain.io/.",
+      "slug": "merlin-chain-m-btc",
+      "logo": "https://s2.coinmarketcap.com/static/img/coins/64x64/34686.png",
+      "subreddit": "",
+      "notice": "",
+      "tags": [
+        "defi",
+        "privacy",
+        "ethereum-ecosystem",
+        "bnb-chain-ecosystem",
+        "sui-ecosystem",
+        "zksync-era-ecosystem",
+        "sei-ecosystem",
+        "move-vm",
+        "rehypothecated-crypto",
+        "kava-ecosystem",
+        "merlin-ecosystem",
+        "taiko-ecosystem"
+      ],
+      "tag-names": [
+        "DeFi",
+        "Privacy",
+        "Ethereum Ecosystem",
+        "BNB Chain Ecosystem",
+        "Sui Ecosystem",
+        "zkSync Era Ecosystem",
+        "Sei Ecosystem",
+        "MoveVM (MVM)",
+        "Rehypothecated Crypto",
+        "Kava Ecosystem",
+        "Merlin Ecosystem",
+        "Taiko Ecosystem"
+      ],
+      "tag-groups": [
+        "CATEGORY",
+        "CATEGORY",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "CATEGORY",
+        "CATEGORY",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM"
+      ],
+      "urls": {
+        "website": [
+          "https://merlinchain.io/",
+          "https://coinmarketcap.com/dexscan/merlin%20chain/0xee1b2f6aa407febe7522ef7b613bf077186b6147/"
+        ],
+        "twitter": [
+          "https://twitter.com/MerlinLayer2"
+        ],
+        "message_board": [],
+        "chat": [
+          "https://discord.com/invite/merlinchain"
+        ],
+        "facebook": [],
+        "explorer": [
+          "https://etherscan.io/token/0x2F913C820ed3bEb3a67391a6eFF64E70c4B20b19",
+          "https://scan.merlinchain.io/token/0xB880fd278198bd590252621d4CD071b1842E9Bcd"
+        ],
+        "reddit": [],
+        "technical_doc": [],
+        "source_code": [],
+        "announcement": []
+      },
+      "platform": {
+        "id": "30712",
+        "name": "Merlin Chain",
+        "symbol": "MERL",
+        "slug": "merlin-chain",
+        "token_address": "0xB880fd278198bd590252621d4CD071b1842E9Bcd"
+      },
+      "date_added": "2024-12-17T04:21:12.000Z",
+      "twitter_username": "MerlinLayer2",
+      "is_hidden": 0,
+      "date_launched": "2024-03-18T00:00:00.000Z",
+      "contract_address": [
+        {
+          "contract_address": "0xB880fd278198bd590252621d4CD071b1842E9Bcd",
+          "platform": {
+            "name": "Merlin",
+            "coin": {
+              "id": "30712",
+              "name": "Merlin Chain",
+              "symbol": "MERL",
+              "slug": "merlin-chain"
+            }
+          }
+        },
+        {
+          "contract_address": "0x2F913C820ed3bEb3a67391a6eFF64E70c4B20b19",
+          "platform": {
+            "name": "Ethereum",
+            "coin": {
+              "id": "1027",
+              "name": "Ethereum",
+              "symbol": "ETH",
+              "slug": "ethereum"
+            }
+          }
+        },
+        {
+          "contract_address": "0x9BFA177621119e64CecbEabE184ab9993E2ef727",
+          "platform": {
+            "name": "BNB Smart Chain (BEP20)",
+            "coin": {
+              "id": "1839",
+              "name": "BNB",
+              "symbol": "BNB",
+              "slug": "bnb"
+            }
+          }
+        },
+        {
+          "contract_address": "0x59889b7021243dB5B1e065385F918316cD90D46c",
+          "platform": {
+            "name": "Kava",
+            "coin": {
+              "id": "4846",
+              "name": "Kava",
+              "symbol": "KAVA",
+              "slug": "kava"
+            }
+          }
+        },
+        {
+          "contract_address": "0xd1a91b46bd6d966b62686263609074ad16cfdffc63c31a4775870a2d54d20c6b::mbtc::MBTC",
+          "platform": {
+            "name": "Sui Network",
+            "coin": {
+              "id": "20947",
+              "name": "Sui",
+              "symbol": "SUI",
+              "slug": "sui"
+            }
+          }
+        },
+        {
+          "contract_address": "0xE757355edba7ced7B8c0271BBA4eFDa184aD75Ab",
+          "platform": {
+            "name": "zkSync Era",
+            "coin": {
+              "id": "24091",
+              "name": "ZKsync",
+              "symbol": "ZK",
+              "slug": "zksync"
+            }
+          }
+        },
+        {
+          "contract_address": "0x9bfa177621119e64cecbeabe184ab9993e2ef727",
+          "platform": {
+            "name": "Sei Network",
+            "coin": {
+              "id": "23149",
+              "name": "Sei",
+              "symbol": "SEI",
+              "slug": "sei"
+            }
+          }
+        },
+        {
+          "contract_address": "0xa6b3746d1b2270824e6560Adafe3Bc5e7545D33b",
+          "platform": {
+            "name": "Taiko",
+            "coin": {
+              "id": "31525",
+              "name": "Taiko",
+              "symbol": "TAIKO",
+              "slug": "taiko"
+            }
+          }
+        }
+      ],
+      "self_reported_circulating_supply": 18864.54,
+      "self_reported_tags": [
+        "DeFi"
+      ],
+      "self_reported_market_cap": 885530170.9559011,
+      "infinite_supply": false
+    },
+    "36170": {
+      "id": 36170,
+      "name": "Crypto.com Wrapped BTC",
+      "symbol": "CDCBTC",
+      "category": "token",
+      "description": "Crypto.com Wrapped BTC (CDCBTC) is a cryptocurrency launched in 2024and operates on the Cronos platform. Crypto.com Wrapped BTC has a current supply of 0. The last known price of Crypto.com Wrapped BTC is 50,602.77596534 USD and is up 8.23 over the last 24 hours. It is currently trading on 1 active market(s) with $9,877.88 traded over the last 24 hours. More information can be found at crypto.com/cdcbtc.",
+      "slug": "crypto-com-wrapped-btc",
+      "logo": "https://s2.coinmarketcap.com/static/img/coins/64x64/36170.png",
+      "subreddit": "?rdt=59871",
+      "notice": "",
+      "tags": [
+        "defi",
+        "wrapped-tokens",
+        "cronos-ecosystem",
+        "rehypothecated-crypto"
+      ],
+      "tag-names": [
+        "DeFi",
+        "Wrapped Tokens",
+        "Cronos Ecosystem",
+        "Rehypothecated Crypto"
+      ],
+      "tag-groups": [
+        "CATEGORY",
+        "PLATFORM",
+        "PLATFORM",
+        "CATEGORY"
+      ],
+      "urls": {
+        "website": [
+          "crypto.com/cdcbtc"
+        ],
+        "twitter": [
+          "https://twitter.com/cryptocom"
+        ],
+        "message_board": [],
+        "chat": [
+          "https://t.me/CryptocomOfficial",
+          "Discord: https://crypto.com/product-news/official-crypto-com-communities"
+        ],
+        "facebook": [],
+        "explorer": [
+          "https://explorer.cronos.org/token/0x2e53c5586e12a99d4CAE366E9Fc5C14fE9c6495d",
+          "https://cronoscan.com/token/0x2e53c5586e12a99d4CAE366E9Fc5C14fE9c6495d"
+        ],
+        "reddit": [
+          "https://reddit.com/r/?rdt=59871"
+        ],
+        "technical_doc": [
+          "https://crypto.com/document/cdcbtc-whitepaper"
+        ],
+        "source_code": [],
+        "announcement": []
+      },
+      "platform": {
+        "id": "3635",
+        "name": "Cronos",
+        "symbol": "CRO",
+        "slug": "cronos",
+        "token_address": "0x2e53c5586e12a99d4CAE366E9Fc5C14fE9c6495d"
+      },
+      "date_added": "2025-03-31T10:45:53.000Z",
+      "twitter_username": "cryptocom",
+      "is_hidden": 0,
+      "date_launched": "2024-11-25T00:00:00.000Z",
+      "contract_address": [
+        {
+          "contract_address": "0x2e53c5586e12a99d4CAE366E9Fc5C14fE9c6495d",
+          "platform": {
+            "name": "Cronos",
+            "coin": {
+              "id": "3635",
+              "name": "Cronos",
+              "symbol": "CRO",
+              "slug": "cronos"
+            }
+          }
+        }
+      ],
+      "self_reported_circulating_supply": 67,
+      "self_reported_market_cap": 3390385.989678027,
+      "infinite_supply": false
+    },
+    "36175": {
+      "id": 36175,
+      "name": "Universal BTC",
+      "symbol": "UNIBTC",
+      "category": "token",
+      "description": "Universal BTC (UNIBTC) is a cryptocurrency and operates on the Ethereum platform. Universal BTC has a current supply of 3,848.03811404. The last known price of Universal BTC is 48,990.04953908 USD and is up 4.81 over the last 24 hours. It is currently trading on 32 active market(s) with $0.00 traded over the last 24 hours. More information can be found at https://www.bedrock.technology/.",
+      "slug": "universal-btc",
+      "logo": "https://s2.coinmarketcap.com/static/img/coins/64x64/36175.png",
+      "subreddit": "",
+      "notice": "",
+      "tags": [
+        "defi",
+        "ethereum-ecosystem",
+        "solana-ecosystem",
+        "arbitrum-ecosystem",
+        "iotex-ecosystem",
+        "bnb-chain-ecosystem",
+        "aptos-ecosystem",
+        "optimism-ecosystem",
+        "base-ecosystem",
+        "restaking",
+        "move-vm",
+        "rehypothecated-crypto",
+        "rootstock-rsk-ecosystem",
+        "mantle-ecosystem",
+        "zeta-ecosystem",
+        "merlin-ecosystem",
+        "b²-network-ecosystem",
+        "mode-ecosystem",
+        "taiko-ecosystem",
+        "corn-ecosystem",
+        "sonic-ecosystem",
+        "bera-chain-ecosystem",
+        "unichain-ecosystem",
+        "duckchain-ecosystem"
+      ],
+      "tag-names": [
+        "DeFi",
+        "Ethereum Ecosystem",
+        "Solana Ecosystem",
+        "Arbitrum Ecosystem",
+        "IoTeX Ecosystem",
+        "BNB Chain Ecosystem",
+        "Aptos Ecosystem",
+        "Optimism Ecosystem",
+        "Base Ecosystem",
+        "Restaking",
+        "MoveVM (MVM)",
+        "Rehypothecated Crypto",
+        "Rootstock RSK Ecosystem",
+        "Mantle Ecosystem",
+        "Zeta Ecosystem",
+        "Merlin Ecosystem",
+        "B² Network Ecosystem",
+        "Mode Ecosystem",
+        "Taiko Ecosystem",
+        "Corn Ecosystem",
+        "Sonic Ecosystem",
+        "Bera Chain Ecosystem",
+        "Unichain Ecosystem",
+        "DuckChain Ecosystem"
+      ],
+      "tag-groups": [
+        "CATEGORY",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "CATEGORY",
+        "CATEGORY",
+        "CATEGORY",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "CATEGORY",
+        "CATEGORY",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM"
+      ],
+      "urls": {
+        "website": [
+          "https://www.bedrock.technology/"
+        ],
+        "twitter": [
+          "https://twitter.com/Bedrock_DeFi"
+        ],
+        "message_board": [],
+        "chat": [
+          "https://discord.gg/ctXrm6wfeg",
+          "https://medium.com/@bedrock_defi"
+        ],
+        "facebook": [],
+        "explorer": [
+          "https://etherscan.io/token/0x004E9C3EF86bc1ca1f0bB5C7662861Ee93350568",
+          "https://solscan.io/token/uniBKsEV37qLRFZD7v3Z9drX6voyiCM8WcaePqeSSLc",
+          "https://www.btrscan.com/token/0x93919784C523f39CACaa98Ee0a9d96c3F32b593e"
+        ],
+        "reddit": [],
+        "technical_doc": [],
+        "source_code": [
+          "https://github.com/Bedrock-Technology/uniBTC"
+        ],
+        "announcement": []
+      },
+      "platform": {
+        "id": "1027",
+        "name": "Ethereum",
+        "symbol": "ETH",
+        "slug": "ethereum",
+        "token_address": "0x004e9c3ef86bc1ca1f0bb5c7662861ee93350568"
+      },
+      "date_added": "2025-04-01T04:54:23.000Z",
+      "twitter_username": "Bedrock_DeFi",
+      "is_hidden": 0,
+      "contract_address": [
+        {
+          "contract_address": "0x004e9c3ef86bc1ca1f0bb5c7662861ee93350568",
+          "platform": {
+            "name": "Ethereum",
+            "coin": {
+              "id": "1027",
+              "name": "Ethereum",
+              "symbol": "ETH",
+              "slug": "ethereum"
+            }
+          }
+        },
+        {
+          "contract_address": "0x6b2a01a5f79deb4c2f3c0eda7b01df456fbd726a",
+          "platform": {
+            "name": "Zeta",
+            "coin": {
+              "id": "21259",
+              "name": "ZetaChain",
+              "symbol": "ZETA",
+              "slug": "zetachain"
+            }
+          }
+        },
+        {
+          "contract_address": "0x6b2a01a5f79deb4c2f3c0eda7b01df456fbd726a",
+          "platform": {
+            "name": "BNB Smart Chain (BEP20)",
+            "coin": {
+              "id": "1839",
+              "name": "BNB",
+              "symbol": "BNB",
+              "slug": "bnb"
+            }
+          }
+        },
+        {
+          "contract_address": "0x93919784c523f39cacaa98ee0a9d96c3f32b593e",
+          "platform": {
+            "name": "Optimism",
+            "coin": {
+              "id": "11840",
+              "name": "Optimism",
+              "symbol": "OP",
+              "slug": "optimism-ethereum"
+            }
+          }
+        },
+        {
+          "contract_address": "0x6b2a01a5f79deb4c2f3c0eda7b01df456fbd726a",
+          "platform": {
+            "name": "Arbitrum",
+            "coin": {
+              "id": "11841",
+              "name": "Arbitrum",
+              "symbol": "ARB",
+              "slug": "arbitrum"
+            }
+          }
+        },
+        {
+          "contract_address": "0x93919784c523f39cacaa98ee0a9d96c3f32b593e",
+          "platform": {
+            "name": "IoTex",
+            "coin": {
+              "id": "2777",
+              "name": "IoTeX",
+              "symbol": "IOTX",
+              "slug": "iotex"
+            }
+          }
+        },
+        {
+          "contract_address": "0x93919784C523f39CACaa98Ee0a9d96c3F32b593e",
+          "platform": {
+            "name": "Taiko",
+            "coin": {
+              "id": "31525",
+              "name": "Taiko",
+              "symbol": "TAIKO",
+              "slug": "taiko"
+            }
+          }
+        },
+        {
+          "contract_address": "0x6B2a01A5f79dEb4c2f3c0eDa7b01DF456FbD726a",
+          "platform": {
+            "name": "Mode",
+            "coin": {
+              "id": "31016",
+              "name": "Mode",
+              "symbol": "MODE",
+              "slug": "mode"
+            }
+          }
+        },
+        {
+          "contract_address": "0x93919784C523f39CACaa98Ee0a9d96c3F32b593e",
+          "platform": {
+            "name": "Mantle",
+            "coin": {
+              "id": "27075",
+              "name": "Mantle",
+              "symbol": "MNT",
+              "slug": "mantle"
+            }
+          }
+        },
+        {
+          "contract_address": "0x93919784C523f39CACaa98Ee0a9d96c3F32b593e",
+          "platform": {
+            "name": "Merlin",
+            "coin": {
+              "id": "30712",
+              "name": "Merlin Chain",
+              "symbol": "MERL",
+              "slug": "merlin-chain"
+            }
+          }
+        },
+        {
+          "contract_address": "0x93919784C523f39CACaa98Ee0a9d96c3F32b593e",
+          "platform": {
+            "name": "Corn",
+            "coin": {
+              "id": "36164",
+              "name": "Corn",
+              "symbol": "CORN",
+              "slug": "use-corn"
+            }
+          }
+        },
+        {
+          "contract_address": "0xC3827A4BC8224ee2D116637023b124CED6db6e90",
+          "platform": {
+            "name": "Bera Chain",
+            "coin": {
+              "id": "24647",
+              "name": "Berachain",
+              "symbol": "BERA",
+              "slug": "berachain"
+            }
+          }
+        },
+        {
+          "contract_address": "0xC3827A4BC8224ee2D116637023b124CED6db6e90",
+          "platform": {
+            "name": "Sonic",
+            "coin": {
+              "id": "32684",
+              "name": "Sonic",
+              "symbol": "S",
+              "slug": "sonic"
+            }
+          }
+        },
+        {
+          "contract_address": "0x93919784C523f39CACaa98Ee0a9d96c3F32b593e",
+          "platform": {
+            "name": "Base",
+            "coin": {
+              "id": "27716",
+              "name": "Base",
+              "symbol": "-",
+              "slug": "base"
+            }
+          }
+        },
+        {
+          "contract_address": "0xd3C8Da379d71A33BFEe8875F87AC2748beb1D58d",
+          "platform": {
+            "name": "Rootstock RSK",
+            "coin": {
+              "id": "15164",
+              "name": "RSK blockchain",
+              "symbol": "RSK",
+              "slug": "rsk"
+            }
+          }
+        },
+        {
+          "contract_address": "0x93919784C523f39CACaa98Ee0a9d96c3F32b593e",
+          "platform": {
+            "name": "DuckChain",
+            "coin": {
+              "id": "35298",
+              "name": "DuckChain",
+              "symbol": "DUCK",
+              "slug": "duckchain"
+            }
+          }
+        },
+        {
+          "contract_address": "0xd3c8dA379d71a33BfEE8875F87Ac2748bEB1d58d",
+          "platform": {
+            "name": "Unichain",
+            "coin": {
+              "id": "7083",
+              "name": "Uniswap",
+              "symbol": "UNI",
+              "slug": "uniswap"
+            }
+          }
+        },
+        {
+          "contract_address": "uniBKsEV37qLRFZD7v3Z9drX6voyiCM8WcaePqeSSLc",
+          "platform": {
+            "name": "Solana",
+            "coin": {
+              "id": "5426",
+              "name": "Solana",
+              "symbol": "SOL",
+              "slug": "solana"
+            }
+          }
+        },
+        {
+          "contract_address": "0xf764dbfd6999067ac052a8e722ae359bec389bd7dba19ead586801b99b81b075",
+          "platform": {
+            "name": "Aptos",
+            "coin": {
+              "id": "21794",
+              "name": "Aptos",
+              "symbol": "APT",
+              "slug": "aptos"
+            }
+          }
+        }
+      ],
+      "infinite_supply": false
+    },
+    "38906": {
+      "id": 38906,
+      "name": "sBTC",
+      "symbol": "SBTC",
+      "category": "token",
+      "description": "sBTC (SBTC) is a cryptocurrency and operates on the Stacks platform. sBTC has a current supply of 4,370 with 0 in circulation. The last known price of sBTC is 50,513.95083562 USD and is up 8.16 over the last 24 hours. It is currently trading on 4 active market(s) with $3,261,217.28 traded over the last 24 hours. More information can be found at https://www.stacks.co/sbtc.",
+      "slug": "sbtc-stacks",
+      "logo": "https://s2.coinmarketcap.com/static/img/coins/64x64/38906.png",
+      "subreddit": "",
+      "notice": "",
+      "tags": [
+        "defi",
+        "staking",
+        "rehypothecated-crypto",
+        "stacks-ecosystem"
+      ],
+      "tag-names": [
+        "DeFi",
+        "Staking",
+        "Rehypothecated Crypto",
+        "Stacks Ecosystem"
+      ],
+      "tag-groups": [
+        "CATEGORY",
+        "CATEGORY",
+        "CATEGORY",
+        "PLATFORM"
+      ],
+      "urls": {
+        "website": [
+          "https://www.stacks.co/sbtc"
+        ],
+        "twitter": [
+          "https://twitter.com/Stacks"
+        ],
+        "message_board": [],
+        "chat": [
+          "https://www.youtube.com/@Stacks-btc"
+        ],
+        "facebook": [],
+        "explorer": [
+          "https://explorer.stacks.co/",
+          "https://explorer.hiro.so/token/SM3VDXK3WZZSA84XXFKAFAF15NNZX32CTSG82JFQ4.sbtc-token?chain=mainnet",
+          "https://explorer.hiro.so/txid/SM3VDXK3WZZSA84XXFKAFAF15NNZX32CTSG82JFQ4.sbtc-token"
+        ],
+        "reddit": [],
+        "technical_doc": [],
+        "source_code": [
+          "https://github.com/stacks-network"
+        ],
+        "announcement": []
+      },
+      "platform": {
+        "id": "4847",
+        "name": "Stacks",
+        "symbol": "STX",
+        "slug": "stacks",
+        "token_address": "SM3VDXK3WZZSA84XXFKAFAF15NNZX32CTSG82JFQ4.sbtc-token"
+      },
+      "date_added": "2025-11-09T06:46:38.000Z",
+      "twitter_username": "Stacks",
+      "is_hidden": 0,
+      "contract_address": [
+        {
+          "contract_address": "SM3VDXK3WZZSA84XXFKAFAF15NNZX32CTSG82JFQ4.sbtc-token",
+          "platform": {
+            "name": "Stacks",
+            "coin": {
+              "id": "4847",
+              "name": "Stacks",
+              "symbol": "STX",
+              "slug": "stacks"
+            }
+          }
+        }
+      ],
+      "self_reported_circulating_supply": 4370,
+      "self_reported_market_cap": 220729970.8432881,
+      "infinite_supply": true
+    },
+    "39090": {
+      "id": 39090,
+      "name": "GTBTC",
+      "symbol": "GTBTC",
+      "category": "token",
+      "description": "GTBTC (GTBTC) is a cryptocurrency launched in 2025and operates on the Ethereum platform. GTBTC has a current supply of 3,448.07847454. The last known price of GTBTC is 50,752.68280839 USD and is up 8.07 over the last 24 hours. It is currently trading on 2 active market(s) with $42,309.03 traded over the last 24 hours. More information can be found at https://www.gate.com/trade/GTBTC_USDT.",
+      "slug": "gtbtc",
+      "logo": "https://s2.coinmarketcap.com/static/img/coins/64x64/39090.png",
+      "subreddit": "",
+      "notice": "",
+      "tags": [
+        "defi",
+        "ethereum-ecosystem",
+        "solana-ecosystem",
+        "wrapped-tokens",
+        "bnb-chain-ecosystem",
+        "base-ecosystem",
+        "rehypothecated-crypto"
+      ],
+      "tag-names": [
+        "DeFi",
+        "Ethereum Ecosystem",
+        "Solana Ecosystem",
+        "Wrapped Tokens",
+        "BNB Chain Ecosystem",
+        "Base Ecosystem",
+        "Rehypothecated Crypto"
+      ],
+      "tag-groups": [
+        "CATEGORY",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "CATEGORY"
+      ],
+      "urls": {
+        "website": [
+          "https://www.gate.com/trade/GTBTC_USDT",
+          "https://www.gate.com/proof-of-reserve/gtbtc"
+        ],
+        "twitter": [
+          "https://twitter.com/Gate"
+        ],
+        "message_board": [],
+        "chat": [
+          "https://t.me/GateCom_EN"
+        ],
+        "facebook": [],
+        "explorer": [
+          "https://etherscan.io/token/0xc2d09cf86b9ff43cb29ef8ddca57a4eb4410d5f3",
+          "https://solscan.io/token/gtBTCGWvSRYYoZpU9UZj6i3eUGUpgksXzzsbHk2K9So",
+          "https://bscscan.com/token/0xc2d09cf86b9ff43cb29ef8ddca57a4eb4410d5f3",
+          "https://basescan.org/token/0xc2d09cf86b9ff43cb29ef8ddca57a4eb4410d5f3"
+        ],
+        "reddit": [],
+        "technical_doc": [],
+        "source_code": [],
+        "announcement": []
+      },
+      "platform": {
+        "id": "1027",
+        "name": "Ethereum",
+        "symbol": "ETH",
+        "slug": "ethereum",
+        "token_address": "0xc2d09cf86b9ff43cb29ef8ddca57a4eb4410d5f3"
+      },
+      "date_added": "2025-12-09T19:56:19.000Z",
+      "twitter_username": "Gate",
+      "is_hidden": 0,
+      "date_launched": "2025-07-29T00:00:00.000Z",
+      "contract_address": [
+        {
+          "contract_address": "0xc2d09cf86b9ff43cb29ef8ddca57a4eb4410d5f3",
+          "platform": {
+            "name": "Ethereum",
+            "coin": {
+              "id": "1027",
+              "name": "Ethereum",
+              "symbol": "ETH",
+              "slug": "ethereum"
+            }
+          }
+        },
+        {
+          "contract_address": "gtBTCGWvSRYYoZpU9UZj6i3eUGUpgksXzzsbHk2K9So",
+          "platform": {
+            "name": "Solana",
+            "coin": {
+              "id": "5426",
+              "name": "Solana",
+              "symbol": "SOL",
+              "slug": "solana"
+            }
+          }
+        },
+        {
+          "contract_address": "0xc2d09cf86b9ff43cb29ef8ddca57a4eb4410d5f3",
+          "platform": {
+            "name": "BNB Smart Chain (BEP20)",
+            "coin": {
+              "id": "1839",
+              "name": "BNB",
+              "symbol": "BNB",
+              "slug": "bnb"
+            }
+          }
+        },
+        {
+          "contract_address": "0xc2d09cf86b9ff43cb29ef8ddca57a4eb4410d5f3",
+          "platform": {
+            "name": "Base",
+            "coin": {
+              "id": "27716",
+              "name": "Base",
+              "symbol": "-",
+              "slug": "base"
+            }
+          }
+        }
+      ],
+      "self_reported_circulating_supply": 3000,
+      "self_reported_market_cap": 152333319.96922377,
+      "infinite_supply": false
+    },
+    "39556": {
+      "id": 39556,
+      "name": "Bridged BTC (NEAR Intents)",
+      "symbol": "BTC",
+      "category": "token",
+      "description": "Bridged BTC (NEAR Intents) (BTC) is a cryptocurrency and operates on the Near platform. Bridged BTC (NEAR Intents) has a current supply of 61 with 0 in circulation. The last known price of Bridged BTC (NEAR Intents) is 51,711.19423849 USD and is down -0.30 over the last 24 hours. It is currently trading on 15 active market(s) with $0.00 traded over the last 24 hours. More information can be found at https://explorer.near-intents.org/.",
+      "slug": "bridged-btc-near-intents",
+      "logo": "https://s2.coinmarketcap.com/static/img/coins/64x64/39556.png",
+      "subreddit": "",
+      "notice": "",
+      "tags": [
+        "defi",
+        "near-protocol-ecosystem",
+        "rehypothecated-crypto"
+      ],
+      "tag-names": [
+        "DeFi",
+        "Near Protocol Ecosystem",
+        "Rehypothecated Crypto"
+      ],
+      "tag-groups": [
+        "CATEGORY",
+        "PLATFORM",
+        "CATEGORY"
+      ],
+      "urls": {
+        "website": [
+          "https://explorer.near-intents.org/"
+        ],
+        "twitter": [],
+        "message_board": [],
+        "chat": [],
+        "facebook": [],
+        "explorer": [
+          "https://nearblocks.io/token/btc.omft.near"
+        ],
+        "reddit": [],
+        "technical_doc": [],
+        "source_code": [],
+        "announcement": []
+      },
+      "platform": {
+        "id": "6535",
+        "name": "NEAR Protocol",
+        "symbol": "NEAR",
+        "slug": "near-protocol",
+        "token_address": "btc.omft.near"
+      },
+      "date_added": "2026-02-09T14:51:15.000Z",
+      "twitter_username": "",
+      "is_hidden": 0,
+      "contract_address": [
+        {
+          "contract_address": "btc.omft.near",
+          "platform": {
+            "name": "Near",
+            "coin": {
+              "id": "6535",
+              "name": "NEAR Protocol",
+              "symbol": "NEAR",
+              "slug": "near-protocol"
+            }
+          }
+        }
+      ],
+      "infinite_supply": false
+    },
+    "39577": {
+      "id": 39577,
+      "name": "OKX Wrapped BTC",
+      "symbol": "XBTC",
+      "category": "token",
+      "description": "OKX Wrapped BTC (XBTC) is a cryptocurrency and operates on the X Layer platform. OKX Wrapped BTC has a current supply of 254.68707733. The last known price of OKX Wrapped BTC is 50,436.03833235 USD and is up 7.85 over the last 24 hours. It is currently trading on 7 active market(s) with $2,785,011.16 traded over the last 24 hours. More information can be found at https://www.okx.com/xbtc.",
+      "slug": "okx-wrapped-btc",
+      "logo": "https://s2.coinmarketcap.com/static/img/coins/64x64/39577.png",
+      "subreddit": "",
+      "notice": "",
+      "tags": [
+        "defi",
+        "wrapped-tokens",
+        "rehypothecated-crypto",
+        "x-layer-ecosystem"
+      ],
+      "tag-names": [
+        "DeFi",
+        "Wrapped Tokens",
+        "Rehypothecated Crypto",
+        "X Layer Ecosystem"
+      ],
+      "tag-groups": [
+        "CATEGORY",
+        "PLATFORM",
+        "CATEGORY",
+        "PLATFORM"
+      ],
+      "urls": {
+        "website": [
+          "https://www.okx.com/xbtc"
+        ],
+        "twitter": [],
+        "message_board": [],
+        "chat": [],
+        "facebook": [],
+        "explorer": [
+          "https://www.oklink.com/x-layer/token/0xb7c00000bcdeef966b20b3d884b98e64d2b06b4f"
+        ],
+        "reddit": [],
+        "technical_doc": [],
+        "source_code": [],
+        "announcement": []
+      },
+      "platform": {
+        "id": "3897",
+        "name": "OKB",
+        "symbol": "OKB",
+        "slug": "okb",
+        "token_address": "0xb7c00000bcdeef966b20b3d884b98e64d2b06b4f"
+      },
+      "date_added": "2026-02-13T03:51:48.000Z",
+      "twitter_username": "",
+      "is_hidden": 0,
+      "contract_address": [
+        {
+          "contract_address": "0xb7c00000bcdeef966b20b3d884b98e64d2b06b4f",
+          "platform": {
+            "name": "X Layer",
+            "coin": {
+              "id": "3897",
+              "name": "OKB",
+              "symbol": "OKB",
+              "slug": "okb"
+            }
+          }
+        }
+      ],
+      "infinite_supply": false
+    },
+    "39614": {
+      "id": 39614,
+      "name": "VaultBridge Bridged WBTC (Katana)",
+      "symbol": "VBWBTC",
+      "category": "token",
+      "description": "VaultBridge Bridged WBTC (Katana) (VBWBTC) is a cryptocurrency and operates on the Katana platform. VaultBridge Bridged WBTC (Katana) has a current supply of 943. The last known price of VaultBridge Bridged WBTC (Katana) is 50,486.82472357 USD and is up 8.09 over the last 24 hours. It is currently trading on 4 active market(s) with $4,033.14 traded over the last 24 hours.",
+      "slug": "vaultbridge-bridged-wbtc-katana",
+      "logo": "https://s2.coinmarketcap.com/static/img/coins/64x64/39614.png",
+      "subreddit": "",
+      "notice": "",
+      "tags": [
+        "defi",
+        "wrapped-tokens",
+        "rehypothecated-crypto"
+      ],
+      "tag-names": [
+        "DeFi",
+        "Wrapped Tokens",
+        "Rehypothecated Crypto"
+      ],
+      "tag-groups": [
+        "CATEGORY",
+        "PLATFORM",
+        "CATEGORY"
+      ],
+      "urls": {
+        "website": [],
+        "twitter": [],
+        "message_board": [],
+        "chat": [],
+        "facebook": [],
+        "explorer": [
+          "https://explorer.katanarpc.com/token/0x0913DA6Da4b42f538B445599b46Bb4622342Cf52"
+        ],
+        "reddit": [],
+        "technical_doc": [],
+        "source_code": [],
+        "announcement": []
+      },
+      "platform": {
+        "id": "38769",
+        "name": "Katana",
+        "symbol": "KAT",
+        "slug": "katana-network",
+        "token_address": "0x0913da6da4b42f538b445599b46bb4622342cf52"
+      },
+      "date_added": "2026-02-25T09:18:21.000Z",
+      "twitter_username": "",
+      "is_hidden": 0,
+      "contract_address": [
+        {
+          "contract_address": "0x0913da6da4b42f538b445599b46bb4622342cf52",
+          "platform": {
+            "name": "Katana",
+            "coin": {
+              "id": "38769",
+              "name": "Katana",
+              "symbol": "KAT",
+              "slug": "katana-network"
+            }
+          }
+        }
+      ],
+      "infinite_supply": true
+    },
+    "39829": {
+      "id": 39829,
+      "name": "Circle Wrapped Bitcoin",
+      "symbol": "cirBTC",
+      "category": "token",
+      "description": "Circle Wrapped Bitcoin (cirBTC) is a cryptocurrency and operates on the Ethereum platform. Circle Wrapped Bitcoin has a current supply of 3,939.76160371. The last known price of Circle Wrapped Bitcoin is 50,491.15052484 USD and is up 8.04 over the last 24 hours. It is currently trading on 25 active market(s) with $26,311,457.95 traded over the last 24 hours. More information can be found at https://www.circle.com/cirbtc.",
+      "slug": "circle-wrapped-bitcoin",
+      "logo": "https://s2.coinmarketcap.com/static/img/coins/64x64/39829.png",
+      "subreddit": "",
+      "notice": "",
+      "tags": [
+        "defi",
+        "ethereum-ecosystem",
+        "wrapped-tokens",
+        "bitcoin-ecosystem",
+        "rehypothecated-crypto",
+        "arc-ecosystem"
+      ],
+      "tag-names": [
+        "DeFi",
+        "Ethereum Ecosystem",
+        "Wrapped Tokens",
+        "Bitcoin Ecosystem",
+        "Rehypothecated Crypto",
+        "Arc Ecosystem"
+      ],
+      "tag-groups": [
+        "CATEGORY",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "CATEGORY",
+        "PLATFORM"
+      ],
+      "urls": {
+        "website": [
+          "https://www.circle.com/cirbtc"
+        ],
+        "twitter": [
+          "https://twitter.com/circle"
+        ],
+        "message_board": [],
+        "chat": [],
+        "facebook": [],
+        "explorer": [
+          "https://arc-scan.io/token/0x171A4217b86A807A64eB94757Db6849fb4bDbAA0",
+          "https://etherscan.io/token/0x72DFB2E44f59C5AD2bAFE84314E5b99a7cd5075E"
+        ],
+        "reddit": [],
+        "technical_doc": [],
+        "source_code": [],
+        "announcement": []
+      },
+      "platform": {
+        "id": "1027",
+        "name": "Ethereum",
+        "symbol": "ETH",
+        "slug": "ethereum",
+        "token_address": "0x72DFB2E44f59C5AD2bAFE84314E5b99a7cd5075E"
+      },
+      "date_added": "2026-04-03T00:34:25.000Z",
+      "twitter_username": "circle",
+      "is_hidden": 0,
+      "contract_address": [
+        {
+          "contract_address": "0x72DFB2E44f59C5AD2bAFE84314E5b99a7cd5075E",
+          "platform": {
+            "name": "Ethereum",
+            "coin": {
+              "id": "1027",
+              "name": "Ethereum",
+              "symbol": "ETH",
+              "slug": "ethereum"
+            }
+          }
+        },
+        {
+          "contract_address": "0x171A4217b86A807A64eB94757Db6849fb4bDbAA0",
+          "platform": {
+            "name": "Arc",
+            "coin": {
+              "id": "40977",
+              "name": "Arc",
+              "symbol": "-",
+              "slug": "arc-token"
+            }
+          }
+        }
+      ],
+      "infinite_supply": false
+    },
+    "39908": {
+      "id": 39908,
+      "name": "Bitget Wrapped BTC",
+      "symbol": "BGBTC",
+      "category": "token",
+      "description": "Bitget Wrapped BTC (BGBTC) is a cryptocurrency launched in 2026and operates on the Ethereum platform. Bitget Wrapped BTC has a current supply of 0. The last known price of Bitget Wrapped BTC is 50,687.73828966 USD and is up 8.06 over the last 24 hours. It is currently trading on 2 active market(s) with $57,757.99 traded over the last 24 hours. More information can be found at https://www.bitget.com/events/bitget-btc-staking.",
+      "slug": "bitget-wrapped-btc",
+      "logo": "https://s2.coinmarketcap.com/static/img/coins/64x64/39908.png",
+      "subreddit": "",
+      "notice": "",
+      "tags": [
+        "defi",
+        "ethereum-ecosystem",
+        "wrapped-tokens",
+        "bitcoin-ecosystem",
+        "rehypothecated-crypto"
+      ],
+      "tag-names": [
+        "DeFi",
+        "Ethereum Ecosystem",
+        "Wrapped Tokens",
+        "Bitcoin Ecosystem",
+        "Rehypothecated Crypto"
+      ],
+      "tag-groups": [
+        "CATEGORY",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "CATEGORY"
+      ],
+      "urls": {
+        "website": [
+          "https://www.bitget.com/events/bitget-btc-staking"
+        ],
+        "twitter": [
+          "https://twitter.com/bitget"
+        ],
+        "message_board": [],
+        "chat": [
+          "https://t.me/BitgetENOfficial"
+        ],
+        "facebook": [],
+        "explorer": [
+          "https://etherscan.io/token/0x0520930F21b14Cafac7a27b102487beE7138a017",
+          "https://explorer.morph.network/token/0x31011317764E097b28d159a8145B92BFA453F606"
+        ],
+        "reddit": [],
+        "technical_doc": [],
+        "source_code": [],
+        "announcement": []
+      },
+      "platform": {
+        "id": "1027",
+        "name": "Ethereum",
+        "symbol": "ETH",
+        "slug": "ethereum",
+        "token_address": "0x0520930F21b14Cafac7a27b102487beE7138a017"
+      },
+      "date_added": "2026-04-24T11:58:30.000Z",
+      "twitter_username": "bitget",
+      "is_hidden": 0,
+      "date_launched": "2026-04-18T00:00:00.000Z",
+      "contract_address": [
+        {
+          "contract_address": "0x0520930F21b14Cafac7a27b102487beE7138a017",
+          "platform": {
+            "name": "Ethereum",
+            "coin": {
+              "id": "1027",
+              "name": "Ethereum",
+              "symbol": "ETH",
+              "slug": "ethereum"
+            }
+          }
+        },
+        {
+          "contract_address": "0x31011317764E097b28d159a8145B92BFA453F606",
+          "platform": {
+            "name": "Morph",
+            "coin": {
+              "id": "11092",
+              "name": "Bitget Token",
+              "symbol": "BGB",
+              "slug": "bitget-token-new"
+            }
+          }
+        }
+      ],
+      "self_reported_circulating_supply": 519,
+      "self_reported_market_cap": 26202365.548414886,
+      "infinite_supply": false
+    },
+    "39950": {
+      "id": 39950,
+      "name": "Wrapped Bitcoin (Canton)",
+      "symbol": "CBTC",
+      "category": "coin",
+      "description": "Wrapped Bitcoin (Canton) (CBTC) is a cryptocurrency . Wrapped Bitcoin (Canton) has a current supply of 46.88906989. The last known price of Wrapped Bitcoin (Canton) is 50,573.82322455 USD and is up 7.85 over the last 24 hours. It is currently trading on 2 active market(s) with $6,487,614.06 traded over the last 24 hours. More information can be found at https://www.bitsafe.finance/.",
+      "slug": "wrapped-bitcoin-canton",
+      "logo": "https://s2.coinmarketcap.com/static/img/coins/64x64/39950.png",
+      "subreddit": "",
+      "notice": "",
+      "tags": [
+        "defi",
+        "wrapped-tokens",
+        "rehypothecated-crypto"
+      ],
+      "tag-names": [
+        "DeFi",
+        "Wrapped Tokens",
+        "Rehypothecated Crypto"
+      ],
+      "tag-groups": [
+        "CATEGORY",
+        "PLATFORM",
+        "CATEGORY"
+      ],
+      "urls": {
+        "website": [
+          "https://www.bitsafe.finance/"
+        ],
+        "twitter": [
+          "https://twitter.com/BitSafe_Finance"
+        ],
+        "message_board": [
+          "https://blog.bitsafe.finance",
+          "https://www.linkedin.com/company/bitsafefinance/"
+        ],
+        "chat": [],
+        "facebook": [],
+        "explorer": [],
+        "reddit": [],
+        "technical_doc": [
+          "https://docs.bitsafe.finance/product-suite/cbtc"
+        ],
+        "source_code": [],
+        "announcement": []
+      },
+      "platform": {
+        "id": "39950",
+        "name": "Wrapped Bitcoin (Canton)",
+        "symbol": "CBTC",
+        "slug": "wrapped-bitcoin-canton"
+      },
+      "date_added": "2026-05-05T13:05:59.000Z",
+      "twitter_username": "BitSafe_Finance",
+      "is_hidden": 0,
+      "infinite_supply": false
+    },
+    "42767": {
+      "id": 42767,
+      "name": "Dow Jones Industrial Average (Derivatives)",
+      "symbol": "DJIA",
+      "category": "token",
+      "description": "Dow Jones Industrial Average (Derivatives) (DJIA) is a cryptocurrency . Dow Jones Industrial Average (Derivatives) has a current supply of 0. The last known price of Dow Jones Industrial Average (Derivatives) is 50,934.68962997 USD and is up 0.69 over the last 24 hours. It is currently trading on 2 active market(s) with $0.00 traded over the last 24 hours.",
+      "slug": "dow-jones-industrial-average-derivatives",
+      "logo": "https://s2.coinmarketcap.com/static/img/coins/64x64/42767.png",
+      "subreddit": "",
+      "notice": "",
+      "tags": [
+        "defi",
+        "synthetics",
+        "tokenized-assets",
+        "tradfi-assets-derivatives"
+      ],
+      "tag-names": [
+        "DeFi",
+        "Synthetics",
+        "Tokenized Assets",
+        "TradFi Assets (Derivatives)"
+      ],
+      "tag-groups": [
+        "CATEGORY",
+        "INDUSTRY",
+        "CATEGORY",
+        "CATEGORY"
+      ],
+      "urls": {
+        "website": [],
+        "twitter": [],
+        "message_board": [],
+        "chat": [],
+        "facebook": [],
+        "explorer": [],
+        "reddit": [],
+        "technical_doc": [],
+        "source_code": [],
+        "announcement": []
+      },
+      "platform": null,
+      "date_added": "2026-11-03T02:55:42.000Z",
+      "twitter_username": "",
+      "is_hidden": 0,
+      "infinite_supply": false
+    }
+  },
+  "status": {
+    "timestamp": "2026-12-09T15:06:45.354Z",
+    "error_code": 0,
+    "error_message": null,
+    "elapsed": 19,
+    "credit_count": 1,
+    "notice": null
+  }
+}

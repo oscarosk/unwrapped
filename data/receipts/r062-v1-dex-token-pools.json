@@ -1,0 +1,9 @@
+{
+  "status": {
+    "timestamp": "2026-12-09T16:41:17.059Z",
+    "error_code": "500",
+    "error_message": "The system is busy, please try again later!",
+    "elapsed": 169,
+    "credit_count": 0
+  }
+}

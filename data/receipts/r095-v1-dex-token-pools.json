@@ -1,0 +1,462 @@
+{
+  "data": [
+    {
+      "addr": "0xcceef8a17d01e0097bd1ab51687754c86456363b",
+      "v24": "3566745.910723226597683356",
+      "pubAt": "1789522187000",
+      "t0": {
+        "addr": "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3717.png",
+        "n": "Wrapped BTC",
+        "sym": "WBTC",
+        "liq": "121.70179984",
+        "liqUsd": "6174116.167401061711755428"
+      },
+      "t1": {
+        "addr": "0x72dfb2e44f59c5ad2bafe84314e5b99a7cd5075e",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/39829.png",
+        "n": "Circle Wrapped Bitcoin",
+        "sym": "cirBTC",
+        "liq": "253.0728976",
+        "liqUsd": "12835497.374386700052140113"
+      },
+      "bidx": 1,
+      "exid": 1348,
+      "exn": "Uniswap v3 (Ethereum)",
+      "liqUsd": "19009613.54178776176389554",
+      "fa": "0x1f98431c8ad98523631ae4a59f267346ea31f984",
+      "top": true,
+      "mi": false
+    },
+    {
+      "addr": "0xe12959c09e80f3228c52c517cf70ea6eb13d5e10",
+      "v24": "2000377.858404790503861607",
+      "pubAt": "1789522451000",
+      "t0": {
+        "addr": "0x72dfb2e44f59c5ad2bafe84314e5b99a7cd5075e",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/39829.png",
+        "n": "Circle Wrapped Bitcoin",
+        "sym": "cirBTC",
+        "liq": "71.05268738",
+        "liqUsd": "3614218.046152895118247898"
+      },
+      "t1": {
+        "addr": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/2396.png",
+        "n": "Wrapped Ether",
+        "sym": "WETH",
+        "liq": "2371.611606100108899313",
+        "liqUsd": "3600728.928566777080989739"
+      },
+      "bidx": 0,
+      "exid": 1348,
+      "exn": "Uniswap v3 (Ethereum)",
+      "liqUsd": "7214946.974719672199237637",
+      "fa": "0x1f98431c8ad98523631ae4a59f267346ea31f984",
+      "top": true,
+      "mi": false
+    },
+    {
+      "addr": "0x09c5f9b273de8d41e5dce0867ca67e78c92a3a32",
+      "v24": "4178744.710997385852193656",
+      "pubAt": "1789521779000",
+      "t0": {
+        "addr": "0x72dfb2e44f59c5ad2bafe84314e5b99a7cd5075e",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/39829.png",
+        "n": "Circle Wrapped Bitcoin",
+        "sym": "cirBTC",
+        "liq": "62.39224141",
+        "liqUsd": "3166384.551871794112988078"
+      },
+      "t1": {
+        "addr": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3408.png",
+        "n": "USD Coin",
+        "sym": "USDC",
+        "liq": "2281578.17654",
+        "liqUsd": "2281382.244903317894351831"
+      },
+      "bidx": 0,
+      "exid": 1348,
+      "exn": "Uniswap v3 (Ethereum)",
+      "liqUsd": "5447766.796775112007339909",
+      "fa": "0x1f98431c8ad98523631ae4a59f267346ea31f984",
+      "top": true,
+      "mi": false
+    },
+    {
+      "addr": "0x3b52e339128b09593410275f1b72dcf7564e109bead6e2f4c034e7fc49c35fe9",
+      "v24": "0",
+      "pubAt": "1789885703000",
+      "t0": {
+        "addr": "0x72dfb2e44f59c5ad2bafe84314e5b99a7cd5075e",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/39829.png",
+        "n": "Circle Wrapped Bitcoin",
+        "sym": "cirBTC",
+        "liq": "5.00505225",
+        "liqUsd": "402478.438058663168261298"
+      },
+      "t1": {
+        "addr": "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/32994.png",
+        "n": "Coinbase Wrapped BTC",
+        "sym": "cbBTC",
+        "liq": "5.00455179",
+        "liqUsd": "402530.751772662633544002"
+      },
+      "bidx": 0,
+      "exid": 11955,
+      "exn": "Uniswap v4 (Ethereum)",
+      "liqUsd": "805009.189831325801805299",
+      "fa": "0x000000000004444c5dc75cb358380d2e3de08a90",
+      "mi": false
+    },
+    {
+      "addr": "0xa3f750a7a45bf5d572322682e253593dc56f52becb6e5d5a9a846d5e1954a8a5",
+      "v24": "0",
+      "pubAt": "1789839431000",
+      "t0": {
+        "addr": "0x72dfb2e44f59c5ad2bafe84314e5b99a7cd5075e",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/39829.png",
+        "n": "Circle Wrapped Bitcoin",
+        "sym": "cirBTC",
+        "liq": "3.00438328",
+        "liqUsd": "241666.627352549116489331"
+      },
+      "t1": {
+        "addr": "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/32994.png",
+        "n": "Coinbase Wrapped BTC",
+        "sym": "cbBTC",
+        "liq": "0.9960722",
+        "liqUsd": "80151.44878832442656436"
+      },
+      "bidx": 0,
+      "exid": 11955,
+      "exn": "Uniswap v4 (Ethereum)",
+      "liqUsd": "321818.076140873543053691",
+      "fa": "0x000000000004444c5dc75cb358380d2e3de08a90",
+      "mi": false
+    },
+    {
+      "addr": "0x01f8f36687b8522a8b54a5a733e65ca619f2a4e790af96e61d19b51dd73f475a",
+      "v24": "0",
+      "pubAt": "1789886027000",
+      "t0": {
+        "addr": "0x72dfb2e44f59c5ad2bafe84314e5b99a7cd5075e",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/39829.png",
+        "n": "Circle Wrapped Bitcoin",
+        "sym": "cirBTC",
+        "liq": "0",
+        "liqUsd": "0"
+      },
+      "t1": {
+        "addr": "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/32994.png",
+        "n": "Coinbase Wrapped BTC",
+        "sym": "cbBTC",
+        "liq": "3.14151347",
+        "liqUsd": "252758.12506575986025885"
+      },
+      "bidx": 0,
+      "exid": 11955,
+      "exn": "Uniswap v4 (Ethereum)",
+      "liqUsd": "252758.12506575986025885",
+      "fa": "0x000000000004444c5dc75cb358380d2e3de08a90",
+      "mi": false
+    },
+    {
+      "addr": "0x34f9025586947dace47f1acee6a5650e7dfd659e2532bf20618e384cec30d2f9",
+      "pubAt": "1790813387000",
+      "t0": {
+        "addr": "0x72dfb2e44f59c5ad2bafe84314e5b99a7cd5075e",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/39829.png",
+        "n": "Circle Wrapped Bitcoin",
+        "sym": "cirBTC",
+        "liq": "0.00059862",
+        "liqUsd": "0"
+      },
+      "t1": {
+        "addr": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3408.png",
+        "n": "USD Coin",
+        "sym": "USDC",
+        "liq": "49.961336",
+        "liqUsd": "49.961519075107614117"
+      },
+      "bidx": 0,
+      "exid": 11955,
+      "exn": "Uniswap v4 (Ethereum)",
+      "liqUsd": "49.961519075107614117",
+      "fa": "0x000000000004444c5dc75cb358380d2e3de08a90",
+      "mi": false
+    },
+    {
+      "addr": "0xe78e5218e61b9e9d96d893986ec51929cc46e6c504905afd033dcb28feb6ca1d",
+      "pubAt": "1791519995000",
+      "t0": {
+        "addr": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/1027.png",
+        "n": "Ethereum",
+        "sym": "ETH",
+        "liq": "0.000925778508638492",
+        "liqUsd": "2.305577343217505185"
+      },
+      "t1": {
+        "addr": "0x72dfb2e44f59c5ad2bafe84314e5b99a7cd5075e",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/39829.png",
+        "n": "Circle Wrapped Bitcoin",
+        "sym": "cirBTC",
+        "liq": "0.00006017",
+        "liqUsd": "0"
+      },
+      "bidx": 1,
+      "exid": 11955,
+      "exn": "Uniswap v4 (Ethereum)",
+      "liqUsd": "2.305577343217505185",
+      "fa": "0x000000000004444c5dc75cb358380d2e3de08a90",
+      "mi": false
+    },
+    {
+      "addr": "0x76b141dfa1704fcb055626502804219713c8d965e4208f0603d10a35aba5df8e",
+      "pubAt": "1789711367000",
+      "t0": {
+        "addr": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/1027.png",
+        "n": "Ethereum",
+        "sym": "ETH",
+        "liq": "0.000088887623995315",
+        "liqUsd": "0.220852055497628667"
+      },
+      "t1": {
+        "addr": "0x72dfb2e44f59c5ad2bafe84314e5b99a7cd5075e",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/39829.png",
+        "n": "Circle Wrapped Bitcoin",
+        "sym": "cirBTC",
+        "liq": "0.00000001",
+        "liqUsd": "0"
+      },
+      "bidx": 1,
+      "exid": 11955,
+      "exn": "Uniswap v4 (Ethereum)",
+      "liqUsd": "0.220852055497628667",
+      "fa": "0x000000000004444c5dc75cb358380d2e3de08a90",
+      "mi": false
+    },
+    {
+      "addr": "0xb9f524f43c63b2405aa7efcda026ff155255803d4fce15cc9f6c31b2daa01072",
+      "pubAt": "1789711463000",
+      "t0": {
+        "addr": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/1027.png",
+        "n": "Ethereum",
+        "sym": "ETH",
+        "liq": "0.000074895551559702",
+        "liqUsd": "0.185982026728337099"
+      },
+      "t1": {
+        "addr": "0x72dfb2e44f59c5ad2bafe84314e5b99a7cd5075e",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/39829.png",
+        "n": "Circle Wrapped Bitcoin",
+        "sym": "cirBTC",
+        "liq": "0.0000024",
+        "liqUsd": "0"
+      },
+      "bidx": 1,
+      "exid": 11955,
+      "exn": "Uniswap v4 (Ethereum)",
+      "liqUsd": "0.185982026728337099",
+      "fa": "0x000000000004444c5dc75cb358380d2e3de08a90",
+      "mi": false
+    },
+    {
+      "addr": "0xfa2547d53642aabfa36a00e6fc1bf1b073034234b5ce5b7986edb7b9ddc6fa31",
+      "pubAt": "1789711595000",
+      "t0": {
+        "addr": "0x72dfb2e44f59c5ad2bafe84314e5b99a7cd5075e",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/39829.png",
+        "n": "Circle Wrapped Bitcoin",
+        "sym": "cirBTC",
+        "liq": "0.00000029",
+        "liqUsd": "0"
+      },
+      "t1": {
+        "addr": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/825.png",
+        "n": "Tether USD",
+        "sym": "USDT",
+        "liq": "0.126666",
+        "liqUsd": "0.126542499702817087"
+      },
+      "bidx": 0,
+      "exid": 11955,
+      "exn": "Uniswap v4 (Ethereum)",
+      "liqUsd": "0.126542499702817087",
+      "fa": "0x000000000004444c5dc75cb358380d2e3de08a90",
+      "mi": false
+    },
+    {
+      "addr": "0xed843799a74591b8dc2ae28812524538c7d7428c919dde6f2665883e32704083",
+      "pubAt": "1789711511000",
+      "t0": {
+        "addr": "0x72dfb2e44f59c5ad2bafe84314e5b99a7cd5075e",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/39829.png",
+        "n": "Circle Wrapped Bitcoin",
+        "sym": "cirBTC",
+        "liq": "0.00000056",
+        "liqUsd": "0"
+      },
+      "t1": {
+        "addr": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3408.png",
+        "n": "USD Coin",
+        "sym": "USDC",
+        "liq": "0.074162",
+        "liqUsd": "0.074146235948555143"
+      },
+      "bidx": 0,
+      "exid": 11955,
+      "exn": "Uniswap v4 (Ethereum)",
+      "liqUsd": "0.074146235948555143",
+      "fa": "0x000000000004444c5dc75cb358380d2e3de08a90",
+      "mi": false
+    },
+    {
+      "addr": "0xcc3a9fc13578a497e7582476c62c056466141e889d0f147ca48125415333c5cc",
+      "pubAt": "1789711547000",
+      "t0": {
+        "addr": "0x72dfb2e44f59c5ad2bafe84314e5b99a7cd5075e",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/39829.png",
+        "n": "Circle Wrapped Bitcoin",
+        "sym": "cirBTC",
+        "liq": "0.00000001",
+        "liqUsd": "0"
+      },
+      "t1": {
+        "addr": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3408.png",
+        "n": "USD Coin",
+        "sym": "USDC",
+        "liq": "0.025182",
+        "liqUsd": "0.025178480587992713"
+      },
+      "bidx": 0,
+      "exid": 11955,
+      "exn": "Uniswap v4 (Ethereum)",
+      "liqUsd": "0.025178480587992713",
+      "fa": "0x000000000004444c5dc75cb358380d2e3de08a90",
+      "mi": false
+    },
+    {
+      "addr": "0x55ee0f0fdf8cf318712cb7e11dbf5c090a7e244d5dc9371e39e950452dc29cbf",
+      "pubAt": "1791981503000",
+      "t0": {
+        "addr": "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3717.png",
+        "n": "Wrapped BTC",
+        "sym": "WBTC",
+        "liq": "0.00000001",
+        "liqUsd": "0.0008150117665249"
+      },
+      "t1": {
+        "addr": "0x72dfb2e44f59c5ad2bafe84314e5b99a7cd5075e",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/39829.png",
+        "n": "Circle Wrapped Bitcoin",
+        "sym": "cirBTC",
+        "liq": "0",
+        "liqUsd": "0"
+      },
+      "bidx": 1,
+      "exid": 11955,
+      "exn": "Uniswap v4 (Ethereum)",
+      "liqUsd": "0.0008150117665249",
+      "fa": "0x000000000004444c5dc75cb358380d2e3de08a90",
+      "mi": false
+    },
+    {
+      "addr": "0x58d90218bb10e813cf65a3ced49d6de309321e08a2f05f6aba53c6077b147a45",
+      "pubAt": "1789711427000",
+      "t0": {
+        "addr": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/1027.png",
+        "n": "Ethereum",
+        "sym": "ETH",
+        "liq": "0.000000139925246486",
+        "liqUsd": "0.000347654792162355"
+      },
+      "t1": {
+        "addr": "0x72dfb2e44f59c5ad2bafe84314e5b99a7cd5075e",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/39829.png",
+        "n": "Circle Wrapped Bitcoin",
+        "sym": "cirBTC",
+        "liq": "0.00000159",
+        "liqUsd": "0"
+      },
+      "bidx": 1,
+      "exid": 11955,
+      "exn": "Uniswap v4 (Ethereum)",
+      "liqUsd": "0.000347654792162355",
+      "fa": "0x000000000004444c5dc75cb358380d2e3de08a90",
+      "mi": false
+    },
+    {
+      "addr": "0xf691d299c8c77a7e6b708e78f02df8d4accd01670ec3304aa016def8b2715e98",
+      "pubAt": "1775524631000",
+      "t0": {
+        "addr": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/1027.png",
+        "n": "Ethereum",
+        "sym": "ETH",
+        "liq": "0.000000000000000001",
+        "liqUsd": "0.000000000000001687"
+      },
+      "t1": {
+        "addr": "0x72dfb2e44f59c5ad2bafe84314e5b99a7cd5075e",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/39829.png",
+        "n": "Circle Wrapped Bitcoin",
+        "sym": "cirBTC",
+        "liq": "0",
+        "liqUsd": "0"
+      },
+      "bidx": 1,
+      "exid": 11955,
+      "exn": "Uniswap v4 (Ethereum)",
+      "liqUsd": "0.000000000000001687",
+      "fa": "0x000000000004444c5dc75cb358380d2e3de08a90",
+      "mi": false
+    },
+    {
+      "addr": "0xb664d0f905716a61386aea18a2d6fe20881cadae1edac64266f1121fe4a29f72",
+      "pubAt": "1781187683000",
+      "t0": {
+        "addr": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/1027.png",
+        "n": "Ethereum",
+        "sym": "ETH",
+        "liq": "0.000000000000000001",
+        "liqUsd": "0.000000000000001632"
+      },
+      "t1": {
+        "addr": "0x72dfb2e44f59c5ad2bafe84314e5b99a7cd5075e",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/39829.png",
+        "n": "Circle Wrapped Bitcoin",
+        "sym": "cirBTC",
+        "liq": "0",
+        "liqUsd": "0"
+      },
+      "bidx": 1,
+      "exid": 11955,
+      "exn": "Uniswap v4 (Ethereum)",
+      "liqUsd": "0.000000000000001632",
+      "fa": "0x000000000004444c5dc75cb358380d2e3de08a90",
+      "mi": false
+    }
+  ],
+  "status": {
+    "timestamp": "2026-12-09T16:41:38.992Z",
+    "error_code": "0",
+    "error_message": "",
+    "elapsed": 200,
+    "credit_count": 1
+  }
+}

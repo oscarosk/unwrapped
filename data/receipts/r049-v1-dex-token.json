@@ -1,0 +1,198 @@
+{
+  "data": {
+    "n": "Coinbase Wrapped BTC",
+    "sym": "cbBTC",
+    "addr": "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
+    "plt": "Ethereum",
+    "pdex": "Ethereum",
+    "pcid": 1027,
+    "pid": 1,
+    "dec": 8,
+    "crt": "0xa9d1e08c7793af67e9d92fe308d5697fb81d3e43",
+    "own": "0xce56d20689d836ec7a728ceb94a15746696c16e6",
+    "web": "https://coinbase.com/campaigns/cbbtc",
+    "tw": "https://twitter.com/coinbase",
+    "tg": "",
+    "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/32994.png",
+    "pubAt": "1747230515000",
+    "mcap": "2806829087.467524296922271914",
+    "ts": "55345.55132907",
+    "liqUsd": "35289166.299810758106781534",
+    "hld": "0",
+    "p": "50714.62872921549594834332142727724",
+    "ph24h": "50971.102125654807839948749958122920775475",
+    "pl24h": "45235.852549552363376098373842412275849304",
+    "pt": "1796834135000",
+    "fpt": "1740319883000",
+    "fpct": "1726083587000",
+    "sts": [
+      {
+        "tp": "5m",
+        "vu": "95450.758648803968895822",
+        "txs": "4",
+        "nb": "2",
+        "ns": "2",
+        "bvu": "47557.248883549638280924",
+        "svu": "47893.509765254330614898",
+        "but": "2",
+        "sut": "2",
+        "pc": 0.0017,
+        "ut": "3"
+      },
+      {
+        "tp": "1h",
+        "vu": "968744.133607690011618081",
+        "txs": "30",
+        "nb": "15",
+        "ns": "15",
+        "bvu": "597820.908437884126764346",
+        "svu": "370923.225169805884853736",
+        "but": "12",
+        "sut": "13",
+        "pc": 0.002,
+        "ut": "22"
+      },
+      {
+        "tp": "4h",
+        "vu": "5797384.428242453486039829",
+        "txs": "435",
+        "nb": "220",
+        "ns": "215",
+        "bvu": "2582772.014948239485938198",
+        "svu": "3214612.413294214000101631",
+        "but": "137",
+        "sut": "116",
+        "pc": 0.0394,
+        "ut": "204"
+      },
+      {
+        "tp": "24h",
+        "vu": "19411518.999278726786219443",
+        "txs": "2055",
+        "nb": "1021",
+        "ns": "1034",
+        "bvu": "10152784.286488638260635992",
+        "svu": "9258734.712790088525583452",
+        "but": "420",
+        "sut": "414",
+        "pc": 0.0951,
+        "ut": "621"
+      },
+      {
+        "tp": "1m",
+        "vu": "1282.22167732307420188",
+        "txs": "2",
+        "nb": "1",
+        "ns": "1",
+        "bvu": "517.821209493367529226",
+        "svu": "764.400467829706672655",
+        "but": "1",
+        "sut": "1",
+        "pc": 0,
+        "ut": "2"
+      }
+    ],
+    "pls": [
+      {
+        "addr": "0xe8f7c89c5efa061e340f2d2f206ec78fd8f7e124",
+        "v24": "8211495.935882033302373699",
+        "pubAt": "1726083587000",
+        "t0": {
+          "addr": "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
+          "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3717.png",
+          "n": "Wrapped BTC",
+          "sym": "WBTC",
+          "liq": "308.05926227",
+          "liqUsd": "15624687.278689168820996508"
+        },
+        "t1": {
+          "addr": "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
+          "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/32994.png",
+          "n": "Coinbase Wrapped BTC",
+          "sym": "cbBTC",
+          "liq": "167.42398503",
+          "liqUsd": "8490845.241162183117299458"
+        },
+        "bidx": 1,
+        "exid": 1348,
+        "exn": "Uniswap v3 (Ethereum)",
+        "liqUsd": "24115532.519851351938295966",
+        "fa": "0x1f98431c8ad98523631ae4a59f267346ea31f984",
+        "mi": false
+      },
+      {
+        "addr": "0x7067a500ad68cf5129b957fa62c97042cddccaa15d16cb91e3720d97971109bb",
+        "v24": "992997.74471359085525928",
+        "pubAt": "1742411867000",
+        "t0": {
+          "addr": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+          "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3408.png",
+          "n": "USD Coin",
+          "sym": "USDC",
+          "liq": "1650316.574915",
+          "liqUsd": "1650411.848158474171982881"
+        },
+        "t1": {
+          "addr": "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
+          "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/32994.png",
+          "n": "Coinbase Wrapped BTC",
+          "sym": "cbBTC",
+          "liq": "52.94235605",
+          "liqUsd": "2676422.238896397109313011"
+        },
+        "bidx": 1,
+        "exid": 11955,
+        "exn": "Uniswap v4 (Ethereum)",
+        "liqUsd": "4326834.087054871281295892",
+        "fa": "0x000000000004444c5dc75cb358380d2e3de08a90",
+        "mi": false
+      },
+      {
+        "addr": "0xbf8fc52a30d6500e86c681f082d3524e35fb4ceb21ded8c13c6ce3968690adc6",
+        "v24": "6399267.349197786363715973",
+        "pubAt": "1764472523000",
+        "t0": {
+          "addr": "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
+          "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3717.png",
+          "n": "Wrapped BTC",
+          "sym": "WBTC",
+          "liq": "23.75029997",
+          "liqUsd": "1204692.522515820705788569"
+        },
+        "t1": {
+          "addr": "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
+          "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/32994.png",
+          "n": "Coinbase Wrapped BTC",
+          "sym": "cbBTC",
+          "liq": "31.55215065",
+          "liqUsd": "1600221.783888318671287315"
+        },
+        "bidx": 1,
+        "exid": 11955,
+        "exn": "Uniswap v4 (Ethereum)",
+        "liqUsd": "2804914.306404139377075884",
+        "fa": "0x000000000004444c5dc75cb358380d2e3de08a90",
+        "mi": false
+      }
+    ],
+    "turl": "https://app.uniswap.org/#/swap?outputCurrency=0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
+    "nps": "10",
+    "rl": "safe",
+    "lf": 1,
+    "cid": 32994,
+    "lmc": "5248248953.91414168633672443",
+    "lsmc": "5248248953.91414168633672443",
+    "ltcs": "103352.05801572",
+    "ltda": "1726145628000",
+    "cexs": [],
+    "ecs": 0,
+    "la": 0
+  },
+  "status": {
+    "timestamp": "2026-12-09T16:41:08.689Z",
+    "error_code": "0",
+    "error_message": "",
+    "elapsed": 180,
+    "credit_count": 1
+  }
+}

@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Unwrapped: which bitcoin is actually bitcoin?</title>
+<meta name="description" content="Peg, custodian, exit capacity and 90-day mint/redeem flows for every wrapped BTC on CoinMarketCap, ranked ACCEPT / CAUTION / AVOID for your size and chain.">
+<meta property="og:title" content="Unwrapped: which bitcoin is actually bitcoin?">
+<meta property="og:description" content="$17.96B of on-chain bitcoin, 80.7% held by 3 custodians. Which wrapped BTC to hold, accept as collateral, or avoid. Built on the CoinMarketCap API. #BuildwithCMC">
+<meta property="og:image" content="screenshot.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%23f2a600'/><text x='16' y='23' font-size='19' text-anchor='middle' font-family='Georgia' fill='%23191919'>₿</text></svg>">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div class="viz-root">
+  <header class="top">
+    <div class="brand"><span class="mark">₿</span><div><h1>Unwrapped</h1><p>Which bitcoin is actually bitcoin?</p></div></div>
+    <div class="meta"><div id="meta">Loading…</div><button id="refresh" class="ghost small-btn" hidden>Refresh from CMC</button></div>
+  </header>
+
+  <div id="mode-banner" class="banner" hidden></div>
+
+  <section class="hero" aria-live="polite">
+    <div class="hero-number"><span id="h-total">-</span><small>of on-chain "bitcoin"</small></div>
+    <p id="h-text" class="hero-text"></p>
+    <p id="h-flows" class="hero-flows"></p>
+    <div class="tiles">
+      <div class="tile"><span class="k">Tokens</span><span class="v" id="t-tokens">-</span></div>
+      <div class="tile"><span class="k">Top 3 custodians hold</span><span class="v" id="t-top3">-</span></div>
+      <div class="tile"><span class="k">Effective custodians</span><span class="v" id="t-eff">-</span></div>
+      <div class="tile"><span class="k">In near-dormant tokens</span><span class="v" id="t-dormant">-</span></div>
+      <div class="tile"><span class="k">Can absorb your sale in a day</span><span class="v" id="t-absorb">-</span></div>
+    </div>
+  </section>
+
+  <section class="controls" aria-label="Your position">
+    <label>Position size
+      <select id="size">
+        <option value="100000">$100k</option>
+        <option value="250000">$250k</option>
+        <option value="1000000" selected>$1M</option>
+        <option value="5000000">$5M</option>
+        <option value="25000000">$25M</option>
+      </select>
+    </label>
+    <label>Chain you need it on
+      <select id="chain"><option value="">Any chain</option></select>
+    </label>
+    <label class="grow">Filter
+      <input id="q" type="search" placeholder="WBTC, Coinbase, yield…">
+    </label>
+    <div class="legend" aria-hidden="true">
+      <span class="chip ACCEPT">✓ ACCEPT</span><span class="chip CAUTION">! CAUTION</span><span class="chip AVOID">✕ AVOID</span>
+    </div>
+  </section>
+
+  <section id="answer" class="answer" aria-live="polite"></section>
+
+  <main class="grid">
+    <section class="card board-card">
+      <div class="card-h row"><div><h2>The board</h2><p>Ranked for your position. Click a row for the evidence, or a column to sort.</p></div>
+        <div class="actions"><button id="share" class="ghost" title="Copy a link to this view">Copy link</button><button id="csv" class="ghost" title="Download the board as CSV">Download CSV</button></div></div>
+      <div class="table-wrap">
+        <table id="board">
+          <thead><tr>
+            <th data-k="verdict" aria-sort="ascending">Verdict</th><th data-k="sym">Token</th><th data-k="custodian">Who holds the BTC</th>
+            <th class="n" data-k="peg" title="Price vs BTC right now, basis points (100 bps = 1%)">Peg now</th>
+            <th class="n" data-k="worst" title="Worst daily close vs BTC in the last 90 days">Worst 90d</th>
+            <th class="n" data-k="mcap">Market cap</th><th class="n" data-k="turnover" title="24h volume / market cap">Turnover</th>
+            <th class="n" data-k="exit" title="Days to sell your position at 10% of 24h volume, all venues">Exit time</th>
+            <th class="n" data-k="dex" title="Counter-side liquidity in DEX pools on the chosen chain(s). The second line is the share that is not another BTC wrapper.">DEX buyers</th>
+            <th>Main reason</th>
+          </tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+      <details class="dust"><summary id="dust-sum">Also priced like BTC</summary><p id="dust-list"></p></details>
+    </section>
+
+    <aside class="side">
+      <section class="card">
+        <div class="card-h"><h2>Who you are trusting</h2><p>Share of wrapped-BTC market cap by custodian (curated, see sources)</p></div>
+        <div id="conc"></div>
+        <div id="models" class="models"></div>
+      </section>
+      <section class="card">
+        <div class="card-h"><h2>Where the bitcoin is moving</h2><p id="flows-sub">Change in circulating supply over 90 days, in BTC. Derived from the same CMC history, no extra calls.</p></div>
+        <div id="flows"></div>
+        <p id="flows-note" class="models"></p>
+      </section>
+      <section class="card span" id="pressure-card" hidden>
+        <div class="card-h"><h2>Who is selling on DEX right now</h2><p id="pressure-sub">Last 24h of swaps from /v1/dex/tokens/transactions and last 7 days of liquidity changes from /v1/dex/liquidity-change/list, on each wrapper's deepest chain.</p></div>
+        <div class="table-wrap"><table id="pressure"><thead><tr><th>Token</th><th>Chain</th><th class="n">Swaps</th><th class="n">Bought</th><th class="n">Sold</th><th style="width:26%">Sell share</th><th class="n">Liquidity, 7 days</th></tr></thead><tbody></tbody></table></div>
+      </section>
+      <section class="card span">
+        <div class="card-h"><h2>Where CoinMarketCap disagrees with itself</h2><p id="checks-sub">Each check links to the API response that shows it.</p></div>
+        <div id="checks" class="checks"></div>
+      </section>
+    </aside>
+  </main>
+
+  <section id="detail" class="card detail" hidden>
+    <div class="card-h row"><div><h2 id="d-title"></h2><p id="d-sub"></p></div><button id="d-close" class="ghost" aria-label="Close detail">Close ✕</button></div>
+    <div class="detail-grid">
+      <div>
+        <h3>Verdict for your position</h3>
+        <ul id="d-reasons" class="reasons"></ul>
+        <h3>Custody</h3>
+        <p id="d-custody"></p>
+        <h3>Facts and their receipts</h3>
+        <table class="facts" id="d-facts"></table>
+      </div>
+      <div>
+        <h3>Peg to BTC, last 90 days <span class="muted">(daily close vs BTC close, bps)</span></h3>
+        <div id="d-chart" class="chart"></div>
+        <h3>Exit routes on DEX <span class="muted">(top pools per chain, from /v1/dex/token/pools)</span></h3>
+        <div id="d-pools"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="card method">
+    <div class="card-h"><h2>How it works</h2></div>
+    <div class="method-grid">
+      <div><h3>Discovery</h3><p>Two paths. <code>/v1/cryptocurrency/listings/latest</code> returns every asset priced within ±25% of BTC, and CMC's <em>Wrapped Tokens</em> category (<code>/v1/cryptocurrency/category</code>, tokens with BTC in the symbol) catches wrappers that lost their peg entirely. Look-alikes, such as a Dow Jones derivative, are dropped with the reason shown.</p></div>
+      <div><h3>Peg</h3><p>90 daily closes from <code>/v2/cryptocurrency/ohlcv/historical</code> for each token and for BTC, matched by day. CMC's DEX price from <code>/v1/dex/token/price</code> checks whether an aggregate gap is real.</p></div>
+      <div><h3>Flows</h3><p>Each OHLCV candle carries <code>market_cap</code>; dividing by <code>close</code> gives circulating supply per day, so the same 90-day call shows minting and redemption in BTC. Supply that never moves is flagged, not counted.</p></div>
+      <div><h3>Exit</h3><p>Days to sell at 10% of 24h volume (all venues), plus counter-side liquidity in pools from <code>/v1/dex/token/pools</code> per chain, using contracts from <code>/v2/cryptocurrency/info</code>. Pools that are mostly your token mean sellers drained the buyers.</p></div>
+      <div><h3>Pressure</h3><p>The last 24h of swaps (<code>/v1/dex/tokens/transactions</code>) split into buys and sells of each wrapper, and 7 days of liquidity added and removed (<code>/v1/dex/liquidity-change/list</code>). One page of up to 100 events each; the window shown is how far back that page reaches.</p></div>
+      <div><h3>Receipts</h3><p>Every number links to the exact CMC response it came from: endpoint, parameters, HTTP status, credits charged, SHA-256 of the body and a curl line to reproduce it with your own key.</p></div>
+    </div>
+    <p class="muted small">Not financial advice. Custody data is curated from issuers' own documentation, not from CoinMarketCap. Exit estimates are estimates. Data provided by CoinMarketCap.com.</p>
+  </section>
+
+  <div id="modal" class="modal" hidden role="dialog" aria-modal="true" aria-labelledby="m-title">
+    <div class="modal-box">
+      <div class="card-h row"><div><h2 id="m-title">Receipt</h2><p id="m-sub"></p></div><button id="m-close" class="ghost">Close ✕</button></div>
+      <table class="facts" id="m-meta"></table>
+      <h3>curl to reproduce</h3>
+      <pre id="m-curl"></pre>
+      <h3>Response body</h3>
+      <pre id="m-body" class="body"></pre>
+    </div>
+  </div>
+  <div id="tip" class="tip" hidden></div>
+</div>
+<script src="/app.js" type="module"></script>
+</body>
+</html>

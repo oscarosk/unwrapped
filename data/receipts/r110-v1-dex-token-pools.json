@@ -1,0 +1,143 @@
+{
+  "data": [
+    {
+      "addr": "0xa0ac9340054f27b2233bc36f6755f484292525cb48276bbf404f0dd39cb39f1e",
+      "pubAt": "1795668443000",
+      "t0": {
+        "addr": "0xc2d09cf86b9ff43cb29ef8ddca57a4eb4410d5f3",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/39090.png",
+        "n": "Gate Wrapped BTC",
+        "sym": "gtBTC",
+        "liq": "0.00000002",
+        "liqUsd": "0"
+      },
+      "t1": {
+        "addr": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/825.png",
+        "n": "Tether USD",
+        "sym": "USDT",
+        "liq": "45.279275",
+        "liqUsd": "45.249959388707651785"
+      },
+      "bidx": 0,
+      "exid": 11955,
+      "exn": "Uniswap v4 (Ethereum)",
+      "liqUsd": "45.249959388707651785",
+      "fa": "0x000000000004444c5dc75cb358380d2e3de08a90",
+      "top": true,
+      "mi": false
+    },
+    {
+      "addr": "0x0bfb21b804ab4d87b958b6209b73f407f922820581d188dc6692b309ae06842c",
+      "pubAt": "1772124995000",
+      "t0": {
+        "addr": "0xc2d09cf86b9ff43cb29ef8ddca57a4eb4410d5f3",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/39090.png",
+        "n": "Gate Wrapped BTC",
+        "sym": "gtBTC",
+        "liq": "0.00001485",
+        "liqUsd": "0"
+      },
+      "t1": {
+        "addr": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/825.png",
+        "n": "Tether USD",
+        "sym": "USDT",
+        "liq": "99.983116",
+        "liqUsd": "99.983467574253129101"
+      },
+      "bidx": 0,
+      "exid": 11955,
+      "exn": "Uniswap v4 (Ethereum)",
+      "liqUsd": "99.983467574253129101",
+      "fa": "0x000000000004444c5dc75cb358380d2e3de08a90",
+      "mi": false
+    },
+    {
+      "addr": "0x621728cd6ab214baeefa7b56b9562f2a241d06ddbc69125d25037d7e9991ccf3",
+      "pubAt": "1795208087000",
+      "t0": {
+        "addr": "0xc2d09cf86b9ff43cb29ef8ddca57a4eb4410d5f3",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/39090.png",
+        "n": "Gate Wrapped BTC",
+        "sym": "gtBTC",
+        "liq": "0.00000003",
+        "liqUsd": "0"
+      },
+      "t1": {
+        "addr": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/825.png",
+        "n": "Tether USD",
+        "sym": "USDT",
+        "liq": "9.362292",
+        "liqUsd": "9.350180905178557508"
+      },
+      "bidx": 0,
+      "exid": 11955,
+      "exn": "Uniswap v4 (Ethereum)",
+      "liqUsd": "9.350180905178557508",
+      "fa": "0x000000000004444c5dc75cb358380d2e3de08a90",
+      "mi": false
+    },
+    {
+      "addr": "0x0a2363f04b8d9cc25b05c8051cb8e93270efafe4760f3e7ab6aca386323f2d22",
+      "v24": "0",
+      "pubAt": "1787064083000",
+      "t0": {
+        "addr": "0xc2d09cf86b9ff43cb29ef8ddca57a4eb4410d5f3",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/39090.png",
+        "n": "Gate Wrapped BTC",
+        "sym": "gtBTC",
+        "liq": "0.00000095",
+        "liqUsd": "0"
+      },
+      "t1": {
+        "addr": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/825.png",
+        "n": "Tether USD",
+        "sym": "USDT",
+        "liq": "6.198577",
+        "liqUsd": "6.190538138774540337"
+      },
+      "bidx": 0,
+      "exid": 11955,
+      "exn": "Uniswap v4 (Ethereum)",
+      "liqUsd": "6.190538138774540337",
+      "fa": "0x000000000004444c5dc75cb358380d2e3de08a90",
+      "mi": false
+    },
+    {
+      "addr": "0xcb98ddd27233ed68e9a242ce2eb7e8e1ea317da08ba5fca344ea90d26522bd39",
+      "pubAt": "1796742743000",
+      "t0": {
+        "addr": "0xc2d09cf86b9ff43cb29ef8ddca57a4eb4410d5f3",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/39090.png",
+        "n": "Gate Wrapped BTC",
+        "sym": "gtBTC",
+        "liq": "0.00050163",
+        "liqUsd": "0"
+      },
+      "t1": {
+        "addr": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/825.png",
+        "n": "Tether USD",
+        "sym": "USDT",
+        "liq": "4.726604",
+        "liqUsd": "4.723859560825411601"
+      },
+      "bidx": 0,
+      "exid": 11955,
+      "exn": "Uniswap v4 (Ethereum)",
+      "liqUsd": "4.723859560825411601",
+      "fa": "0x000000000004444c5dc75cb358380d2e3de08a90",
+      "mi": false
+    }
+  ],
+  "status": {
+    "timestamp": "2026-12-09T16:41:49.409Z",
+    "error_code": "0",
+    "error_message": "",
+    "elapsed": 188,
+    "credit_count": 1
+  }
+}

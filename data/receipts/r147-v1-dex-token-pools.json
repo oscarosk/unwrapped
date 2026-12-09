@@ -1,0 +1,196 @@
+{
+  "data": [
+    {
+      "addr": "0x461751642208dbc4878091e1d94071f0fde7b35e",
+      "v24": "52693.892164648344434535",
+      "pubAt": "1731027452000",
+      "t0": {
+        "addr": "0x1bfd67037b42cf73acf2047067bd4f2c47d9bfd6",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3717.png",
+        "n": "(PoS) Wrapped BTC",
+        "sym": "WBTC",
+        "liq": "0.46703118",
+        "liqUsd": "23684.736996786400254813"
+      },
+      "t1": {
+        "addr": "0x3bf668fe1ec79a84ca8481cead5dbb30d61cc685",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/28970.png",
+        "n": "teleBTC",
+        "sym": "TELEBTC",
+        "liq": "0.14009969",
+        "liqUsd": "7106.926619035269991099"
+      },
+      "bidx": 0,
+      "exid": 1567,
+      "exn": "Uniswap v3 (Polygon)",
+      "liqUsd": "30791.663615821670245912",
+      "fa": "0x1f98431c8ad98523631ae4a59f267346ea31f984",
+      "top": true,
+      "mi": false
+    },
+    {
+      "addr": "0xc1ee1c695277b3b4d0bbf7c8fddc0e1fbefba354836adb6eae1f4877e0379a3c",
+      "pubAt": "1765852835000",
+      "t0": {
+        "addr": "0x3bf668fe1ec79a84ca8481cead5dbb30d61cc685",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/28970.png",
+        "n": "teleBTC",
+        "sym": "TELEBTC",
+        "liq": "0.00022202",
+        "liqUsd": "0"
+      },
+      "t1": {
+        "addr": "0xc2132d05d31c914a87c6611c10748aeb04b58e8f",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/38517.png",
+        "n": "USDT0",
+        "sym": "USDT0",
+        "liq": "18.624689",
+        "liqUsd": "18.622489728870843411"
+      },
+      "bidx": 0,
+      "exid": 11952,
+      "exn": "Uniswap v4 (Polygon)",
+      "liqUsd": "18.622489728870843411",
+      "fa": "0x67366782805870060151383f4bbff9dab53e5cd6",
+      "mi": false
+    },
+    {
+      "addr": "0x0035d21dc1d2cb95614019744486edcd42aac4d6",
+      "v24": "0",
+      "pubAt": "1701035579000",
+      "t0": {
+        "addr": "0x0d500b1d8e8ef31e21c99d1db9a6444d3adf1270",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/8925.png",
+        "n": "Wrapped Polygon Ecosystem Token",
+        "sym": "WPOL",
+        "liq": "87.95355445236635015",
+        "liqUsd": "5.503589106509602727"
+      },
+      "t1": {
+        "addr": "0x3bf668fe1ec79a84ca8481cead5dbb30d61cc685",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/28970.png",
+        "n": "teleBTC",
+        "sym": "TELEBTC",
+        "liq": "0.00011532",
+        "liqUsd": "0"
+      },
+      "bidx": 1,
+      "exid": 1293,
+      "exn": "QuickSwap",
+      "liqUsd": "5.503589106509602727",
+      "fa": "0x5757371414417b8c6caad45baef941abc7d3ab32",
+      "mi": false
+    },
+    {
+      "addr": "0x4fe4ef6c24690806cd724ac31a43ffc918e6d08004fe4ef1a6a2ab28eb7c40e8",
+      "pubAt": "1790310998000",
+      "t0": {
+        "addr": "0x3bf668fe1ec79a84ca8481cead5dbb30d61cc685",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/28970.png",
+        "n": "teleBTC",
+        "sym": "TELEBTC",
+        "liq": "0.00003556",
+        "liqUsd": "0"
+      },
+      "t1": {
+        "addr": "0x3c499c542cef5e3811e1192ce70d8cc03d5c3359",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3408.png",
+        "n": "USD Coin",
+        "sym": "USDC",
+        "liq": "2.988377",
+        "liqUsd": "2.988070074527822091"
+      },
+      "bidx": 0,
+      "exid": 11952,
+      "exn": "Uniswap v4 (Polygon)",
+      "liqUsd": "2.988070074527822091",
+      "fa": "0x67366782805870060151383f4bbff9dab53e5cd6",
+      "mi": false
+    },
+    {
+      "addr": "0xac72df4d1a3cb94ed5e5cf98f7e2bfd84ff4fc412a93d2a4100c954a45f8e778",
+      "v24": "0",
+      "pubAt": "1792470189000",
+      "t0": {
+        "addr": "0x3bf668fe1ec79a84ca8481cead5dbb30d61cc685",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/28970.png",
+        "n": "teleBTC",
+        "sym": "TELEBTC",
+        "liq": "0.00003338",
+        "liqUsd": "1.450095071818338608"
+      },
+      "t1": {
+        "addr": "0x999999990237e901c537bbd768e09562be02efa5",
+        "n": "Unishop.ai",
+        "sym": "Unishop.ai",
+        "liq": "0.003579095932575525",
+        "liqUsd": "0"
+      },
+      "bidx": 0,
+      "exid": 11952,
+      "exn": "Uniswap v4 (Polygon)",
+      "liqUsd": "1.450095071818338608",
+      "fa": "0x67366782805870060151383f4bbff9dab53e5cd6",
+      "mi": false
+    },
+    {
+      "addr": "0x6124eed515521b4b9012c9d19840502523b2d28cfdc9b62a0bf4d6576cd716d6",
+      "pubAt": "1772558849000",
+      "t0": {
+        "addr": "0x0000000000000000000000000000000000001010",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/28321.png",
+        "n": "Matic Token",
+        "sym": "MATIC",
+        "liq": "5.041684037308234414",
+        "liqUsd": "0.485360638189749948"
+      },
+      "t1": {
+        "addr": "0x3bf668fe1ec79a84ca8481cead5dbb30d61cc685",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/28970.png",
+        "n": "teleBTC",
+        "sym": "TELEBTC",
+        "liq": "0.00001462",
+        "liqUsd": "0"
+      },
+      "bidx": 0,
+      "exid": 11952,
+      "exn": "Uniswap v4 (Polygon)",
+      "liqUsd": "0.485360638189749948",
+      "fa": "0x67366782805870060151383f4bbff9dab53e5cd6",
+      "mi": false
+    },
+    {
+      "addr": "0xede31baef7fb41f5340390ab42fc2ed1276d0bcdb64b1e674d17b87f89458f2b",
+      "pubAt": "1770469523000",
+      "t0": {
+        "addr": "0x1bfd67037b42cf73acf2047067bd4f2c47d9bfd6",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3717.png",
+        "n": "(PoS) Wrapped BTC",
+        "sym": "WBTC",
+        "liq": "0.00000001",
+        "liqUsd": "0.000687224782251781"
+      },
+      "t1": {
+        "addr": "0x3bf668fe1ec79a84ca8481cead5dbb30d61cc685",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/28970.png",
+        "n": "teleBTC",
+        "sym": "TELEBTC",
+        "liq": "0.00000001",
+        "liqUsd": "0"
+      },
+      "bidx": 0,
+      "exid": 11952,
+      "exn": "Uniswap v4 (Polygon)",
+      "liqUsd": "0.000687224782251781",
+      "fa": "0x67366782805870060151383f4bbff9dab53e5cd6",
+      "mi": false
+    }
+  ],
+  "status": {
+    "timestamp": "2026-12-09T16:42:13.980Z",
+    "error_code": "0",
+    "error_message": "",
+    "elapsed": 200,
+    "credit_count": 1
+  }
+}

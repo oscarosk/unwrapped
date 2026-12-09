@@ -1,0 +1,529 @@
+{
+  "data": [
+    {
+      "addr": "0xafb3f2db2e1e4b92f1c67f8d96ddb85d3098f36f83f8d2d33fb225d146b47882",
+      "v24": "0",
+      "pubAt": "1776478951000",
+      "t0": {
+        "addr": "0x55d398326f99059ff775485246999027b3197955",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/825.png",
+        "n": "Tether USD",
+        "sym": "USDT",
+        "liq": "47.984864504453732764",
+        "liqUsd": "47.932647880919211673"
+      },
+      "t1": {
+        "addr": "0xfce146bf3146100cfe5db4129cf6c82b0ef4ad8c",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/5777.png",
+        "n": "renBTC",
+        "sym": "renBTC",
+        "liq": "0.0163507",
+        "liqUsd": "0"
+      },
+      "bidx": 1,
+      "exid": 11953,
+      "exn": "Uniswap v4 (BSC)",
+      "liqUsd": "47.932647880919211673",
+      "fa": "0x28e2ea090877bf75740558f6bfb36a5ffee9e9df",
+      "top": true,
+      "mi": false
+    },
+    {
+      "addr": "0x10bfaf483880d67214e7f689af05611c1a33f927",
+      "v24": "0.464723809487151853",
+      "pubAt": "1613153852000",
+      "t0": {
+        "addr": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+        "lg": "https://dex-static.sintral.io/token-logo/14/0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c/1766048587507.png",
+        "n": "Wrapped BNB",
+        "sym": "WBNB",
+        "liq": "0.056279322259023899",
+        "liqUsd": "25.291003200157281006"
+      },
+      "t1": {
+        "addr": "0xfce146bf3146100cfe5db4129cf6c82b0ef4ad8c",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/5777.png",
+        "n": "renBTC",
+        "sym": "renBTC",
+        "liq": "0.03713062",
+        "liqUsd": "0"
+      },
+      "bidx": 1,
+      "liqUsd": "25.291003200157281006",
+      "fa": "0xbcfccbde45ce874adcb698cc183debcf17952812",
+      "mi": false
+    },
+    {
+      "addr": "0x2318959e79e019b19470ce086febbdb69dd734fd85e889883dfc140863a31f08",
+      "v24": "0",
+      "pubAt": "1776479718000",
+      "t0": {
+        "addr": "0x55d398326f99059ff775485246999027b3197955",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/825.png",
+        "n": "Tether USD",
+        "sym": "USDT",
+        "liq": "20.81051533661433263",
+        "liqUsd": "20.781465807453860069"
+      },
+      "t1": {
+        "addr": "0xfce146bf3146100cfe5db4129cf6c82b0ef4ad8c",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/5777.png",
+        "n": "renBTC",
+        "sym": "renBTC",
+        "liq": "0.02060374",
+        "liqUsd": "0"
+      },
+      "bidx": 1,
+      "exid": 11953,
+      "exn": "Uniswap v4 (BSC)",
+      "liqUsd": "20.781465807453860069",
+      "fa": "0x28e2ea090877bf75740558f6bfb36a5ffee9e9df",
+      "mi": false
+    },
+    {
+      "addr": "0x407c22bce55385f707547a07128cba344072466ee2a013f1c64fed1d5e5c5670",
+      "v24": "0",
+      "pubAt": "1776482607000",
+      "t0": {
+        "addr": "0x55d398326f99059ff775485246999027b3197955",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/825.png",
+        "n": "Tether USD",
+        "sym": "USDT",
+        "liq": "11.80809132625943551",
+        "liqUsd": "11.790821284506801648"
+      },
+      "t1": {
+        "addr": "0xfce146bf3146100cfe5db4129cf6c82b0ef4ad8c",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/5777.png",
+        "n": "renBTC",
+        "sym": "renBTC",
+        "liq": "0.0107308",
+        "liqUsd": "0"
+      },
+      "bidx": 1,
+      "exid": 11953,
+      "exn": "Uniswap v4 (BSC)",
+      "liqUsd": "11.790821284506801648",
+      "fa": "0x28e2ea090877bf75740558f6bfb36a5ffee9e9df",
+      "mi": false
+    },
+    {
+      "addr": "0xb3d038ac3c6d8b08d20539a41259078ce47509e0f4ec591d7eccb8f15af4e539",
+      "v24": "0",
+      "pubAt": "1776483130000",
+      "t0": {
+        "addr": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/1839.png",
+        "n": "BNB",
+        "sym": "BNB",
+        "liq": "0.006919763408745606",
+        "liqUsd": "3.808280697164592113"
+      },
+      "t1": {
+        "addr": "0xfce146bf3146100cfe5db4129cf6c82b0ef4ad8c",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/5777.png",
+        "n": "renBTC",
+        "sym": "renBTC",
+        "liq": "0.00440991",
+        "liqUsd": "0"
+      },
+      "bidx": 1,
+      "exid": 11953,
+      "exn": "Uniswap v4 (BSC)",
+      "liqUsd": "3.808280697164592113",
+      "fa": "0x28e2ea090877bf75740558f6bfb36a5ffee9e9df",
+      "mi": false
+    },
+    {
+      "addr": "0xbeb7d8fabc939a269db464168f7bf03d5d168c031171681f58c9c291d924551a",
+      "pubAt": "1776479373000",
+      "t0": {
+        "addr": "0x7130d2a12b9bcbfae4f2634d864a1ee1ce3ead9c",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/4023.png",
+        "n": "BTCB Token",
+        "sym": "BTCB",
+        "liq": "0.000057200532876977",
+        "liqUsd": "2.570137364923441392"
+      },
+      "t1": {
+        "addr": "0xfce146bf3146100cfe5db4129cf6c82b0ef4ad8c",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/5777.png",
+        "n": "renBTC",
+        "sym": "renBTC",
+        "liq": "0.0048708",
+        "liqUsd": "0"
+      },
+      "bidx": 1,
+      "exid": 11953,
+      "exn": "Uniswap v4 (BSC)",
+      "liqUsd": "2.570137364923441392",
+      "fa": "0x28e2ea090877bf75740558f6bfb36a5ffee9e9df",
+      "mi": false
+    },
+    {
+      "addr": "0xa0f4464ce935633ab209f27462acbe7daea3d5b42d2eee963e85f5d6d7ee1390",
+      "pubAt": "1778800350000",
+      "t0": {
+        "addr": "0x8ac76a51cc950d9822d68b83fe1ad97b32cd580d",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3408.png",
+        "n": "USD Coin",
+        "sym": "USDC",
+        "liq": "1.818575602597413281",
+        "liqUsd": "1.818343570816384712"
+      },
+      "t1": {
+        "addr": "0xfce146bf3146100cfe5db4129cf6c82b0ef4ad8c",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/5777.png",
+        "n": "renBTC",
+        "sym": "renBTC",
+        "liq": "0.00177823",
+        "liqUsd": "0"
+      },
+      "bidx": 1,
+      "exid": 11953,
+      "exn": "Uniswap v4 (BSC)",
+      "liqUsd": "1.818343570816384712",
+      "fa": "0x28e2ea090877bf75740558f6bfb36a5ffee9e9df",
+      "mi": false
+    },
+    {
+      "addr": "0xa2fb656751bb98544b7d0b219f26dadd6138ecea",
+      "v24": "0.074248283280989337",
+      "pubAt": "1624138462000",
+      "t0": {
+        "addr": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+        "lg": "https://dex-static.sintral.io/token-logo/14/0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c/1766048587507.png",
+        "n": "Wrapped BNB",
+        "sym": "WBNB",
+        "liq": "0.002402241170370651",
+        "liqUsd": "1.717578061331508458"
+      },
+      "t1": {
+        "addr": "0xfce146bf3146100cfe5db4129cf6c82b0ef4ad8c",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/5777.png",
+        "n": "renBTC",
+        "sym": "renBTC",
+        "liq": "0.00170175",
+        "liqUsd": "0"
+      },
+      "bidx": 1,
+      "liqUsd": "1.717578061331508458",
+      "fa": "0xac653ce27e04c6ac565fd87f18128ad33ca03ba2",
+      "mi": false
+    },
+    {
+      "addr": "0x74dbccdf1829ef5af15be144470ead4944d9ef7b",
+      "v24": "0",
+      "pubAt": "1624138705000",
+      "t0": {
+        "addr": "0x5ef5994fa33ff4eb6c82d51ee1dc145c546065bd",
+        "lg": "https://bin.bnbstatic.com/images/web3-data/public/token/logos/6E9538772605695D631BA2249DD7D7DF.png",
+        "n": "HyperAlloy",
+        "sym": "ALLOY",
+        "liq": "275.252446708736281784",
+        "liqUsd": "1.496998992083852261"
+      },
+      "t1": {
+        "addr": "0xfce146bf3146100cfe5db4129cf6c82b0ef4ad8c",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/5777.png",
+        "n": "renBTC",
+        "sym": "renBTC",
+        "liq": "0.00131794",
+        "liqUsd": "0"
+      },
+      "bidx": 0,
+      "liqUsd": "1.496998992083852261",
+      "fa": "0xac653ce27e04c6ac565fd87f18128ad33ca03ba2",
+      "mi": false
+    },
+    {
+      "addr": "0x94e3b21594fd43aa44521f7056862abc40438f75",
+      "v24": "0.040124217041909833",
+      "pubAt": "1647036935000",
+      "t0": {
+        "addr": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+        "lg": "https://dex-static.sintral.io/token-logo/14/0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c/1766048587507.png",
+        "n": "Wrapped BNB",
+        "sym": "WBNB",
+        "liq": "0.000847943304382447",
+        "liqUsd": "0.630487100308852274"
+      },
+      "t1": {
+        "addr": "0xfce146bf3146100cfe5db4129cf6c82b0ef4ad8c",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/5777.png",
+        "n": "renBTC",
+        "sym": "renBTC",
+        "liq": "0.00055881",
+        "liqUsd": "0"
+      },
+      "bidx": 1,
+      "liqUsd": "0.630487100308852274",
+      "fa": "0x3b5238312dcbb5adeda7470109e60c39cf9ad406",
+      "mi": false
+    },
+    {
+      "addr": "0x352d8093bf2f31dffbc863d9d8bd5484ad67ff73",
+      "v24": "0",
+      "pubAt": "1656944728000",
+      "t0": {
+        "addr": "0x2cd1075682b0fccaadd0ca629e138e64015ba11c",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/9114.png",
+        "n": "τBitcoin",
+        "sym": "τBTC",
+        "liq": "0.003010166",
+        "liqUsd": "0.526159011363089983"
+      },
+      "t1": {
+        "addr": "0xfce146bf3146100cfe5db4129cf6c82b0ef4ad8c",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/5777.png",
+        "n": "renBTC",
+        "sym": "renBTC",
+        "liq": "0.00033378",
+        "liqUsd": "0"
+      },
+      "bidx": 0,
+      "exid": 1344,
+      "exn": "PancakeSwap v2 (BSC)",
+      "liqUsd": "0.526159011363089983",
+      "fa": "0xca143ce32fe78f1f7019d7d551a6402fc5350c73",
+      "mi": false
+    },
+    {
+      "addr": "0xa7a1f0d9288ef5e2dace80d73495327ef37888f7",
+      "pubAt": "1706813185000",
+      "t0": {
+        "addr": "0x55d398326f99059ff775485246999027b3197955",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/825.png",
+        "n": "Tether USD",
+        "sym": "USDT",
+        "liq": "0.430182548921002326",
+        "liqUsd": "0.430112131246206124"
+      },
+      "t1": {
+        "addr": "0xfce146bf3146100cfe5db4129cf6c82b0ef4ad8c",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/5777.png",
+        "n": "renBTC",
+        "sym": "renBTC",
+        "liq": "0.00253206",
+        "liqUsd": "0"
+      },
+      "bidx": 1,
+      "exid": 6706,
+      "exn": "PancakeSwap v3 (BSC)",
+      "liqUsd": "0.430112131246206124",
+      "fa": "0x0bfbcf9fa4f9c56b0f40a671ad40e0805a091865",
+      "mi": false
+    },
+    {
+      "addr": "0x21bbe5a706cf9d85d750ba7f8fd480742f45db02",
+      "v24": "0",
+      "pubAt": "1613765286000",
+      "t0": {
+        "addr": "0x0ec4b89462557150302ac6e81270a081f2e3bd20",
+        "lg": "https://bin.bnbstatic.com/images/web3-data/public/token/logos/CC6F303522528524A5D943509A98CF39.png",
+        "n": "Ferengi Vaults",
+        "sym": "EARS",
+        "liq": "34353.729403413847209342",
+        "liqUsd": "0.298676811257521651"
+      },
+      "t1": {
+        "addr": "0xfce146bf3146100cfe5db4129cf6c82b0ef4ad8c",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/5777.png",
+        "n": "renBTC",
+        "sym": "renBTC",
+        "liq": "0.00041037",
+        "liqUsd": "0"
+      },
+      "bidx": 0,
+      "liqUsd": "0.298676811257521651",
+      "fa": "0xbcfccbde45ce874adcb698cc183debcf17952812",
+      "mi": false
+    },
+    {
+      "addr": "0x2b9683040b037117151230e0ffe41d5181e9ae87",
+      "v24": "0.010686095725342974",
+      "pubAt": "1647037871000",
+      "t0": {
+        "addr": "0x0e09fabb73bd3ade0a17ecc321fd13a19e81ce82",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/7186.png",
+        "n": "PancakeSwap Token",
+        "sym": "Cake",
+        "liq": "0.06168443200583588",
+        "liqUsd": "0.147331714279964433"
+      },
+      "t1": {
+        "addr": "0xfce146bf3146100cfe5db4129cf6c82b0ef4ad8c",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/5777.png",
+        "n": "renBTC",
+        "sym": "renBTC",
+        "liq": "0.00014483",
+        "liqUsd": "0"
+      },
+      "bidx": 1,
+      "liqUsd": "0.147331714279964433",
+      "fa": "0x3b5238312dcbb5adeda7470109e60c39cf9ad406",
+      "mi": false
+    },
+    {
+      "addr": "0x1ec7cdd8e238e71521450fe5c993d6256138c397",
+      "pubAt": "1651533055000",
+      "t0": {
+        "addr": "0xe9e7cea3dedca5984780bafc599bd69add087d56",
+        "lg": "https://dex-static.sintral.io/token-logo/14/0xe9e7cea3dedca5984780bafc599bd69add087d56/1769399963852.png",
+        "n": "BUSD Token",
+        "sym": "BUSD",
+        "liq": "0.127583399036022511",
+        "liqUsd": "0.12754656144868925"
+      },
+      "t1": {
+        "addr": "0xfce146bf3146100cfe5db4129cf6c82b0ef4ad8c",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/5777.png",
+        "n": "renBTC",
+        "sym": "renBTC",
+        "liq": "0.00021453",
+        "liqUsd": "0"
+      },
+      "bidx": 1,
+      "liqUsd": "0.12754656144868925",
+      "fa": "0x3b5238312dcbb5adeda7470109e60c39cf9ad406",
+      "mi": false
+    },
+    {
+      "addr": "0x5e7acb389d30903bff46ff01ad06fc3da538a9cab47832d773edd3503c0b3fac",
+      "pubAt": "1788076135000",
+      "t0": {
+        "addr": "0x55d398326f99059ff775485246999027b3197955",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/825.png",
+        "n": "Tether USD",
+        "sym": "USDT",
+        "liq": "0.099999999993727381",
+        "liqUsd": "0.100002281854245708"
+      },
+      "t1": {
+        "addr": "0xfce146bf3146100cfe5db4129cf6c82b0ef4ad8c",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/5777.png",
+        "n": "renBTC",
+        "sym": "renBTC",
+        "liq": "0.00001772",
+        "liqUsd": "0"
+      },
+      "bidx": 1,
+      "exid": 11953,
+      "exn": "Uniswap v4 (BSC)",
+      "liqUsd": "0.100002281854245708",
+      "fa": "0x28e2ea090877bf75740558f6bfb36a5ffee9e9df",
+      "mi": false
+    },
+    {
+      "addr": "0x0bd442318c7d34af45d588ce5260d67cec4c3529",
+      "v24": "0",
+      "pubAt": "1616583338000",
+      "t0": {
+        "addr": "0xf6527df4592bd17cf5c697330f38781fefe7def6",
+        "lg": "",
+        "n": "Klingon Token",
+        "sym": "KLING",
+        "liq": "50.531199788208342355",
+        "liqUsd": "0"
+      },
+      "t1": {
+        "addr": "0xfce146bf3146100cfe5db4129cf6c82b0ef4ad8c",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/5777.png",
+        "n": "renBTC",
+        "sym": "renBTC",
+        "liq": "0.0001153",
+        "liqUsd": "0.096248070326458072"
+      },
+      "bidx": 0,
+      "liqUsd": "0.096248070326458072",
+      "fa": "0x40dfc2f530469452d5a9bb33356b071be0758c4c",
+      "mi": false
+    },
+    {
+      "addr": "0x191ecdccf15a6933247e0dfd04109eea50f0a948",
+      "v24": "0",
+      "pubAt": "1650045093000",
+      "t0": {
+        "addr": "0xcf6bb5389c92bdda8a3747ddb454cb7a64626c63",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/7288.png",
+        "n": "Venus",
+        "sym": "XVS",
+        "liq": "0.019770198795095995",
+        "liqUsd": "0.05763523850406157"
+      },
+      "t1": {
+        "addr": "0xfce146bf3146100cfe5db4129cf6c82b0ef4ad8c",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/5777.png",
+        "n": "renBTC",
+        "sym": "renBTC",
+        "liq": "0.00007026",
+        "liqUsd": "0"
+      },
+      "bidx": 0,
+      "liqUsd": "0.05763523850406157",
+      "fa": "0x3b5238312dcbb5adeda7470109e60c39cf9ad406",
+      "mi": false
+    },
+    {
+      "addr": "0x0f0059723d266bbef49f18beb0e6812fa4a5b707",
+      "v24": "0",
+      "pubAt": "1639085589000",
+      "t0": {
+        "addr": "0x0cf8e180350253271f4b917ccfb0accc4862f262",
+        "lg": "https://bin.bnbstatic.com/images/web3-data/public/token/logos/A3F324F99EFB10B27916DDE1F45508A7.png",
+        "n": "Bitcoin BR",
+        "sym": "BTCBR",
+        "liq": "12071829823535.921894253667160802",
+        "liqUsd": "0.057526945845980904"
+      },
+      "t1": {
+        "addr": "0xfce146bf3146100cfe5db4129cf6c82b0ef4ad8c",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/5777.png",
+        "n": "renBTC",
+        "sym": "renBTC",
+        "liq": "0.00004514",
+        "liqUsd": "0"
+      },
+      "bidx": 0,
+      "exid": 1344,
+      "exn": "PancakeSwap v2 (BSC)",
+      "liqUsd": "0.057526945845980904",
+      "fa": "0xca143ce32fe78f1f7019d7d551a6402fc5350c73",
+      "mi": false
+    },
+    {
+      "addr": "0x348f2e96f784a72e6ab1c0b9e091ac2d2ac6d83b",
+      "v24": "0",
+      "pubAt": "1622823992000",
+      "t0": {
+        "addr": "0xed28a457a5a76596ac48d87c0f577020f6ea1c4c",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/5434.png",
+        "n": "pTokens BTC",
+        "sym": "pBTC",
+        "liq": "0.000293565490493765",
+        "liqUsd": "0.052723740055488346"
+      },
+      "t1": {
+        "addr": "0xfce146bf3146100cfe5db4129cf6c82b0ef4ad8c",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/5777.png",
+        "n": "renBTC",
+        "sym": "renBTC",
+        "liq": "0.00003672",
+        "liqUsd": "0"
+      },
+      "bidx": 0,
+      "exid": 1344,
+      "exn": "PancakeSwap v2 (BSC)",
+      "liqUsd": "0.052723740055488346",
+      "fa": "0xca143ce32fe78f1f7019d7d551a6402fc5350c73",
+      "mi": false
+    }
+  ],
+  "status": {
+    "timestamp": "2026-12-09T16:42:19.481Z",
+    "error_code": "0",
+    "error_message": "",
+    "elapsed": 209,
+    "credit_count": 1
+  }
+}

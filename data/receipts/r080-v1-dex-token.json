@@ -1,0 +1,198 @@
+{
+  "data": {
+    "n": "tBTC v2",
+    "sym": "tBTC",
+    "addr": "0x18084fba666a33d37592fa2633fd49a74dd93a88",
+    "plt": "Ethereum",
+    "pdex": "Ethereum",
+    "pcid": 1027,
+    "pid": 1,
+    "dec": 18,
+    "crt": "0x123694886dbf5ac94dda07135349534536d14caf",
+    "own": "0x9c070027cdc9dc8f82416b2e5314e11dfb4fe3cd",
+    "web": "https://www.threshold.network,https://dashboard.threshold.network/tbtc",
+    "tw": "https://twitter.com/tBTC_project",
+    "tg": "",
+    "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/26133.png",
+    "pubAt": "1629198727000",
+    "mcap": "145914666.012976083419261087",
+    "ts": "2889.632076830000000000",
+    "liqUsd": "5873563.756288354726655263",
+    "hld": "0",
+    "p": "50495.0564022747222500712890280116",
+    "ph24h": "50739.462110852570130438130341665988400000",
+    "pl24h": "46230.729020827444356999200215593053055088",
+    "pt": "1796834411000",
+    "fpt": "1740322739000",
+    "fpct": "1675343891000",
+    "sts": [
+      {
+        "tp": "5m",
+        "vu": "2105.753908469587282013",
+        "txs": "1",
+        "nb": "0",
+        "ns": "1",
+        "bvu": "0",
+        "svu": "2105.753908469587282013",
+        "but": "0",
+        "sut": "1",
+        "pc": -0.0036,
+        "ut": "1"
+      },
+      {
+        "tp": "1h",
+        "vu": "86241.065364073327658802",
+        "txs": "11",
+        "nb": "6",
+        "ns": "5",
+        "bvu": "57130.237503730560364784",
+        "svu": "29110.827860342767294019",
+        "but": "6",
+        "sut": "5",
+        "pc": -0.0002,
+        "ut": "10"
+      },
+      {
+        "tp": "4h",
+        "vu": "1802347.436002476740258193",
+        "txs": "106",
+        "nb": "40",
+        "ns": "66",
+        "bvu": "438314.551688991279406544",
+        "svu": "1364032.884313485460851649",
+        "but": "35",
+        "sut": "43",
+        "pc": 0.0359,
+        "ut": "70"
+      },
+      {
+        "tp": "24h",
+        "vu": "3023204.615443385510419011",
+        "txs": "449",
+        "nb": "209",
+        "ns": "240",
+        "bvu": "908787.775679366216567049",
+        "svu": "2114416.839764019293851963",
+        "but": "107",
+        "sut": "123",
+        "pc": 0.093,
+        "ut": "183"
+      },
+      {
+        "tp": "1m",
+        "vu": "2105.753908469587282013",
+        "txs": "1",
+        "nb": "0",
+        "ns": "1",
+        "bvu": "0",
+        "svu": "2105.753908469587282013",
+        "but": "0",
+        "sut": "1",
+        "pc": -0.0036,
+        "ut": "1"
+      }
+    ],
+    "pls": [
+      {
+        "addr": "0x73a38006d23517a1d383c88929b2014f8835b38b",
+        "v24": "2696105.670303892034047371",
+        "pubAt": "1714714343000",
+        "t0": {
+          "addr": "0x18084fba666a33d37592fa2633fd49a74dd93a88",
+          "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/26133.png",
+          "n": "tBTC v2",
+          "sym": "tBTC",
+          "liq": "87.394605810544534159",
+          "liqUsd": "4418429.615094554417212833"
+        },
+        "t1": {
+          "addr": "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
+          "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3717.png",
+          "n": "Wrapped BTC",
+          "sym": "WBTC",
+          "liq": "1.73110254",
+          "liqUsd": "87745.53505479600903925"
+        },
+        "bidx": 0,
+        "exid": 1348,
+        "exn": "Uniswap v3 (Ethereum)",
+        "liqUsd": "4506175.150149350426252083",
+        "fa": "0x1f98431c8ad98523631ae4a59f267346ea31f984",
+        "mi": false
+      },
+      {
+        "addr": "0xdbac78be00503d10ae0074e5e5873a61fc56647c",
+        "v24": "312981.907849679051200817",
+        "pubAt": "1675343891000",
+        "t0": {
+          "addr": "0x18084fba666a33d37592fa2633fd49a74dd93a88",
+          "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/26133.png",
+          "n": "tBTC v2",
+          "sym": "tBTC",
+          "liq": "15.124485546139319162",
+          "liqUsd": "749891.58295172635682681"
+        },
+        "t1": {
+          "addr": "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
+          "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3717.png",
+          "n": "Wrapped BTC",
+          "sym": "WBTC",
+          "liq": "7.38184143",
+          "liqUsd": "366857.517962178351002854"
+        },
+        "bidx": 0,
+        "exid": 1348,
+        "exn": "Uniswap v3 (Ethereum)",
+        "liqUsd": "1116749.100913904707829664",
+        "fa": "0x1f98431c8ad98523631ae4a59f267346ea31f984",
+        "mi": false
+      },
+      {
+        "addr": "0x97944213d2caeea773da1c9b11b0525f25b749cc",
+        "v24": "12575.172660142951809947",
+        "pubAt": "1679526119000",
+        "t0": {
+          "addr": "0x18084fba666a33d37592fa2633fd49a74dd93a88",
+          "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/26133.png",
+          "n": "tBTC v2",
+          "sym": "tBTC",
+          "liq": "0.890472334240516917",
+          "liqUsd": "45182.087263959153851091"
+        },
+        "t1": {
+          "addr": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+          "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/2396.png",
+          "n": "Wrapped Ether",
+          "sym": "WETH",
+          "liq": "101.469387377975348246",
+          "liqUsd": "154432.659884661893852979"
+        },
+        "bidx": 0,
+        "exid": 1348,
+        "exn": "Uniswap v3 (Ethereum)",
+        "liqUsd": "199614.74714862104770407",
+        "fa": "0x1f98431c8ad98523631ae4a59f267346ea31f984",
+        "mi": false
+      }
+    ],
+    "turl": "https://app.uniswap.org/#/swap?outputCurrency=0x18084fba666a33d37592fa2633fd49a74dd93a88",
+    "nps": "4",
+    "rl": "safe",
+    "lf": 1,
+    "cid": 26133,
+    "lmc": "344250956.071742039243757999",
+    "lsmc": "344250956.071742039243757999",
+    "ltcs": "6814.80704346",
+    "ltda": "1685336680000",
+    "cexs": [],
+    "ecs": 0,
+    "la": 0
+  },
+  "status": {
+    "timestamp": "2026-12-09T16:41:29.214Z",
+    "error_code": "0",
+    "error_message": "",
+    "elapsed": 248,
+    "credit_count": 1
+  }
+}

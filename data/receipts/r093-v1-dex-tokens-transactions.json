@@ -1,0 +1,43 @@
+{
+  "data": {
+    "swaps": [
+      {
+        "ts": "1796824583000",
+        "tp": "sell",
+        "t0a": "0x7a56e1c57c7475ccf742a1832b028f0456652f97",
+        "t1a": "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
+        "t0s": "SolvBTC",
+        "t1s": "WBTC",
+        "eid": 1348,
+        "en": "Uniswap v3 (Ethereum)",
+        "f": "0x1f98431c8ad98523631ae4a59f267346ea31f984",
+        "a0": 0.000104924259,
+        "a1": 0.00010462,
+        "t0pu": 49553.46899535875,
+        "t1pu": 49697.58186979059,
+        "q": 0.9971002035,
+        "v": 5.199361015217492,
+        "qi": 1,
+        "ma": "0x015b77554f01bf14a4b203e7088f7de1f33f49af",
+        "ex": false,
+        "txtp": 0,
+        "tx": "0x9718ced0caa73c1306c5b8627ce988c7e7483626175259047f4e2a8e54e3567f",
+        "h": "26593066",
+        "txId": "85",
+        "lgid": "163",
+        "t0t": true,
+        "t1t": false,
+        "tc": "1",
+        "t0pt": "close",
+        "t1pt": "add"
+      }
+    ]
+  },
+  "status": {
+    "timestamp": "2026-12-09T16:41:37.747Z",
+    "error_code": "0",
+    "error_message": "",
+    "elapsed": 345,
+    "credit_count": 1
+  }
+}

@@ -1,0 +1,549 @@
+{
+  "data": [
+    {
+      "addr": "0x12197d7a4fe2d67f9f97ae64d82a44c24b7ad407",
+      "v24": "6040.035856690664777187",
+      "pubAt": "1715162265000",
+      "t0": {
+        "addr": "0x4aae823a6a0b376de6a78e74ecc5b079d38cbcf7",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/33312.png",
+        "n": "Solv BTC",
+        "sym": "SolvBTC",
+        "liq": "45.203743926445056563",
+        "liqUsd": "2190337.540661257527821554"
+      },
+      "t1": {
+        "addr": "0x7130d2a12b9bcbfae4f2634d864a1ee1ce3ead9c",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/4023.png",
+        "n": "BTCB Token",
+        "sym": "BTCB",
+        "liq": "26.860278932467833353",
+        "liqUsd": "1305483.485061813524379174"
+      },
+      "bidx": 0,
+      "exid": 6706,
+      "exn": "PancakeSwap v3 (BSC)",
+      "liqUsd": "3495821.025723071052200727",
+      "fa": "0x0bfbcf9fa4f9c56b0f40a671ad40e0805a091865",
+      "top": true,
+      "mi": false
+    },
+    {
+      "addr": "0x45409865870f0cbc71c01cc00ff8c0b2de3eb7d9",
+      "v24": "0",
+      "t0": {
+        "addr": "0x4aae823a6a0b376de6a78e74ecc5b079d38cbcf7",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/33312.png",
+        "n": "Solv BTC",
+        "sym": "SolvBTC",
+        "liq": "5.090660794282004143",
+        "liqUsd": "236970.785409718601986673"
+      },
+      "t1": {
+        "addr": "0x7130d2a12b9bcbfae4f2634d864a1ee1ce3ead9c",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/4023.png",
+        "n": "BTCB Token",
+        "sym": "BTCB",
+        "liq": "4.910981522598093174",
+        "liqUsd": "228770.106644241842063947"
+      },
+      "bidx": 0,
+      "exid": 34124,
+      "exn": "listaDao StableSwap",
+      "liqUsd": "465740.892053960444050619",
+      "fa": "0xde9c8e1536989d8c3817afdabc37c0fb44cb49b4",
+      "top": true,
+      "mi": false
+    },
+    {
+      "addr": "0x9dd1a9bb093630da7d1be6d144e3c6dcc51567d7",
+      "t0": {
+        "addr": "0x4aae823a6a0b376de6a78e74ecc5b079d38cbcf7",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/33312.png",
+        "n": "Solv BTC",
+        "sym": "SolvBTC",
+        "liq": "21.516763307704141051",
+        "liqUsd": "0"
+      },
+      "t1": {
+        "addr": "0x7130d2a12b9bcbfae4f2634d864a1ee1ce3ead9c",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/4023.png",
+        "n": "BTCB Token",
+        "sym": "BTCB",
+        "liq": "19.973158304868932734",
+        "liqUsd": "1339957.0389836769797"
+      },
+      "bidx": 0,
+      "exid": 11341,
+      "exn": "Thena V2",
+      "liqUsd": "1339957.0389836769797",
+      "fa": "0x30055f87716d3dfd0e5198c27024481099fb4a98",
+      "mi": false
+    },
+    {
+      "addr": "0xd7fc7ca541bf80359f984323ca100b24d6a20535",
+      "v24": "0",
+      "pubAt": "1743647163000",
+      "t0": {
+        "addr": "0x4aae823a6a0b376de6a78e74ecc5b079d38cbcf7",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/33312.png",
+        "n": "Solv BTC",
+        "sym": "SolvBTC",
+        "liq": "0.003065194749993574",
+        "liqUsd": "324.45872277553724804"
+      },
+      "t1": {
+        "addr": "0x55d398326f99059ff775485246999027b3197955",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/825.png",
+        "n": "Tether USD",
+        "sym": "USDT",
+        "liq": "16683.423763189246871471",
+        "liqUsd": "16689.130989758290938"
+      },
+      "bidx": 0,
+      "exid": 6706,
+      "exn": "PancakeSwap v3 (BSC)",
+      "liqUsd": "17013.589712533828186",
+      "fa": "0x0bfbcf9fa4f9c56b0f40a671ad40e0805a091865",
+      "mi": false
+    },
+    {
+      "addr": "0xd829d8547772bbf30d0ad929883b60479069c7cc",
+      "v24": "0",
+      "pubAt": "1753868976000",
+      "t0": {
+        "addr": "0x4aae823a6a0b376de6a78e74ecc5b079d38cbcf7",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/33312.png",
+        "n": "Solv BTC",
+        "sym": "SolvBTC",
+        "liq": "0.046331789972515594",
+        "liqUsd": "3447.757605773526932124"
+      },
+      "t1": {
+        "addr": "0x647a50540f5a1058b206f5a3eb17f56f29127f53",
+        "lg": "https://bin.bnbstatic.com/images/web3-data/public/token/logos/11bffea7b600468987f45ee6f801b1f8.png",
+        "n": "SolvBTC DEX LP",
+        "sym": "SolvBTC.DLP",
+        "liq": "0.085745171908943956",
+        "liqUsd": "6485.654922101912403686"
+      },
+      "bidx": 0,
+      "exid": 6706,
+      "exn": "PancakeSwap v3 (BSC)",
+      "liqUsd": "9933.412527875439335809",
+      "fa": "0x0bfbcf9fa4f9c56b0f40a671ad40e0805a091865",
+      "mi": false
+    },
+    {
+      "addr": "0x833c1f9c305ec3f4974e7d04d90809d16b733612",
+      "v24": "0",
+      "pubAt": "1742487806000",
+      "t0": {
+        "addr": "0x38a001e57430f781404fff7a81de4bd67d1f6117",
+        "lg": "",
+        "n": "SolvBTC Jupiter",
+        "sym": "SolvBTC.JUP",
+        "liq": "0.057176415570280967",
+        "liqUsd": "3783.525836540185617139"
+      },
+      "t1": {
+        "addr": "0x4aae823a6a0b376de6a78e74ecc5b079d38cbcf7",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/33312.png",
+        "n": "Solv BTC",
+        "sym": "SolvBTC",
+        "liq": "0.049819009886640743",
+        "liqUsd": "3354.037309351212800746"
+      },
+      "bidx": 0,
+      "exid": 6706,
+      "exn": "PancakeSwap v3 (BSC)",
+      "liqUsd": "7137.563145891398417884",
+      "fa": "0x0bfbcf9fa4f9c56b0f40a671ad40e0805a091865",
+      "mi": false
+    },
+    {
+      "addr": "0x5a5ca75147550079411f6f543b729a4beab4dfeb",
+      "v24": "5.320367907770974685",
+      "pubAt": "1721212276000",
+      "t0": {
+        "addr": "0x1346b618dc92810ec74163e4c27004c921d446a5",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/33310.png",
+        "n": "xSolvBTC",
+        "sym": "xSolvBTC",
+        "liq": "0.010423886154269282",
+        "liqUsd": "504.17190335847719386"
+      },
+      "t1": {
+        "addr": "0x4aae823a6a0b376de6a78e74ecc5b079d38cbcf7",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/33312.png",
+        "n": "Solv BTC",
+        "sym": "SolvBTC",
+        "liq": "0.022609976359268906",
+        "liqUsd": "1095.737695617660658656"
+      },
+      "bidx": 0,
+      "exid": 6706,
+      "exn": "PancakeSwap v3 (BSC)",
+      "liqUsd": "1599.909598976137852516",
+      "fa": "0x0bfbcf9fa4f9c56b0f40a671ad40e0805a091865",
+      "mi": false
+    },
+    {
+      "addr": "0x61cd03597e34ba58efec89d1af9615e3af817f98",
+      "pubAt": "1744626120000",
+      "t0": {
+        "addr": "0x4aae823a6a0b376de6a78e74ecc5b079d38cbcf7",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/33312.png",
+        "n": "Solv BTC",
+        "sym": "SolvBTC",
+        "liq": "0.000174393700354589",
+        "liqUsd": "0"
+      },
+      "t1": {
+        "addr": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+        "lg": "https://dex-static.sintral.io/token-logo/14/0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c/1766048587507.png",
+        "n": "Wrapped BNB",
+        "sym": "WBNB",
+        "liq": "1.500769127332050275",
+        "liqUsd": "679.616568817135483397"
+      },
+      "bidx": 0,
+      "exid": 11341,
+      "exn": "Thena V2",
+      "liqUsd": "679.616568817135483397",
+      "fa": "0x30055f87716d3dfd0e5198c27024481099fb4a98",
+      "mi": false
+    },
+    {
+      "addr": "0x042df20fec0ee56c4efb1041ef48068619432ea1",
+      "pubAt": "1748019162000",
+      "t0": {
+        "addr": "0x4aae823a6a0b376de6a78e74ecc5b079d38cbcf7",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/33312.png",
+        "n": "Solv BTC",
+        "sym": "SolvBTC",
+        "liq": "0.006099366208873872",
+        "liqUsd": "0"
+      },
+      "t1": {
+        "addr": "0x7130d2a12b9bcbfae4f2634d864a1ee1ce3ead9c",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/4023.png",
+        "n": "BTCB Token",
+        "sym": "BTCB",
+        "liq": "0.006039969798158153",
+        "liqUsd": "564.697634033908572"
+      },
+      "bidx": 0,
+      "exid": 11341,
+      "exn": "Thena V2",
+      "liqUsd": "564.697634033908572",
+      "fa": "0x30055f87716d3dfd0e5198c27024481099fb4a98",
+      "mi": false
+    },
+    {
+      "addr": "0xe549f1c6e16840fd7df40726a709d029ee337a60491702c572b88ae4c1bbca52",
+      "v24": "0",
+      "pubAt": "1746879714000",
+      "t0": {
+        "addr": "0x4aae823a6a0b376de6a78e74ecc5b079d38cbcf7",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/33312.png",
+        "n": "Solv BTC",
+        "sym": "SolvBTC",
+        "liq": "0.00296581688652279",
+        "liqUsd": "0"
+      },
+      "t1": {
+        "addr": "0x55d398326f99059ff775485246999027b3197955",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/825.png",
+        "n": "Tether USD",
+        "sym": "USDT",
+        "liq": "317.757726778506483949",
+        "liqUsd": "317.638612350553863212"
+      },
+      "bidx": 0,
+      "exid": 12714,
+      "exn": "PancakeSwap v4 CLAMM(BSC)",
+      "liqUsd": "317.638612350553863212",
+      "fa": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+      "mi": false
+    },
+    {
+      "addr": "0x7c6cc4d67c920e4b86d46ea125f69b410afdaf61",
+      "v24": "0",
+      "pubAt": "1719323049000",
+      "t0": {
+        "addr": "0x4aae823a6a0b376de6a78e74ecc5b079d38cbcf7",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/33312.png",
+        "n": "Solv BTC",
+        "sym": "SolvBTC",
+        "liq": "0.002969404052042327",
+        "liqUsd": "236.800481853137144733"
+      },
+      "t1": {
+        "addr": "0x53e63a31fd1077f949204b94f431bcab98f72bce",
+        "lg": "",
+        "n": "SolvBTC Trading Strategy Vault",
+        "sym": "SolvBTC.TRADING",
+        "liq": "0.002850921190924931",
+        "liqUsd": "0"
+      },
+      "bidx": 0,
+      "exid": 6706,
+      "exn": "PancakeSwap v3 (BSC)",
+      "liqUsd": "236.800481853137144733",
+      "fa": "0x0bfbcf9fa4f9c56b0f40a671ad40e0805a091865",
+      "mi": false
+    },
+    {
+      "addr": "0x0e376fb36cd2d9e00966b6105d186f468c1f09976400f724d6da369914adb3e3",
+      "v24": "0",
+      "pubAt": "1769801428000",
+      "t0": {
+        "addr": "0x4aae823a6a0b376de6a78e74ecc5b079d38cbcf7",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/33312.png",
+        "n": "Solv BTC",
+        "sym": "SolvBTC",
+        "liq": "0.000044964184380663",
+        "liqUsd": "0"
+      },
+      "t1": {
+        "addr": "0x55d398326f99059ff775485246999027b3197955",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/825.png",
+        "n": "Tether USD",
+        "sym": "USDT",
+        "liq": "199.314945854215720013",
+        "liqUsd": "199.311020858787435935"
+      },
+      "bidx": 0,
+      "exid": 11953,
+      "exn": "Uniswap v4 (BSC)",
+      "liqUsd": "199.311020858787435935",
+      "fa": "0x28e2ea090877bf75740558f6bfb36a5ffee9e9df",
+      "mi": false
+    },
+    {
+      "addr": "0x134c40e4d5c07178f326b65f982cc476396eff3581476c514f6711a005868a08",
+      "v24": "0",
+      "pubAt": "1761358527000",
+      "t0": {
+        "addr": "0x4aae823a6a0b376de6a78e74ecc5b079d38cbcf7",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/33312.png",
+        "n": "Solv BTC",
+        "sym": "SolvBTC",
+        "liq": "0.00133729131601539",
+        "liqUsd": "0"
+      },
+      "t1": {
+        "addr": "0x55d398326f99059ff775485246999027b3197955",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/825.png",
+        "n": "Tether USD",
+        "sym": "USDT",
+        "liq": "94.200101187593150662",
+        "liqUsd": "94.15349259671742871"
+      },
+      "bidx": 0,
+      "exid": 11953,
+      "exn": "Uniswap v4 (BSC)",
+      "liqUsd": "94.15349259671742871",
+      "fa": "0x28e2ea090877bf75740558f6bfb36a5ffee9e9df",
+      "mi": false
+    },
+    {
+      "addr": "0x20c3352451747b4cccdb9c2302f0898b38617115",
+      "v24": "0",
+      "pubAt": "1755938331000",
+      "t0": {
+        "addr": "0x4aae823a6a0b376de6a78e74ecc5b079d38cbcf7",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/33312.png",
+        "n": "Solv BTC",
+        "sym": "SolvBTC",
+        "liq": "0.000761530772279166",
+        "liqUsd": "66.792343989909841596"
+      },
+      "t1": {
+        "addr": "0x6c948a4c31d013515d871930fe3807276102f25d",
+        "lg": "https://bin.bnbstatic.com/images/web3-data/public/token/logos/9eb1f758b9bf40eb8d6fa2858b0a48fd.png",
+        "n": "SolvBTC.BNB",
+        "sym": "SolvBTC.BNB",
+        "liq": "0.000762438880613871",
+        "liqUsd": "0"
+      },
+      "bidx": 0,
+      "exid": 1344,
+      "exn": "PancakeSwap v2 (BSC)",
+      "liqUsd": "66.792343989909841596",
+      "fa": "0xca143ce32fe78f1f7019d7d551a6402fc5350c73",
+      "lr": "0.00000035078796409423920619804335",
+      "mi": false
+    },
+    {
+      "addr": "0x8ae67d345b70bbb59851b1d84604570fc5c0af67",
+      "v24": "0",
+      "pubAt": "1734690641000",
+      "t0": {
+        "addr": "0x38a001e57430f781404fff7a81de4bd67d1f6117",
+        "lg": "",
+        "n": "SolvBTC Jupiter",
+        "sym": "SolvBTC.JUP",
+        "liq": "0.000618102947339585",
+        "liqUsd": "0"
+      },
+      "t1": {
+        "addr": "0x4aae823a6a0b376de6a78e74ecc5b079d38cbcf7",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/33312.png",
+        "n": "Solv BTC",
+        "sym": "SolvBTC",
+        "liq": "0.00059807677144164",
+        "liqUsd": "50.50493766464466633"
+      },
+      "bidx": 0,
+      "exid": 6444,
+      "exn": "Uniswap v3 (BSC)",
+      "liqUsd": "50.50493766464466633",
+      "fa": "0xdb1d10011ad0ff90774d0c6bb92e5c5c8b4461f7",
+      "mi": false
+    },
+    {
+      "addr": "0xab6f06a33f38cba5a5312de24151cb91da2b0eb0",
+      "v24": "2.162619692879784358",
+      "pubAt": "1715331441000",
+      "t0": {
+        "addr": "0x4aae823a6a0b376de6a78e74ecc5b079d38cbcf7",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/33312.png",
+        "n": "Solv BTC",
+        "sym": "SolvBTC",
+        "liq": "0.000741726947601799",
+        "liqUsd": "0"
+      },
+      "t1": {
+        "addr": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+        "lg": "https://dex-static.sintral.io/token-logo/14/0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c/1766048587507.png",
+        "n": "Wrapped BNB",
+        "sym": "WBNB",
+        "liq": "0.100908089905168747",
+        "liqUsd": "46.883355721606843494"
+      },
+      "bidx": 0,
+      "exid": 6407,
+      "exn": "THENA FUSION",
+      "liqUsd": "46.883355721606843494",
+      "fa": "0x306f06c147f064a010530292a1eb6737c3e378e4",
+      "mi": false
+    },
+    {
+      "addr": "0x74d0b9c9360649c06dc5389172a6235c1341db8b",
+      "v24": "39.609639483606602597",
+      "pubAt": "1714786425000",
+      "t0": {
+        "addr": "0x4aae823a6a0b376de6a78e74ecc5b079d38cbcf7",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/33312.png",
+        "n": "Solv BTC",
+        "sym": "SolvBTC",
+        "liq": "0.010412758186346985",
+        "liqUsd": "0"
+      },
+      "t1": {
+        "addr": "0x7130d2a12b9bcbfae4f2634d864a1ee1ce3ead9c",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/4023.png",
+        "n": "BTCB Token",
+        "sym": "BTCB",
+        "liq": "0.000875433830920854",
+        "liqUsd": "44.39688570434922185"
+      },
+      "bidx": 0,
+      "exid": 6706,
+      "exn": "PancakeSwap v3 (BSC)",
+      "liqUsd": "44.39688570434922185",
+      "fa": "0x0bfbcf9fa4f9c56b0f40a671ad40e0805a091865",
+      "mi": false
+    },
+    {
+      "addr": "0x9216a634225dfdde71bad0599ef8a60157da8e5c",
+      "v24": "0",
+      "pubAt": "1719005279000",
+      "t0": {
+        "addr": "0x4aae823a6a0b376de6a78e74ecc5b079d38cbcf7",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/33312.png",
+        "n": "Solv BTC",
+        "sym": "SolvBTC",
+        "liq": "0.000605750244539759",
+        "liqUsd": "0"
+      },
+      "t1": {
+        "addr": "0x7130d2a12b9bcbfae4f2634d864a1ee1ce3ead9c",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/4023.png",
+        "n": "BTCB Token",
+        "sym": "BTCB",
+        "liq": "0.000603290566459337",
+        "liqUsd": "28.702770033441940358"
+      },
+      "bidx": 0,
+      "exid": 1344,
+      "exn": "PancakeSwap v2 (BSC)",
+      "liqUsd": "28.702770033441940358",
+      "fa": "0xca143ce32fe78f1f7019d7d551a6402fc5350c73",
+      "mi": false
+    },
+    {
+      "addr": "0x7f7fdec3fc9536da00fc6f5955ae12e8ca26e7a3b542b2921302bac31a9c3832",
+      "v24": "0",
+      "pubAt": "1759711233000",
+      "t0": {
+        "addr": "0x4aae823a6a0b376de6a78e74ecc5b079d38cbcf7",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/33312.png",
+        "n": "Solv BTC",
+        "sym": "SolvBTC",
+        "liq": "0.000357117310032569",
+        "liqUsd": "0"
+      },
+      "t1": {
+        "addr": "0x8ac76a51cc950d9822d68b83fe1ad97b32cd580d",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3408.png",
+        "n": "USD Coin",
+        "sym": "USDC",
+        "liq": "24.616090403855712151",
+        "liqUsd": "24.612735505206437179"
+      },
+      "bidx": 0,
+      "exid": 11953,
+      "exn": "Uniswap v4 (BSC)",
+      "liqUsd": "24.612735505206437179",
+      "fa": "0x28e2ea090877bf75740558f6bfb36a5ffee9e9df",
+      "mi": false
+    },
+    {
+      "addr": "0x0c83e68fc5842495ad95577fe30711f92a293328",
+      "v24": "0",
+      "pubAt": "1733160441000",
+      "t0": {
+        "addr": "0x4aae823a6a0b376de6a78e74ecc5b079d38cbcf7",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/33312.png",
+        "n": "Solv BTC",
+        "sym": "SolvBTC",
+        "liq": "0.07443548744836399",
+        "liqUsd": "0"
+      },
+      "t1": {
+        "addr": "0x7130d2a12b9bcbfae4f2634d864a1ee1ce3ead9c",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/4023.png",
+        "n": "BTCB Token",
+        "sym": "BTCB",
+        "liq": "0.000088059927661154",
+        "liqUsd": "3.978939545304382388"
+      },
+      "bidx": 0,
+      "exid": 6444,
+      "exn": "Uniswap v3 (BSC)",
+      "liqUsd": "3.978939545304382388",
+      "fa": "0xdb1d10011ad0ff90774d0c6bb92e5c5c8b4461f7",
+      "mi": false
+    }
+  ],
+  "status": {
+    "timestamp": "2026-12-09T16:41:32.700Z",
+    "error_code": "0",
+    "error_message": "",
+    "elapsed": 208,
+    "credit_count": 1
+  }
+}

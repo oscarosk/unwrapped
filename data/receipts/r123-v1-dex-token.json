@@ -1,0 +1,150 @@
+{
+  "data": {
+    "n": "RBTC",
+    "sym": "RBTC",
+    "addr": "0x1e44f98cc78d505a61f63b26d13b116cf51dbb87",
+    "plt": "Ethereum",
+    "pdex": "Ethereum",
+    "pcid": 1027,
+    "pid": 1,
+    "dec": 18,
+    "crt": "0x2c6c4af4a62587d3861684d1a1316fad59b995a8",
+    "web": "https://rootstock.io/,https://rootstock.io/rbtc/",
+    "tw": "https://twitter.com/rootstock_io",
+    "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3626.png",
+    "pubAt": "1516060800000",
+    "mcap": "3641.665459928126781699",
+    "ts": "0.005417000000000000",
+    "liqUsd": "193.209261924395899958",
+    "p": "672266.0993036970244966698374090619",
+    "ph24h": "0",
+    "pl24h": "0",
+    "pt": "1796627579000",
+    "fpct": "1766037059000",
+    "sts": [
+      {
+        "tp": "5m",
+        "vu": "0",
+        "txs": "0",
+        "nb": "0",
+        "ns": "0",
+        "bvu": "0",
+        "svu": "0",
+        "but": "0",
+        "sut": "0",
+        "pc": 0,
+        "ut": "0"
+      },
+      {
+        "tp": "1h",
+        "vu": "0",
+        "txs": "0",
+        "nb": "0",
+        "ns": "0",
+        "bvu": "0",
+        "svu": "0",
+        "but": "0",
+        "sut": "0",
+        "pc": 0,
+        "ut": "0"
+      },
+      {
+        "tp": "4h",
+        "vu": "0",
+        "txs": "0",
+        "nb": "0",
+        "ns": "0",
+        "bvu": "0",
+        "svu": "0",
+        "but": "0",
+        "sut": "0",
+        "pc": 0,
+        "ut": "0"
+      },
+      {
+        "tp": "24h",
+        "vu": "0",
+        "txs": "0",
+        "nb": "0",
+        "ns": "0",
+        "bvu": "0",
+        "svu": "0",
+        "but": "0",
+        "sut": "0",
+        "pc": 0,
+        "ut": "0"
+      },
+      {
+        "tp": "1m",
+        "vu": "0",
+        "txs": "0",
+        "nb": "0",
+        "ns": "0",
+        "bvu": "0",
+        "svu": "0",
+        "but": "0",
+        "sut": "0",
+        "pc": 0,
+        "ut": "0"
+      }
+    ],
+    "pls": [
+      {
+        "addr": "0x8d164463f85e5093c46958e1c715d8f40ec94487a6af918ff5d3927268229c59",
+        "v24": "0",
+        "pubAt": "1766673875000",
+        "t0": {
+          "addr": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+          "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/1027.png",
+          "n": "Ethereum",
+          "sym": "ETH",
+          "liq": "0.129378632729412105",
+          "liqUsd": "193.209261924395899958"
+        },
+        "t1": {
+          "addr": "0x1e44f98cc78d505a61f63b26d13b116cf51dbb87",
+          "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3626.png",
+          "n": "RBTC",
+          "sym": "RBTC",
+          "liq": "0.003668157395044347",
+          "liqUsd": "0"
+        },
+        "bidx": 1,
+        "exid": 11955,
+        "exn": "Uniswap v4 (Ethereum)",
+        "liqUsd": "193.209261924395899958",
+        "fa": "0x000000000004444c5dc75cb358380d2e3de08a90",
+        "mi": false
+      }
+    ],
+    "turl": "https://app.uniswap.org/swap?outputCurrency=0x1e44f98cc78d505a61f63b26d13b116cf51dbb87",
+    "nps": "1",
+    "rl": "safe",
+    "lf": 1,
+    "cid": 3626,
+    "lmc": "140420799.83968020587462825",
+    "lsmc": "140420799.83968020587462825",
+    "ltcs": "2793.930055",
+    "ltda": "1543968000000",
+    "cexs": [
+      {
+        "id": 333,
+        "slug": "lbank",
+        "n": "LBank",
+        "lg": "https://s2.coinmarketcap.com/static/img/exchanges/64x64/333.png",
+        "wst": "https://www.lbank.com/",
+        "cat": [
+          "SPOT"
+        ]
+      }
+    ],
+    "la": 0
+  },
+  "status": {
+    "timestamp": "2026-12-09T16:41:58.063Z",
+    "error_code": "0",
+    "error_message": "",
+    "elapsed": 181,
+    "credit_count": 1
+  }
+}

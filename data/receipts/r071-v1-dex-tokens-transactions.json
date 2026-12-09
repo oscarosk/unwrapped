@@ -1,0 +1,73 @@
+{
+  "data": {
+    "swaps": [
+      {
+        "ts": "1796800139000",
+        "tp": "sell",
+        "t0a": "0xc96de26018a54d51c097160568752c4e3bd6c364",
+        "t1a": "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
+        "t0s": "FBTC",
+        "t1s": "WBTC",
+        "eid": 1348,
+        "en": "Uniswap v3 (Ethereum)",
+        "f": "0x1f98431c8ad98523631ae4a59f267346ea31f984",
+        "a0": 0.00003044,
+        "a1": 0.00003028,
+        "t0pu": 47439.57116551113,
+        "t1pu": 47690.24261156403,
+        "q": 0.9947437582,
+        "v": 1.4440605462781588,
+        "qi": 1,
+        "ma": "0x8c7f311f5174b636bc1849e523810b1e9a4b7a1d",
+        "ex": false,
+        "txtp": 0,
+        "tx": "0x44314e2d68a1ff2afc2b93e8333cf69806baa48c8cadcae20cbb6ae35d9cab5d",
+        "h": "26591044",
+        "txId": "156",
+        "lgid": "1498",
+        "t0t": true,
+        "t1t": false,
+        "tc": "1",
+        "t0pt": "close",
+        "t1pt": "add"
+      },
+      {
+        "ts": "1796765027000",
+        "tp": "sell",
+        "t0a": "0xc96de26018a54d51c097160568752c4e3bd6c364",
+        "t1a": "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
+        "t0s": "FBTC",
+        "t1s": "WBTC",
+        "eid": 1348,
+        "en": "Uniswap v3 (Ethereum)",
+        "f": "0x1f98431c8ad98523631ae4a59f267346ea31f984",
+        "a0": 0.06076412,
+        "a1": 0.06049976,
+        "t0pu": 47302.286084569394,
+        "t1pu": 47508.97834829601,
+        "q": 0.9956494063,
+        "v": 2874.281787917105,
+        "qi": 1,
+        "ma": "0x1b2e668df159c7e06fec46bfc5949d0f7029ec04",
+        "ex": false,
+        "txtp": 0,
+        "tx": "0x414a009a18621a64f29ec4352557ebe8749d3036678beec505eeed985721207f",
+        "h": "26588131",
+        "txId": "117",
+        "lgid": "308",
+        "t0t": true,
+        "t1t": false,
+        "tc": "1",
+        "t0pt": "reduce",
+        "t1pt": "add"
+      }
+    ]
+  },
+  "status": {
+    "timestamp": "2026-12-09T16:41:22.989Z",
+    "error_code": "0",
+    "error_message": "",
+    "elapsed": 226,
+    "credit_count": 1
+  }
+}

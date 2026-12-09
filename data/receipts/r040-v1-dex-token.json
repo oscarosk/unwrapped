@@ -1,0 +1,599 @@
+{
+  "data": {
+    "n": "Wrapped BTC",
+    "sym": "WBTC",
+    "addr": "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
+    "plt": "Ethereum",
+    "pdex": "Ethereum",
+    "pcid": 1027,
+    "pid": 1,
+    "dec": 8,
+    "crt": "0x58fce38e6c5fb4fb11dc00ceba76b78c759c3a41",
+    "own": "0xca06411bd7a7296d7dbdd0050dfc846e95febeb7",
+    "web": "https://wbtc.network",
+    "tw": "https://twitter.com/WrappedBTC",
+    "tg": "",
+    "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3717.png",
+    "pubAt": "1543095952000",
+    "mcap": "5960017702.878326253783349603",
+    "ts": "117481.12297102",
+    "liqUsd": "114021170.893170901639369137",
+    "hld": "0",
+    "p": "50731.70524892353192688797806380696",
+    "ph24h": "51067.518904794121517551625063654230000000",
+    "pl24h": "45590.766143854170695328354386666666700000",
+    "pt": "1796834423000",
+    "fpt": "1740319931000",
+    "fpct": "1589819777000",
+    "sts": [
+      {
+        "tp": "5m",
+        "vu": "24726.556182973206505372",
+        "txs": "7",
+        "nb": "3",
+        "ns": "4",
+        "bvu": "5803.35334023490518396",
+        "svu": "18923.202842738301321412",
+        "but": "3",
+        "sut": "4",
+        "pc": -0.0007,
+        "ut": "7"
+      },
+      {
+        "tp": "1h",
+        "vu": "3818092.427955090284178255",
+        "txs": "206",
+        "nb": "121",
+        "ns": "85",
+        "bvu": "2718467.946218196451969407",
+        "svu": "1099624.481736893832208848",
+        "but": "78",
+        "sut": "58",
+        "pc": -0.0013,
+        "ut": "126"
+      },
+      {
+        "tp": "4h",
+        "vu": "12814311.509630384446111399",
+        "txs": "1254",
+        "nb": "694",
+        "ns": "560",
+        "bvu": "7098966.453697852735252597",
+        "svu": "5715345.055932531710858803",
+        "but": "333",
+        "sut": "282",
+        "pc": 0.0281,
+        "ut": "507"
+      },
+      {
+        "tp": "24h",
+        "vu": "35952054.049483350254605295",
+        "txs": "6200",
+        "nb": "3134",
+        "ns": "3066",
+        "bvu": "19628178.508210583853220484",
+        "svu": "16323875.541272766401384812",
+        "but": "897",
+        "sut": "956",
+        "pc": 0.0907,
+        "ut": "1468"
+      },
+      {
+        "tp": "1m",
+        "vu": "17508.106466229537283094",
+        "txs": "2",
+        "nb": "1",
+        "ns": "1",
+        "bvu": "5662.403908701523053444",
+        "svu": "11845.702557528014229651",
+        "but": "1",
+        "sut": "1",
+        "pc": -0.0014,
+        "ut": "2"
+      }
+    ],
+    "pls": [
+      {
+        "addr": "0xcbcdf9626bc03e24f779434178a73a0b4bad62ed",
+        "v24": "1192295.937782345121265059",
+        "pubAt": "1620158974000",
+        "t0": {
+          "addr": "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
+          "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3717.png",
+          "n": "Wrapped BTC",
+          "sym": "WBTC",
+          "liq": "63.83450858",
+          "liqUsd": "3259845.380434205322329161"
+        },
+        "t1": {
+          "addr": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+          "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/2396.png",
+          "n": "Wrapped Ether",
+          "sym": "WETH",
+          "liq": "14534.815408042136414387",
+          "liqUsd": "22093290.213761438456493878"
+        },
+        "bidx": 1,
+        "exid": 1348,
+        "exn": "Uniswap v3 (Ethereum)",
+        "liqUsd": "25353135.594195643778823039",
+        "fa": "0x1f98431c8ad98523631ae4a59f267346ea31f984",
+        "mi": false
+      },
+      {
+        "addr": "0x4585fe77225b41b697c938b018e2ac67ac5a20c0",
+        "v24": "14761938.65782626494983969",
+        "pubAt": "1620246230000",
+        "t0": {
+          "addr": "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
+          "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3717.png",
+          "n": "Wrapped BTC",
+          "sym": "WBTC",
+          "liq": "105.10580204",
+          "liqUsd": "5348122.178233239782875407"
+        },
+        "t1": {
+          "addr": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+          "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/2396.png",
+          "n": "Wrapped Ether",
+          "sym": "WETH",
+          "liq": "8206.128964756974534105",
+          "liqUsd": "12455885.20362825513764347"
+        },
+        "bidx": 1,
+        "exid": 1348,
+        "exn": "Uniswap v3 (Ethereum)",
+        "liqUsd": "17804007.381861494920518877",
+        "fa": "0x1f98431c8ad98523631ae4a59f267346ea31f984",
+        "mi": false
+      },
+      {
+        "addr": "0xceff51756c56ceffca006cd410b03ffc46dd3a58",
+        "v24": "18142.684605313064051064",
+        "pubAt": "1599830986000",
+        "t0": {
+          "addr": "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
+          "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3717.png",
+          "n": "Wrapped BTC",
+          "sym": "WBTC",
+          "liq": "15.81153306",
+          "liqUsd": "805997.373618557208435507"
+        },
+        "t1": {
+          "addr": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+          "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/2396.png",
+          "n": "Wrapped Ether",
+          "sym": "WETH",
+          "liq": "529.140005044375705855",
+          "liqUsd": "805331.544241918809835656"
+        },
+        "bidx": 1,
+        "exid": 1141,
+        "exn": "SushiSwap (Ethereum)",
+        "liqUsd": "1611328.917860476018271163",
+        "fa": "0xc0aee478e3658e2610c5f7a4a2e1777ce9e4f2ac",
+        "mi": false
+      }
+    ],
+    "turl": "https://app.uniswap.org/#/swap?outputCurrency=0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+    "nps": "8",
+    "rl": "safe",
+    "lf": 1,
+    "cid": 3717,
+    "lmc": "5969842968.407689438291407805",
+    "lsmc": "5969842968.407689438291407805",
+    "ltcs": "117788.12594476",
+    "ltda": "1548806400000",
+    "cexs": [
+      {
+        "id": 270,
+        "slug": "binance",
+        "n": "Binance",
+        "lg": "https://s2.coinmarketcap.com/static/img/exchanges/64x64/270.png",
+        "wst": "https://www.binance.com/",
+        "cat": [
+          "SPOT"
+        ]
+      },
+      {
+        "id": 521,
+        "slug": "bybit",
+        "n": "Bybit",
+        "lg": "https://s2.coinmarketcap.com/static/img/exchanges/64x64/521.png",
+        "wst": "http://www.bybit.com/",
+        "cat": [
+          "SPOT"
+        ]
+      },
+      {
+        "id": 513,
+        "slug": "bitget",
+        "n": "Bitget",
+        "lg": "https://s2.coinmarketcap.com/static/img/exchanges/64x64/513.png",
+        "wst": "https://www.bitget.com",
+        "cat": [
+          "SPOT"
+        ]
+      },
+      {
+        "id": 302,
+        "slug": "gate",
+        "n": "Gate",
+        "lg": "https://s2.coinmarketcap.com/static/img/exchanges/64x64/302.png",
+        "wst": "https://www.gate.com/",
+        "cat": [
+          "SPOT"
+        ]
+      },
+      {
+        "id": 311,
+        "slug": "kucoin",
+        "n": "KuCoin",
+        "lg": "https://s2.coinmarketcap.com/static/img/exchanges/64x64/311.png",
+        "wst": "https://www.kucoin.com",
+        "cat": [
+          "SPOT"
+        ]
+      },
+      {
+        "id": 544,
+        "slug": "mexc",
+        "n": "MEXC",
+        "lg": "https://s2.coinmarketcap.com/static/img/exchanges/64x64/544.png",
+        "wst": "https://www.mexc.com/",
+        "cat": [
+          "SPOT"
+        ]
+      },
+      {
+        "id": 1149,
+        "slug": "crypto-com-exchange",
+        "n": "Crypto.com Exchange",
+        "lg": "https://s2.coinmarketcap.com/static/img/exchanges/64x64/1149.png",
+        "wst": "https://crypto.com/exchange",
+        "cat": [
+          "SPOT"
+        ]
+      },
+      {
+        "id": 37,
+        "slug": "bitfinex",
+        "n": "Bitfinex",
+        "lg": "https://s2.coinmarketcap.com/static/img/exchanges/64x64/37.png",
+        "wst": "https://www.bitfinex.com",
+        "cat": [
+          "SPOT"
+        ]
+      },
+      {
+        "id": 1064,
+        "slug": "bingx",
+        "n": "BingX",
+        "lg": "https://s2.coinmarketcap.com/static/img/exchanges/64x64/1064.png",
+        "wst": "https://www.bingx.com/",
+        "cat": [
+          "SPOT"
+        ]
+      },
+      {
+        "id": 24,
+        "slug": "kraken",
+        "n": "Kraken",
+        "lg": "https://s2.coinmarketcap.com/static/img/exchanges/64x64/24.png",
+        "wst": "https://www.kraken.com",
+        "cat": [
+          "SPOT"
+        ]
+      },
+      {
+        "id": 333,
+        "slug": "lbank",
+        "n": "LBank",
+        "lg": "https://s2.coinmarketcap.com/static/img/exchanges/64x64/333.png",
+        "wst": "https://www.lbank.com/",
+        "cat": [
+          "SPOT"
+        ]
+      },
+      {
+        "id": 9662,
+        "slug": "binance-th",
+        "n": "Binance TH",
+        "lg": "https://s2.coinmarketcap.com/static/img/exchanges/64x64/9662.png",
+        "wst": "https://www.binance.th/en/markets",
+        "cat": [
+          "SPOT"
+        ]
+      },
+      {
+        "id": 937,
+        "slug": "biconomy",
+        "n": "Biconomy.com",
+        "lg": "https://s2.coinmarketcap.com/static/img/exchanges/64x64/937.png",
+        "wst": "https://www.biconomy.com/",
+        "cat": [
+          "SPOT"
+        ]
+      },
+      {
+        "id": 7302,
+        "slug": "bitunix",
+        "n": "Bitunix",
+        "lg": "https://s2.coinmarketcap.com/static/img/exchanges/64x64/7302.png",
+        "wst": "https://www.bitunix.com",
+        "cat": [
+          "SPOT"
+        ]
+      },
+      {
+        "id": 6637,
+        "slug": "blofin",
+        "n": "BloFin",
+        "lg": "https://s2.coinmarketcap.com/static/img/exchanges/64x64/6637.png",
+        "wst": "https://blofin.com",
+        "cat": [
+          "SPOT"
+        ]
+      },
+      {
+        "id": 8125,
+        "slug": "orangex",
+        "n": "OrangeX",
+        "lg": "https://s2.coinmarketcap.com/static/img/exchanges/64x64/8125.png",
+        "wst": "https://www.orangex.com/",
+        "cat": [
+          "SPOT"
+        ]
+      },
+      {
+        "id": 106,
+        "slug": "coincheck",
+        "n": "Coincheck",
+        "lg": "https://s2.coinmarketcap.com/static/img/exchanges/64x64/106.png",
+        "wst": "https://coincheck.com/",
+        "cat": [
+          "SPOT"
+        ]
+      },
+      {
+        "id": 1117,
+        "slug": "azbit",
+        "n": "Azbit",
+        "lg": "https://s2.coinmarketcap.com/static/img/exchanges/64x64/1117.png",
+        "wst": "https://azbit.com/exchange",
+        "cat": [
+          "SPOT"
+        ]
+      },
+      {
+        "id": 11339,
+        "slug": "yubit",
+        "n": "YUBIT",
+        "lg": "https://s2.coinmarketcap.com/static/img/exchanges/64x64/11339.png",
+        "wst": "https://www.yubit.com/",
+        "cat": [
+          "SPOT"
+        ]
+      },
+      {
+        "id": 174,
+        "slug": "coinone",
+        "n": "Coinone",
+        "lg": "https://s2.coinmarketcap.com/static/img/exchanges/64x64/174.png",
+        "wst": "https://coinone.co.kr/",
+        "cat": [
+          "SPOT"
+        ]
+      },
+      {
+        "id": 33662,
+        "slug": "bitbase-com",
+        "n": "Bitbase",
+        "lg": "https://s2.coinmarketcap.com/static/img/exchanges/64x64/33662.png",
+        "wst": "https://www.bitbase.com/",
+        "cat": [
+          "SPOT"
+        ]
+      },
+      {
+        "id": 194,
+        "slug": "korbit",
+        "n": "Digital X",
+        "lg": "https://s2.coinmarketcap.com/static/img/exchanges/64x64/194.png",
+        "wst": "https://digitalx.miraeasset.com/",
+        "cat": [
+          "SPOT"
+        ]
+      },
+      {
+        "id": 36,
+        "slug": "cex-io",
+        "n": "CEX.IO",
+        "lg": "https://s2.coinmarketcap.com/static/img/exchanges/64x64/36.png",
+        "wst": "https://cex.io",
+        "cat": [
+          "SPOT"
+        ]
+      },
+      {
+        "id": 68,
+        "slug": "indodax",
+        "n": "Indodax",
+        "lg": "https://s2.coinmarketcap.com/static/img/exchanges/64x64/68.png",
+        "wst": "https://indodax.com/",
+        "cat": [
+          "SPOT"
+        ]
+      },
+      {
+        "id": 988,
+        "slug": "bittrade",
+        "n": "BitTrade",
+        "lg": "https://s2.coinmarketcap.com/static/img/exchanges/64x64/988.png",
+        "wst": "https://www.bittrade.co.jp/",
+        "cat": [
+          "SPOT"
+        ]
+      },
+      {
+        "id": 407,
+        "slug": "digifinex",
+        "n": "DigiFinex",
+        "lg": "https://s2.coinmarketcap.com/static/img/exchanges/64x64/407.png",
+        "wst": "https://www.digifinex.com/",
+        "cat": [
+          "SPOT"
+        ]
+      },
+      {
+        "id": 42,
+        "slug": "hitbtc",
+        "n": "HitBTC",
+        "lg": "https://s2.coinmarketcap.com/static/img/exchanges/64x64/42.png",
+        "wst": "https://hitbtc.com",
+        "cat": [
+          "SPOT"
+        ]
+      },
+      {
+        "id": 857,
+        "slug": "bitcoin-com-exchange",
+        "n": "FMFW.io",
+        "lg": "https://s2.coinmarketcap.com/static/img/exchanges/64x64/857.png",
+        "wst": "https://fmfw.io/",
+        "cat": [
+          "SPOT"
+        ]
+      },
+      {
+        "id": 9384,
+        "slug": "bitdelta",
+        "n": "BitDelta",
+        "lg": "https://s2.coinmarketcap.com/static/img/exchanges/64x64/9384.png",
+        "wst": "https://bitdelta.com/",
+        "cat": [
+          "SPOT"
+        ]
+      },
+      {
+        "id": 10109,
+        "slug": "niza-global",
+        "n": "Niza.io",
+        "lg": "https://s2.coinmarketcap.com/static/img/exchanges/64x64/10109.png",
+        "wst": "https://niza.io/",
+        "cat": [
+          "SPOT"
+        ]
+      },
+      {
+        "id": 376,
+        "slug": "bitbns",
+        "n": "Bitbns",
+        "lg": "https://s2.coinmarketcap.com/static/img/exchanges/64x64/376.png",
+        "wst": "https://bitbns.com/",
+        "cat": [
+          "SPOT"
+        ]
+      },
+      {
+        "id": 11385,
+        "slug": "bitkan",
+        "n": "BitKan",
+        "lg": "https://s2.coinmarketcap.com/static/img/exchanges/64x64/11385.png",
+        "wst": "https://www.bitkan.com/",
+        "cat": [
+          "SPOT"
+        ]
+      },
+      {
+        "id": 11806,
+        "slug": "xbo-com",
+        "n": "XBO.com",
+        "lg": "https://s2.coinmarketcap.com/static/img/exchanges/64x64/11806.png",
+        "wst": "https://www.xbo.com/",
+        "cat": [
+          "SPOT"
+        ]
+      },
+      {
+        "id": 9108,
+        "slug": "changenow",
+        "n": "ChangeNOW",
+        "lg": "https://s2.coinmarketcap.com/static/img/exchanges/64x64/9108.png",
+        "wst": "https://changenow.io/currencies",
+        "cat": [
+          "SPOT"
+        ]
+      },
+      {
+        "id": 33178,
+        "slug": "astx",
+        "n": "ASTX",
+        "lg": "https://s2.coinmarketcap.com/static/img/exchanges/64x64/33178.png",
+        "wst": "https://www.astx.io/",
+        "cat": [
+          "SPOT"
+        ]
+      },
+      {
+        "id": 1273,
+        "slug": "kanga-exchange",
+        "n": "Kanga Exchange",
+        "lg": "https://s2.coinmarketcap.com/static/img/exchanges/64x64/1273.png",
+        "wst": "https://kanga.exchange",
+        "cat": [
+          "SPOT"
+        ]
+      },
+      {
+        "id": 33113,
+        "slug": "ktx",
+        "n": "KTX",
+        "lg": "https://s2.coinmarketcap.com/static/img/exchanges/64x64/33113.png",
+        "wst": "https://www.ktx.com/",
+        "cat": [
+          "SPOT"
+        ]
+      },
+      {
+        "id": 12779,
+        "slug": "cofinex",
+        "n": "Cofinex",
+        "lg": "https://s2.coinmarketcap.com/static/img/exchanges/64x64/12779.png",
+        "wst": "https://cofinex.io/",
+        "cat": [
+          "SPOT"
+        ]
+      },
+      {
+        "id": 378,
+        "slug": "unocoin",
+        "n": "Unocoin",
+        "lg": "https://s2.coinmarketcap.com/static/img/exchanges/64x64/378.png",
+        "wst": "https://www.unocoin.com/",
+        "cat": [
+          "SPOT"
+        ]
+      },
+      {
+        "id": 1250,
+        "slug": "tokpie",
+        "n": "Tokpie",
+        "lg": "https://s2.coinmarketcap.com/static/img/exchanges/64x64/1250.png",
+        "wst": "https://tokpie.io/",
+        "cat": [
+          "SPOT"
+        ]
+      }
+    ],
+    "ecs": 0,
+    "la": 0
+  },
+  "status": {
+    "timestamp": "2026-12-09T16:41:02.463Z",
+    "error_code": "0",
+    "error_message": "",
+    "elapsed": 174,
+    "credit_count": 1
+  }
+}

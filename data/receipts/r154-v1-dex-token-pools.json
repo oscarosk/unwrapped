@@ -1,0 +1,543 @@
+{
+  "data": [
+    {
+      "addr": "0x81fbef4704776cc5bba0a5df3a90056d2c6900b3",
+      "v24": "501.381032913284886189",
+      "pubAt": "1590768777000",
+      "t0": {
+        "addr": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/2396.png",
+        "n": "Wrapped Ether",
+        "sym": "WETH",
+        "liq": "19.715964971352036965",
+        "liqUsd": "29936.176457657857014798"
+      },
+      "t1": {
+        "addr": "0xeb4c2781e4eba804ce9a9803c67d0893436bb27d",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/5777.png",
+        "n": "renBTC",
+        "sym": "renBTC",
+        "liq": "4.02505873",
+        "liqUsd": "29991.18082117162117706"
+      },
+      "bidx": 1,
+      "exid": 1069,
+      "exn": "Uniswap v2",
+      "liqUsd": "59927.357278829478191858",
+      "fa": "0x5c69bee701ef814a2b6a3edd4b1652cb9cc5aa6f",
+      "top": true,
+      "mi": false
+    },
+    {
+      "addr": "0xdd71f5e002143d34ea24696600bc4d82b904fafa",
+      "v24": "34.867660578363231099",
+      "pubAt": "1591730337000",
+      "t0": {
+        "addr": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3408.png",
+        "n": "USD Coin",
+        "sym": "USDC",
+        "liq": "1008.343099",
+        "liqUsd": "1008.509197403218225314"
+      },
+      "t1": {
+        "addr": "0xeb4c2781e4eba804ce9a9803c67d0893436bb27d",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/5777.png",
+        "n": "renBTC",
+        "sym": "renBTC",
+        "liq": "0.139654",
+        "liqUsd": "999.293768445495557852"
+      },
+      "bidx": 1,
+      "exid": 1069,
+      "exn": "Uniswap v2",
+      "liqUsd": "2007.802965848713783166",
+      "fa": "0x5c69bee701ef814a2b6a3edd4b1652cb9cc5aa6f",
+      "top": true,
+      "mi": false
+    },
+    {
+      "addr": "0x7fc77b5c7614e1533320ea6ddc2eb61fa00a9714-0xeb4c2781e4eba804ce9a9803c67d0893436bb27d-0xfe18be6b3bd88a2d2a7f928d00292e7a9963cfc6",
+      "v24": "0",
+      "t0": {
+        "addr": "0xeb4c2781e4eba804ce9a9803c67d0893436bb27d",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/5777.png",
+        "n": "renBTC",
+        "sym": "renBTC",
+        "liq": "8.75893394",
+        "liqUsd": "115968.867251806937900567"
+      },
+      "t1": {
+        "addr": "0xfe18be6b3bd88a2d2a7f928d00292e7a9963cfc6",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/5764.png",
+        "n": "Synth sBTC",
+        "sym": "sBTC",
+        "liq": "136.998054415760364983",
+        "liqUsd": "645802.836639916899362227"
+      },
+      "bidx": 0,
+      "exid": 1063,
+      "exn": "Curve (Ethereum)",
+      "liqUsd": "761771.703891723837262793",
+      "fa": "0xe64608e223433e8a03a1daaefd8cb638c14b552c",
+      "mi": false
+    },
+    {
+      "addr": "0x93054188d876f558f4a66b2ef1d97d16edf0895b-0x2260fac5e5542a773aa44fbcfedf7c193bc2c599-0xeb4c2781e4eba804ce9a9803c67d0893436bb27d",
+      "v24": "87.454151531957253576",
+      "t0": {
+        "addr": "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3717.png",
+        "n": "Wrapped BTC",
+        "sym": "WBTC",
+        "liq": "0.31251109",
+        "liqUsd": "15824.557307581984659273"
+      },
+      "t1": {
+        "addr": "0xeb4c2781e4eba804ce9a9803c67d0893436bb27d",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/5777.png",
+        "n": "renBTC",
+        "sym": "renBTC",
+        "liq": "70.79376785",
+        "liqUsd": "528523.619883532271394417"
+      },
+      "bidx": 1,
+      "exid": 1063,
+      "exn": "Curve (Ethereum)",
+      "liqUsd": "544348.17719111425605369",
+      "fa": "0xe64608e223433e8a03a1daaefd8cb638c14b552c",
+      "mi": false
+    },
+    {
+      "addr": "0x7fc77b5c7614e1533320ea6ddc2eb61fa00a9714-0x2260fac5e5542a773aa44fbcfedf7c193bc2c599-0xeb4c2781e4eba804ce9a9803c67d0893436bb27d",
+      "v24": "579.021476610122485351",
+      "t0": {
+        "addr": "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3717.png",
+        "n": "Wrapped BTC",
+        "sym": "WBTC",
+        "liq": "0.99415616",
+        "liqUsd": "50340.873108233198233194"
+      },
+      "t1": {
+        "addr": "0xeb4c2781e4eba804ce9a9803c67d0893436bb27d",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/5777.png",
+        "n": "renBTC",
+        "sym": "renBTC",
+        "liq": "8.96443762",
+        "liqUsd": "66894.993470339479142252"
+      },
+      "bidx": 1,
+      "exid": 1063,
+      "exn": "Curve (Ethereum)",
+      "liqUsd": "117235.866578572677375446",
+      "fa": "0xe64608e223433e8a03a1daaefd8cb638c14b552c",
+      "mi": false
+    },
+    {
+      "addr": "0x519854dd32b4f34f9a407874b0b69218465972d6",
+      "v24": "908.254809446734131174",
+      "pubAt": "1625323056000",
+      "t0": {
+        "addr": "0xe76c6c83af64e4c60245d8c7de953df673a7a33d",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/10854.png",
+        "n": "Rail",
+        "sym": "RAIL",
+        "liq": "28493.776848485840635148",
+        "liqUsd": "28273.240929745117476813"
+      },
+      "t1": {
+        "addr": "0xeb4c2781e4eba804ce9a9803c67d0893436bb27d",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/5777.png",
+        "n": "renBTC",
+        "sym": "renBTC",
+        "liq": "3.84108396",
+        "liqUsd": "28215.123836922670897359"
+      },
+      "bidx": 0,
+      "exid": 1141,
+      "exn": "SushiSwap (Ethereum)",
+      "liqUsd": "56488.364766667788374171",
+      "fa": "0xc0aee478e3658e2610c5f7a4a2e1777ce9e4f2ac",
+      "mi": false
+    },
+    {
+      "addr": "0x7088418510ef80da1a3e52bced2a9be1a79e7484",
+      "v24": "207.26715959949142469",
+      "pubAt": "1610382953000",
+      "t0": {
+        "addr": "0xbcda9e0658f4eecf56a0bd099e6dbc0c91f6a8c2",
+        "lg": "",
+        "n": "SushiswapV2 IL Protection",
+        "sym": "sil",
+        "liq": "78075.57238501",
+        "liqUsd": "23060.734026633261700551"
+      },
+      "t1": {
+        "addr": "0xeb4c2781e4eba804ce9a9803c67d0893436bb27d",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/5777.png",
+        "n": "renBTC",
+        "sym": "renBTC",
+        "liq": "3.22444473",
+        "liqUsd": "23072.504370701293509329"
+      },
+      "bidx": 0,
+      "exid": 1141,
+      "exn": "SushiSwap (Ethereum)",
+      "liqUsd": "46133.238397334555209879",
+      "fa": "0xc0aee478e3658e2610c5f7a4a2e1777ce9e4f2ac",
+      "mi": false
+    },
+    {
+      "addr": "0xf3c5ffef946903ab66985d0ae5485eb2dc0fb816",
+      "v24": "12.908944020536631252",
+      "pubAt": "1763292443000",
+      "t0": {
+        "addr": "0x010ebea9af6ce644d56c6808ae324ae9476bb11d",
+        "lg": "",
+        "n": "SushiswapV2 IL Protection V2",
+        "sym": "silv2",
+        "liq": "11795.21489556",
+        "liqUsd": "1605.963866822815322458"
+      },
+      "t1": {
+        "addr": "0xeb4c2781e4eba804ce9a9803c67d0893436bb27d",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/5777.png",
+        "n": "renBTC",
+        "sym": "renBTC",
+        "liq": "0.2313699",
+        "liqUsd": "1604.676073265522416017"
+      },
+      "bidx": 0,
+      "exid": 1141,
+      "exn": "SushiSwap (Ethereum)",
+      "liqUsd": "3210.639940088337738474",
+      "fa": "0xc0aee478e3658e2610c5f7a4a2e1777ce9e4f2ac",
+      "mi": false
+    },
+    {
+      "addr": "0x3cb75142bdae2bef3eb119affb288aeb0599dc4f",
+      "v24": "3.02414064919587507",
+      "pubAt": "1620257494000",
+      "t0": {
+        "addr": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/2396.png",
+        "n": "Wrapped Ether",
+        "sym": "WETH",
+        "liq": "0.162359774934540495",
+        "liqUsd": "233.108052772980161972"
+      },
+      "t1": {
+        "addr": "0xeb4c2781e4eba804ce9a9803c67d0893436bb27d",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/5777.png",
+        "n": "renBTC",
+        "sym": "renBTC",
+        "liq": "0.03960271",
+        "liqUsd": "0"
+      },
+      "bidx": 1,
+      "exid": 1348,
+      "exn": "Uniswap v3 (Ethereum)",
+      "liqUsd": "233.108052772980161972",
+      "fa": "0x1f98431c8ad98523631ae4a59f267346ea31f984",
+      "mi": false
+    },
+    {
+      "addr": "0x3087967c5a28f8a83c0b8261808b28512a5da2ce",
+      "v24": "1.165931880002628693",
+      "pubAt": "1608703828000",
+      "t0": {
+        "addr": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/2396.png",
+        "n": "Wrapped Ether",
+        "sym": "WETH",
+        "liq": "0.077811668535198658",
+        "liqUsd": "111.512042152830182053"
+      },
+      "t1": {
+        "addr": "0xeb4c2781e4eba804ce9a9803c67d0893436bb27d",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/5777.png",
+        "n": "renBTC",
+        "sym": "renBTC",
+        "liq": "0.01601322",
+        "liqUsd": "0"
+      },
+      "bidx": 1,
+      "exid": 1688,
+      "exn": "DeFi Swap",
+      "liqUsd": "111.512042152830182053",
+      "fa": "0x9deb29c9a4c7a88a3c0257393b7f3335338d9a9d",
+      "mi": false
+    },
+    {
+      "addr": "0x5d30ffff38f0158ae096408dc54cf993dc906466",
+      "v24": "0",
+      "pubAt": "1608705094000",
+      "t0": {
+        "addr": "0xa0b73e1ff0b80914ab6fe0444e65848c4c34450b",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3635.png",
+        "n": "CRO",
+        "sym": "CRO",
+        "liq": "1484.09985535",
+        "liqUsd": "0"
+      },
+      "t1": {
+        "addr": "0xeb4c2781e4eba804ce9a9803c67d0893436bb27d",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/5777.png",
+        "n": "renBTC",
+        "sym": "renBTC",
+        "liq": "0.00752369",
+        "liqUsd": "49.744029965300474903"
+      },
+      "bidx": 0,
+      "exid": 1688,
+      "exn": "DeFi Swap",
+      "liqUsd": "49.744029965300474903",
+      "fa": "0x9deb29c9a4c7a88a3c0257393b7f3335338d9a9d",
+      "mi": false
+    },
+    {
+      "addr": "0xeb1fa63c9a49ee22241082e80fa00fdb6bcd2a2f",
+      "pubAt": "1652476226000",
+      "t0": {
+        "addr": "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3717.png",
+        "n": "Wrapped BTC",
+        "sym": "WBTC",
+        "liq": "0.00047648",
+        "liqUsd": "37.561383459029269152"
+      },
+      "t1": {
+        "addr": "0xeb4c2781e4eba804ce9a9803c67d0893436bb27d",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/5777.png",
+        "n": "renBTC",
+        "sym": "renBTC",
+        "liq": "0.00175397",
+        "liqUsd": "0"
+      },
+      "bidx": 1,
+      "exid": 1348,
+      "exn": "Uniswap v3 (Ethereum)",
+      "liqUsd": "37.561383459029269152",
+      "fa": "0x1f98431c8ad98523631ae4a59f267346ea31f984",
+      "mi": false
+    },
+    {
+      "addr": "0xd0e301af026cd9056670ba904926fb0cd7f9a761",
+      "v24": "0",
+      "pubAt": "1653474142000",
+      "t0": {
+        "addr": "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3717.png",
+        "n": "Wrapped BTC",
+        "sym": "WBTC",
+        "liq": "0.00039614",
+        "liqUsd": "32.610905053245022572"
+      },
+      "t1": {
+        "addr": "0xeb4c2781e4eba804ce9a9803c67d0893436bb27d",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/5777.png",
+        "n": "renBTC",
+        "sym": "renBTC",
+        "liq": "0.0025405",
+        "liqUsd": "0"
+      },
+      "bidx": 1,
+      "liqUsd": "32.610905053245022572",
+      "fa": "0x56e59989bcaf633ee60abc4437f82a91a765f4f5",
+      "mi": false
+    },
+    {
+      "addr": "0x7f4bc1f022a403300356e3fffab6251c8aa4d26b",
+      "v24": "0.069954031237797491",
+      "pubAt": "1590011249000",
+      "t0": {
+        "addr": "0x6b175474e89094c44da98b954eedeac495271d0f",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/4943.png",
+        "n": "Dai Stablecoin",
+        "sym": "DAI",
+        "liq": "24.29409404871018941",
+        "liqUsd": "24.28970476261582498"
+      },
+      "t1": {
+        "addr": "0xeb4c2781e4eba804ce9a9803c67d0893436bb27d",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/5777.png",
+        "n": "renBTC",
+        "sym": "renBTC",
+        "liq": "0.00358078",
+        "liqUsd": "0"
+      },
+      "bidx": 1,
+      "exid": 1069,
+      "exn": "Uniswap v2",
+      "liqUsd": "24.28970476261582498",
+      "fa": "0x5c69bee701ef814a2b6a3edd4b1652cb9cc5aa6f",
+      "mi": false
+    },
+    {
+      "addr": "0xf8c3a39986835c5de4dc9d549a187d0d0722c883",
+      "v24": "0",
+      "pubAt": "1623216488000",
+      "t0": {
+        "addr": "0xa0e2a28fd7b1e4e7e5cced5c5bb00f7d24a5c282",
+        "lg": "",
+        "n": "TNodeGreen",
+        "sym": "TNG",
+        "liq": "5477.02432178",
+        "liqUsd": "0"
+      },
+      "t1": {
+        "addr": "0xeb4c2781e4eba804ce9a9803c67d0893436bb27d",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/5777.png",
+        "n": "renBTC",
+        "sym": "renBTC",
+        "liq": "0.00038982",
+        "liqUsd": "5.541752143171373022"
+      },
+      "bidx": 0,
+      "exid": 1348,
+      "exn": "Uniswap v3 (Ethereum)",
+      "liqUsd": "5.541752143171373022",
+      "fa": "0x1f98431c8ad98523631ae4a59f267346ea31f984",
+      "mi": false
+    },
+    {
+      "addr": "0x3193762f5ab3aa287768af1f439aefcbf81202f354bce2b03de900765f6b4e62",
+      "pubAt": "1766572931000",
+      "t0": {
+        "addr": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/825.png",
+        "n": "Tether USD",
+        "sym": "USDT",
+        "liq": "2.005237",
+        "liqUsd": "2.004153065023639575"
+      },
+      "t1": {
+        "addr": "0xeb4c2781e4eba804ce9a9803c67d0893436bb27d",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/5777.png",
+        "n": "renBTC",
+        "sym": "renBTC",
+        "liq": "0.0004412",
+        "liqUsd": "0"
+      },
+      "bidx": 1,
+      "exid": 11955,
+      "exn": "Uniswap v4 (Ethereum)",
+      "liqUsd": "2.004153065023639575",
+      "fa": "0x000000000004444c5dc75cb358380d2e3de08a90",
+      "mi": false
+    },
+    {
+      "addr": "0x518d6ce2d7a689a591bf46433443c31615b206c5",
+      "pubAt": "1600956508000",
+      "t0": {
+        "addr": "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3717.png",
+        "n": "Wrapped BTC",
+        "sym": "WBTC",
+        "liq": "0.00002457",
+        "liqUsd": "1.454794460562108475"
+      },
+      "t1": {
+        "addr": "0xeb4c2781e4eba804ce9a9803c67d0893436bb27d",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/5777.png",
+        "n": "renBTC",
+        "sym": "renBTC",
+        "liq": "0.00016558",
+        "liqUsd": "0"
+      },
+      "bidx": 1,
+      "exid": 1141,
+      "exn": "SushiSwap (Ethereum)",
+      "liqUsd": "1.454794460562108475",
+      "fa": "0xc0aee478e3658e2610c5f7a4a2e1777ce9e4f2ac",
+      "mi": false
+    },
+    {
+      "addr": "0x0289b9cd5859476ce325aca04309d36addcebdaa",
+      "v24": "0",
+      "pubAt": "1599806921000",
+      "t0": {
+        "addr": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/2396.png",
+        "n": "Wrapped Ether",
+        "sym": "WETH",
+        "liq": "0.000645819961603893",
+        "liqUsd": "1.069201913827425513"
+      },
+      "t1": {
+        "addr": "0xeb4c2781e4eba804ce9a9803c67d0893436bb27d",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/5777.png",
+        "n": "renBTC",
+        "sym": "renBTC",
+        "liq": "0.00011739",
+        "liqUsd": "0"
+      },
+      "bidx": 1,
+      "exid": 1141,
+      "exn": "SushiSwap (Ethereum)",
+      "liqUsd": "1.069201913827425513",
+      "fa": "0xc0aee478e3658e2610c5f7a4a2e1777ce9e4f2ac",
+      "mi": false
+    },
+    {
+      "addr": "0x3200339175604c181bb9c31fdb0eaf2a1cb67518",
+      "pubAt": "1621567998000",
+      "t0": {
+        "addr": "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3717.png",
+        "n": "Wrapped BTC",
+        "sym": "WBTC",
+        "liq": "0.0000047",
+        "liqUsd": "0.377339492251320466"
+      },
+      "t1": {
+        "addr": "0xeb4c2781e4eba804ce9a9803c67d0893436bb27d",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/5777.png",
+        "n": "renBTC",
+        "sym": "renBTC",
+        "liq": "0.00002162",
+        "liqUsd": "0"
+      },
+      "bidx": 1,
+      "exid": 1688,
+      "exn": "DeFi Swap",
+      "liqUsd": "0.377339492251320466",
+      "fa": "0x9deb29c9a4c7a88a3c0257393b7f3335338d9a9d",
+      "mi": false
+    },
+    {
+      "addr": "0xf12c086347a328f3a000d892f23875d886d530cf",
+      "pubAt": "1590619307000",
+      "t0": {
+        "addr": "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3717.png",
+        "n": "Wrapped BTC",
+        "sym": "WBTC",
+        "liq": "0.00000414",
+        "liqUsd": "0.335525493056007419"
+      },
+      "t1": {
+        "addr": "0xeb4c2781e4eba804ce9a9803c67d0893436bb27d",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/5777.png",
+        "n": "renBTC",
+        "sym": "renBTC",
+        "liq": "0.00002554",
+        "liqUsd": "0"
+      },
+      "bidx": 1,
+      "exid": 1069,
+      "exn": "Uniswap v2",
+      "liqUsd": "0.335525493056007419",
+      "fa": "0x5c69bee701ef814a2b6a3edd4b1652cb9cc5aa6f",
+      "mi": false
+    }
+  ],
+  "status": {
+    "timestamp": "2026-12-09T16:42:18.800Z",
+    "error_code": "0",
+    "error_message": "",
+    "elapsed": 197,
+    "credit_count": 1
+  }
+}

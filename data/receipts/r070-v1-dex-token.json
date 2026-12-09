@@ -1,0 +1,155 @@
+{
+  "data": {
+    "n": "Fire Bitcoin",
+    "sym": "FBTC",
+    "addr": "0xc96de26018a54d51c097160568752c4e3bd6c364",
+    "plt": "Ethereum",
+    "pdex": "Ethereum",
+    "pcid": 1027,
+    "pid": 1,
+    "dec": 8,
+    "crt": "0x8d23a21ea40e81d00a13f55a774f842dcb5ff5e7",
+    "own": "0xd5bc4bc0d8c055fcf2ba97010c9d32ffc7d424d9",
+    "web": "https://www.fxn.xyz/",
+    "tw": "https://twitter.com/FunctionBTC",
+    "tg": "",
+    "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/32306.png",
+    "pubAt": "1747148687000",
+    "mcap": "23654126.373208998158062938",
+    "ts": "498.61594007",
+    "liqUsd": "1599834.847757532054860498",
+    "hld": "0",
+    "p": "47439.57116551113102496714848883049",
+    "ph24h": "47439.571165511131024967148488830486006623",
+    "pl24h": "47302.286084569397433182608420890486207705",
+    "pt": "1796800139000",
+    "fpt": "1740328187000",
+    "fpct": "1720694255000",
+    "sts": [
+      {
+        "tp": "5m",
+        "vu": "0",
+        "txs": "0",
+        "nb": "0",
+        "ns": "0",
+        "bvu": "0",
+        "svu": "0",
+        "but": "0",
+        "sut": "0",
+        "pc": 0,
+        "ut": "0"
+      },
+      {
+        "tp": "1h",
+        "vu": "0",
+        "txs": "0",
+        "nb": "0",
+        "ns": "0",
+        "bvu": "0",
+        "svu": "0",
+        "but": "0",
+        "sut": "0",
+        "pc": 0,
+        "ut": "0"
+      },
+      {
+        "tp": "4h",
+        "vu": "0",
+        "txs": "0",
+        "nb": "0",
+        "ns": "0",
+        "bvu": "0",
+        "svu": "0",
+        "but": "0",
+        "sut": "0",
+        "pc": 0,
+        "ut": "0"
+      },
+      {
+        "tp": "24h",
+        "vu": "2875.725848463383172786",
+        "txs": "2",
+        "nb": "0",
+        "ns": "2",
+        "bvu": "0",
+        "svu": "2875.725848463383172786",
+        "but": "0",
+        "sut": "2",
+        "pc": 0.0029,
+        "ut": "2"
+      },
+      {
+        "tp": "1m",
+        "vu": "0",
+        "txs": "0",
+        "nb": "0",
+        "ns": "0",
+        "bvu": "0",
+        "svu": "0",
+        "but": "0",
+        "sut": "0",
+        "pc": 0,
+        "ut": "0"
+      }
+    ],
+    "pls": [
+      {
+        "addr": "0x9dbe5dffaeb4ac2e0ac14f8b4e08b3bc55de5232",
+        "v24": "2875.725848463383172786",
+        "pubAt": "1724726735000",
+        "t0": {
+          "addr": "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
+          "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3717.png",
+          "n": "Wrapped BTC",
+          "sym": "WBTC",
+          "liq": "30.02479348",
+          "liqUsd": "1431889.685423305860546525"
+        },
+        "t1": {
+          "addr": "0xc96de26018a54d51c097160568752c4e3bd6c364",
+          "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/32306.png",
+          "n": "Fire Bitcoin",
+          "sym": "FBTC",
+          "liq": "3.54019141",
+          "liqUsd": "167945.162334226194313974"
+        },
+        "bidx": 1,
+        "exid": 1348,
+        "exn": "Uniswap v3 (Ethereum)",
+        "liqUsd": "1599834.847757532054860498",
+        "fa": "0x1f98431c8ad98523631ae4a59f267346ea31f984",
+        "mi": false
+      }
+    ],
+    "turl": "https://app.uniswap.org/#/swap?outputCurrency=0xc96de26018a54d51c097160568752c4e3bd6c364",
+    "nps": "1",
+    "rl": "safe",
+    "lf": 1,
+    "cid": 32306,
+    "lmc": "413605560.66117055594508903",
+    "lsmc": "413605560.66117055594508903",
+    "ltcs": "8175.98292575",
+    "ltda": "1721567922000",
+    "cexs": [
+      {
+        "id": 1064,
+        "slug": "bingx",
+        "n": "BingX",
+        "lg": "https://s2.coinmarketcap.com/static/img/exchanges/64x64/1064.png",
+        "wst": "https://www.bingx.com/",
+        "cat": [
+          "DERIVATIVES"
+        ]
+      }
+    ],
+    "ecs": 0,
+    "la": 0
+  },
+  "status": {
+    "timestamp": "2026-12-09T16:41:22.329Z",
+    "error_code": "0",
+    "error_message": "",
+    "elapsed": 183,
+    "credit_count": 1
+  }
+}

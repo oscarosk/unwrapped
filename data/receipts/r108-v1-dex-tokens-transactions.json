@@ -1,0 +1,42 @@
+{
+  "data": {
+    "swaps": [
+      {
+        "ts": "1796765027000",
+        "tp": "sell",
+        "t0a": "0x004e9c3ef86bc1ca1f0bb5c7662861ee93350568",
+        "t1a": "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
+        "t0s": "uniBTC",
+        "t1s": "WBTC",
+        "eid": 1348,
+        "en": "Uniswap v3 (Ethereum)",
+        "f": "0x1f98431c8ad98523631ae4a59f267346ea31f984",
+        "a0": 0.10376211,
+        "a1": 0.10331155,
+        "t0pu": 47302.68295506809,
+        "t1pu": 47508.97834829601,
+        "q": 0.9956577598508742,
+        "v": 4908.226192078901,
+        "qi": 1,
+        "ma": "0x1b2e668df159c7e06fec46bfc5949d0f7029ec04",
+        "ex": false,
+        "txtp": 0,
+        "tx": "0x414a009a18621a64f29ec4352557ebe8749d3036678beec505eeed985721207f",
+        "h": "26588131",
+        "txId": "117",
+        "lgid": "321",
+        "t0t": true,
+        "t1t": false,
+        "t0pt": "reduce",
+        "t1pt": "add"
+      }
+    ]
+  },
+  "status": {
+    "timestamp": "2026-12-09T16:41:48.158Z",
+    "error_code": "0",
+    "error_message": "",
+    "elapsed": 226,
+    "credit_count": 1
+  }
+}

@@ -1,0 +1,541 @@
+{
+  "data": [
+    {
+      "addr": "0xe0cc64ab3712e2087e1d4aab6f3a14f120449e5f",
+      "v24": "23891.19535725809465602",
+      "t0": {
+        "addr": "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3717.png",
+        "n": "Wrapped BTC",
+        "sym": "WBTC",
+        "liq": "3.48695698",
+        "liqUsd": "176291.113051953648937547"
+      },
+      "t1": {
+        "addr": "0x8236a87084f8b84306f72007f36f2618a5634494",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/33652.png",
+        "n": "Lombard Staked Bitcoin",
+        "sym": "LBTC",
+        "liq": "17.42204008",
+        "liqUsd": "881583.431165563102524114"
+      },
+      "bidx": 1,
+      "exid": 33115,
+      "exn": "Fluid (Ethereum)",
+      "liqUsd": "1057874.544217516751461661",
+      "fa": "0x91716c4eda1fb55e84bf8b4c7085f84285c19085",
+      "top": true,
+      "mi": false
+    },
+    {
+      "addr": "0x0b599ebf4e05af48b56d38e2dde520570c366460",
+      "v24": "154370.082348247906344162",
+      "pubAt": "1736492783000",
+      "t0": {
+        "addr": "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3717.png",
+        "n": "Wrapped BTC",
+        "sym": "WBTC",
+        "liq": "0.27839133",
+        "liqUsd": "14071.81242841940716766"
+      },
+      "t1": {
+        "addr": "0x8236a87084f8b84306f72007f36f2618a5634494",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/33652.png",
+        "n": "Lombard Staked Bitcoin",
+        "sym": "LBTC",
+        "liq": "3.93669776",
+        "liqUsd": "199172.588704952825222826"
+      },
+      "bidx": 1,
+      "exid": 1348,
+      "exn": "Uniswap v3 (Ethereum)",
+      "liqUsd": "213244.401133372232390485",
+      "fa": "0x1f98431c8ad98523631ae4a59f267346ea31f984",
+      "top": true,
+      "mi": false
+    },
+    {
+      "addr": "0x90512722b19945c7ec2746e34f45c301a5dadc830bb669056fa5fd5ad943e06e",
+      "v24": "1405581.463298476382614908",
+      "pubAt": "1786565423000",
+      "t0": {
+        "addr": "0x8236a87084f8b84306f72007f36f2618a5634494",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/33652.png",
+        "n": "Lombard Staked Bitcoin",
+        "sym": "LBTC",
+        "liq": "29.91548994",
+        "liqUsd": "1518745.233654454373317861"
+      },
+      "t1": {
+        "addr": "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/32994.png",
+        "n": "Coinbase Wrapped BTC",
+        "sym": "cbBTC",
+        "liq": "105.84922169",
+        "liqUsd": "5368030.89270567417009382"
+      },
+      "bidx": 0,
+      "exid": 11955,
+      "exn": "Uniswap v4 (Ethereum)",
+      "liqUsd": "6886776.12636012854341168",
+      "fa": "0x000000000004444c5dc75cb358380d2e3de08a90",
+      "mi": false
+    },
+    {
+      "addr": "0xbb0e3525d6d5e1a7ecc627a82a44019b48cf84b3",
+      "v24": "863745.504258731045081164",
+      "pubAt": "1765520363000",
+      "t0": {
+        "addr": "0x8236a87084f8b84306f72007f36f2618a5634494",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/33652.png",
+        "n": "Lombard Staked Bitcoin",
+        "sym": "LBTC",
+        "liq": "7.28107202",
+        "liqUsd": "361433.483888110111869997"
+      },
+      "t1": {
+        "addr": "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/32994.png",
+        "n": "Coinbase Wrapped BTC",
+        "sym": "cbBTC",
+        "liq": "10.96627523",
+        "liqUsd": "543690.084109884638245344"
+      },
+      "bidx": 0,
+      "exid": 1348,
+      "exn": "Uniswap v3 (Ethereum)",
+      "liqUsd": "905123.567997994750115341",
+      "fa": "0x1f98431c8ad98523631ae4a59f267346ea31f984",
+      "mi": false
+    },
+    {
+      "addr": "0xec0a0a6de79b42a7ff1676f4b0f63897c9b3b825",
+      "v24": "0",
+      "pubAt": "1771720415000",
+      "t0": {
+        "addr": "0x23c6dc9aa1f7649141025c50b439cf212a900238",
+        "n": "Compounder",
+        "sym": "COM",
+        "liq": "7311.303879704648203925",
+        "liqUsd": "80486.734273301545438"
+      },
+      "t1": {
+        "addr": "0x8236a87084f8b84306f72007f36f2618a5634494",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/33652.png",
+        "n": "Lombard Staked Bitcoin",
+        "sym": "LBTC",
+        "liq": "8.52914101",
+        "liqUsd": "581403.02360621056614"
+      },
+      "bidx": 0,
+      "exid": 6707,
+      "exn": "PancakeSwap v3 (Ethereum)",
+      "liqUsd": "661889.75787951211158",
+      "fa": "0x0bfbcf9fa4f9c56b0f40a671ad40e0805a091865",
+      "mi": false
+    },
+    {
+      "addr": "0x8c5ae8c58fd17d50fc87349f5bcb6bdfe5929305-0x8236a87084f8b84306f72007f36f2618a5634494-0xb2723d5df98689eca6a4e7321121662ddb9b3017",
+      "v24": "0",
+      "t0": {
+        "addr": "0x8236a87084f8b84306f72007f36f2618a5634494",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/33652.png",
+        "n": "Lombard Staked Bitcoin",
+        "sym": "LBTC",
+        "liq": "0.77534327",
+        "liqUsd": "68073.419970037715947"
+      },
+      "t1": {
+        "addr": "0xb2723d5df98689eca6a4e7321121662ddb9b3017",
+        "n": "Stroom Bitcoin",
+        "sym": "strBTC",
+        "liq": "2.61442471",
+        "liqUsd": "228750.10787812871555"
+      },
+      "bidx": 0,
+      "exid": 1063,
+      "exn": "Curve (Ethereum)",
+      "liqUsd": "296823.5278481664315",
+      "fa": "0xe64608e223433e8a03a1daaefd8cb638c14b552c",
+      "mi": false
+    },
+    {
+      "addr": "0xd4f56e41e77e2594e89473c7ec03f3f8f6ed315b",
+      "v24": "0",
+      "pubAt": "1727174051000",
+      "t0": {
+        "addr": "0x8236a87084f8b84306f72007f36f2618a5634494",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/33652.png",
+        "n": "Lombard Staked Bitcoin",
+        "sym": "LBTC",
+        "liq": "0.64339842",
+        "liqUsd": "49773.891416891778088"
+      },
+      "t1": {
+        "addr": "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/32994.png",
+        "n": "Coinbase Wrapped BTC",
+        "sym": "cbBTC",
+        "liq": "0.31021809",
+        "liqUsd": "23924.546790806706017"
+      },
+      "bidx": 0,
+      "exid": 1348,
+      "exn": "Uniswap v3 (Ethereum)",
+      "liqUsd": "73698.438207698484105",
+      "fa": "0x1f98431c8ad98523631ae4a59f267346ea31f984",
+      "mi": false
+    },
+    {
+      "addr": "0x2f3bc4c27a4437aeca13de0e37cdf1028f3706f0-0x2260fac5e5542a773aa44fbcfedf7c193bc2c599-0x8236a87084f8b84306f72007f36f2618a5634494",
+      "v24": "14490.37866614696744456",
+      "t0": {
+        "addr": "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3717.png",
+        "n": "Wrapped BTC",
+        "sym": "WBTC",
+        "liq": "0.30451181",
+        "liqUsd": "14727.913291834832707814"
+      },
+      "t1": {
+        "addr": "0x8236a87084f8b84306f72007f36f2618a5634494",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/33652.png",
+        "n": "Lombard Staked Bitcoin",
+        "sym": "LBTC",
+        "liq": "0.21145601",
+        "liqUsd": "10238.370142231493587032"
+      },
+      "bidx": 1,
+      "exid": 1063,
+      "exn": "Curve (Ethereum)",
+      "liqUsd": "24966.283434066326294846",
+      "fa": "0xe64608e223433e8a03a1daaefd8cb638c14b552c",
+      "mi": false
+    },
+    {
+      "addr": "0x160f48013171e83418d2b2d7f2f9bb01616bd3afcc9c69aa483c4f8758b88320",
+      "v24": "0",
+      "pubAt": "1778713763000",
+      "t0": {
+        "addr": "0x657e8c867d8b37dcc18fa4caead9c45eb088c642",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/33696.png",
+        "n": "ether.fi BTC",
+        "sym": "eBTC",
+        "liq": "0",
+        "liqUsd": "0"
+      },
+      "t1": {
+        "addr": "0x8236a87084f8b84306f72007f36f2618a5634494",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/33652.png",
+        "n": "Lombard Staked Bitcoin",
+        "sym": "LBTC",
+        "liq": "0.05",
+        "liqUsd": "3987.8526854555169911"
+      },
+      "bidx": 0,
+      "exid": 11955,
+      "exn": "Uniswap v4 (Ethereum)",
+      "liqUsd": "3987.8526854555169911",
+      "fa": "0x000000000004444c5dc75cb358380d2e3de08a90",
+      "mi": false
+    },
+    {
+      "addr": "0x5a185e8c16754ffb4d6f95e714ff3acaa7705af1",
+      "v24": "0",
+      "pubAt": "1779697607000",
+      "t0": {
+        "addr": "0x8236a87084f8b84306f72007f36f2618a5634494",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/33652.png",
+        "n": "Lombard Staked Bitcoin",
+        "sym": "LBTC",
+        "liq": "0.02158218",
+        "liqUsd": "1675.1061177956812335"
+      },
+      "t1": {
+        "addr": "0xe6ff0fe017d09d690493dec0f0f55e8f9cdc3512",
+        "n": "u",
+        "sym": "u",
+        "liq": "9999999.978428677572288559",
+        "liqUsd": "1675.1061177956812335"
+      },
+      "bidx": 0,
+      "exid": 1348,
+      "exn": "Uniswap v3 (Ethereum)",
+      "liqUsd": "3350.212235591362467",
+      "fa": "0x1f98431c8ad98523631ae4a59f267346ea31f984",
+      "mi": false
+    },
+    {
+      "addr": "0x5adcdc78d96c1c0dd89bd49c19bf9d33ab69c009d4b54aab524bb7ab797d1aa8",
+      "v24": "0",
+      "pubAt": "1778659787000",
+      "t0": {
+        "addr": "0x657e8c867d8b37dcc18fa4caead9c45eb088c642",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/33696.png",
+        "n": "ether.fi BTC",
+        "sym": "eBTC",
+        "liq": "0.04089386",
+        "liqUsd": "0"
+      },
+      "t1": {
+        "addr": "0x8236a87084f8b84306f72007f36f2618a5634494",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/33652.png",
+        "n": "Lombard Staked Bitcoin",
+        "sym": "LBTC",
+        "liq": "0.00923603",
+        "liqUsd": "748.86384310442411079"
+      },
+      "bidx": 0,
+      "exid": 11955,
+      "exn": "Uniswap v4 (Ethereum)",
+      "liqUsd": "748.86384310442411079",
+      "fa": "0x000000000004444c5dc75cb358380d2e3de08a90",
+      "mi": false
+    },
+    {
+      "addr": "0xef0ccb9c669900b5c2ede6087e4d62a63da30452ff8a10e74f09c9d43d06cbf4",
+      "v24": "0",
+      "pubAt": "1778670875000",
+      "t0": {
+        "addr": "0x657e8c867d8b37dcc18fa4caead9c45eb088c642",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/33696.png",
+        "n": "ether.fi BTC",
+        "sym": "eBTC",
+        "liq": "0.14415274",
+        "liqUsd": "0"
+      },
+      "t1": {
+        "addr": "0x8236a87084f8b84306f72007f36f2618a5634494",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/33652.png",
+        "n": "Lombard Staked Bitcoin",
+        "sym": "LBTC",
+        "liq": "0.0068157",
+        "liqUsd": "422.26218169611884687"
+      },
+      "bidx": 0,
+      "exid": 11955,
+      "exn": "Uniswap v4 (Ethereum)",
+      "liqUsd": "422.26218169611884687",
+      "fa": "0x000000000004444c5dc75cb358380d2e3de08a90",
+      "mi": false
+    },
+    {
+      "addr": "0x87428a53e14d24ab19c6ca4939b4df93b8996ca9",
+      "v24": "225.879008635679822149",
+      "pubAt": "1718707223000",
+      "t0": {
+        "addr": "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3717.png",
+        "n": "Wrapped BTC",
+        "sym": "WBTC",
+        "liq": "0.00728089",
+        "liqUsd": "351.470139976493445865"
+      },
+      "t1": {
+        "addr": "0x8236a87084f8b84306f72007f36f2618a5634494",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/33652.png",
+        "n": "Lombard Staked Bitcoin",
+        "sym": "LBTC",
+        "liq": "0.72244588",
+        "liqUsd": "0"
+      },
+      "bidx": 1,
+      "exid": 1348,
+      "exn": "Uniswap v3 (Ethereum)",
+      "liqUsd": "351.470139976493445865",
+      "fa": "0x1f98431c8ad98523631ae4a59f267346ea31f984",
+      "mi": false
+    },
+    {
+      "addr": "0x0039965cf583c6602254a00f56da310aec3ec76dac2b8680f66937e924820429",
+      "pubAt": "1785724727000",
+      "t0": {
+        "addr": "0x8236a87084f8b84306f72007f36f2618a5634494",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/33652.png",
+        "n": "Lombard Staked Bitcoin",
+        "sym": "LBTC",
+        "liq": "0.00308048",
+        "liqUsd": "0"
+      },
+      "t1": {
+        "addr": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3408.png",
+        "n": "USD Coin",
+        "sym": "USDC",
+        "liq": "194.742407",
+        "liqUsd": "194.715175802315410457"
+      },
+      "bidx": 0,
+      "exid": 11955,
+      "exn": "Uniswap v4 (Ethereum)",
+      "liqUsd": "194.715175802315410457",
+      "fa": "0x000000000004444c5dc75cb358380d2e3de08a90",
+      "mi": false
+    },
+    {
+      "addr": "0xa2e0f89d32abf062c39f2205b17a72fa70353bd2",
+      "v24": "0",
+      "t0": {
+        "addr": "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3717.png",
+        "n": "Wrapped BTC",
+        "sym": "WBTC",
+        "liq": "0.00290512",
+        "liqUsd": "168.54371926426820915"
+      },
+      "t1": {
+        "addr": "0x8236a87084f8b84306f72007f36f2618a5634494",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/33652.png",
+        "n": "Lombard Staked Bitcoin",
+        "sym": "LBTC",
+        "liq": "0.01286936",
+        "liqUsd": "0"
+      },
+      "bidx": 1,
+      "liqUsd": "168.54371926426820915",
+      "fa": "0x44b7fbd4d87149efa5347c451e74b9fd18e89c55",
+      "mi": false
+    },
+    {
+      "addr": "0xc0cf2af9c9c119b58a0eb8b6d90c6ad4b4d987053a743b33fdcfe421cba57d52",
+      "v24": "0",
+      "pubAt": "1794910187000",
+      "t0": {
+        "addr": "0x8236a87084f8b84306f72007f36f2618a5634494",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/33652.png",
+        "n": "Lombard Staked Bitcoin",
+        "sym": "LBTC",
+        "liq": "0.00029941",
+        "liqUsd": "0"
+      },
+      "t1": {
+        "addr": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3408.png",
+        "n": "USD Coin",
+        "sym": "USDC",
+        "liq": "135.957515",
+        "liqUsd": "135.920356807805248673"
+      },
+      "bidx": 0,
+      "exid": 11955,
+      "exn": "Uniswap v4 (Ethereum)",
+      "liqUsd": "135.920356807805248673",
+      "fa": "0x000000000004444c5dc75cb358380d2e3de08a90",
+      "mi": false
+    },
+    {
+      "addr": "0x23bf07fd3ca76a53ff13abde39cf6ae6a918ebf805b60f7953f105fe0773b359",
+      "v24": "0",
+      "pubAt": "1758095615000",
+      "t0": {
+        "addr": "0x8236a87084f8b84306f72007f36f2618a5634494",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/33652.png",
+        "n": "Lombard Staked Bitcoin",
+        "sym": "LBTC",
+        "liq": "0.00863203",
+        "liqUsd": "0"
+      },
+      "t1": {
+        "addr": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3408.png",
+        "n": "USD Coin",
+        "sym": "USDC",
+        "liq": "80.740629",
+        "liqUsd": "80.731213343797439629"
+      },
+      "bidx": 0,
+      "exid": 11955,
+      "exn": "Uniswap v4 (Ethereum)",
+      "liqUsd": "80.731213343797439629",
+      "fa": "0x000000000004444c5dc75cb358380d2e3de08a90",
+      "mi": false
+    },
+    {
+      "addr": "0xaf2a22b41e27402525176d7567cd7015c74315b6",
+      "v24": "0",
+      "pubAt": "1790077679000",
+      "t0": {
+        "addr": "0x8236a87084f8b84306f72007f36f2618a5634494",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/33652.png",
+        "n": "Lombard Staked Bitcoin",
+        "sym": "LBTC",
+        "liq": "0.0012192",
+        "liqUsd": "64.690524894601189016"
+      },
+      "t1": {
+        "addr": "0x88888805e7e3d5c7fb002ad98f08250e79c298dc",
+        "n": "OPOSSUM",
+        "sym": "OPOS",
+        "liq": "2782705405673.72057735506278277",
+        "liqUsd": "0"
+      },
+      "bidx": 0,
+      "exid": 1069,
+      "exn": "Uniswap v2",
+      "liqUsd": "64.690524894601189016",
+      "fa": "0x5c69bee701ef814a2b6a3edd4b1652cb9cc5aa6f",
+      "mi": false
+    },
+    {
+      "addr": "0x0ccd7b3409c90d4b4b377f6e74d19ee64217682e70bf77cd029b9b4cfd127162",
+      "pubAt": "1747578047000",
+      "t0": {
+        "addr": "0x8236a87084f8b84306f72007f36f2618a5634494",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/33652.png",
+        "n": "Lombard Staked Bitcoin",
+        "sym": "LBTC",
+        "liq": "0.00354459",
+        "liqUsd": "0"
+      },
+      "t1": {
+        "addr": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3408.png",
+        "n": "USD Coin",
+        "sym": "USDC",
+        "liq": "26.820649",
+        "liqUsd": "26.824541917351066547"
+      },
+      "bidx": 0,
+      "exid": 11955,
+      "exn": "Uniswap v4 (Ethereum)",
+      "liqUsd": "26.824541917351066547",
+      "fa": "0x000000000004444c5dc75cb358380d2e3de08a90",
+      "mi": false
+    },
+    {
+      "addr": "0x8efb2f71cb8a0ab6e6d75c56fda2e9e7add4992d03f8dbf76a92f99f2ecf4234",
+      "v24": "0",
+      "pubAt": "1776679091000",
+      "t0": {
+        "addr": "0x8236a87084f8b84306f72007f36f2618a5634494",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/33652.png",
+        "n": "Lombard Staked Bitcoin",
+        "sym": "LBTC",
+        "liq": "0.00027796",
+        "liqUsd": "22.75940212843794011"
+      },
+      "t1": {
+        "addr": "0x9be89d2a4cd102d8fecc6bf9da793be995c22541",
+        "lg": "https://bin.bnbstatic.com/images/web3-data/public/token/logos/4E9F1B9C91059DB85327F4887E039EA2.png",
+        "n": "Binance Wrapped BTC",
+        "sym": "BBTC",
+        "liq": "0.00026004",
+        "liqUsd": "0"
+      },
+      "bidx": 0,
+      "exid": 11955,
+      "exn": "Uniswap v4 (Ethereum)",
+      "liqUsd": "22.75940212843794011",
+      "fa": "0x000000000004444c5dc75cb358380d2e3de08a90",
+      "mi": false
+    }
+  ],
+  "status": {
+    "timestamp": "2026-12-09T16:41:13.993Z",
+    "error_code": "0",
+    "error_message": "",
+    "elapsed": 201,
+    "credit_count": 1
+  }
+}

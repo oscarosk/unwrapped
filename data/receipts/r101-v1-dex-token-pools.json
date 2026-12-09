@@ -1,0 +1,390 @@
+{
+  "data": [
+    {
+      "addr": "0xc1cbf7a0b2f63fb864004c586d2deae924c95990",
+      "v24": "0.502889348050047067",
+      "pubAt": "1776829361000",
+      "t0": {
+        "addr": "0x93919784c523f39cacaa98ee0a9d96c3f32b593e",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/36175.png",
+        "n": "uniBTC",
+        "sym": "uniBTC",
+        "liq": "0.46768389",
+        "liqUsd": "23519.324653560992697766"
+      },
+      "t1": {
+        "addr": "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/32994.png",
+        "n": "Coinbase Wrapped BTC",
+        "sym": "cbBTC",
+        "liq": "0.09321888",
+        "liqUsd": "4697.272724364285724752"
+      },
+      "bidx": 0,
+      "exid": 33537,
+      "exn": "Aerodrome Slipstream 3",
+      "liqUsd": "28216.597377925278422518",
+      "fa": "0xf8f2eb4940cfe7d13603dddd87f123820fc061ef",
+      "top": true,
+      "mi": false
+    },
+    {
+      "addr": "0x11316cdb68bbfa0965e8605229194e0a17ace0bcfc0c84159241405100841985",
+      "v24": "0",
+      "pubAt": "1767795987000",
+      "t0": {
+        "addr": "0x93919784c523f39cacaa98ee0a9d96c3f32b593e",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/36175.png",
+        "n": "uniBTC",
+        "sym": "uniBTC",
+        "liq": "0.00142317",
+        "liqUsd": "0"
+      },
+      "t1": {
+        "addr": "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/32994.png",
+        "n": "Coinbase Wrapped BTC",
+        "sym": "cbBTC",
+        "liq": "0.00322176",
+        "liqUsd": "148.564842930475774772"
+      },
+      "bidx": 0,
+      "exid": 11951,
+      "exn": "Uniswap v4 (Base)",
+      "liqUsd": "148.564842930475774772",
+      "fa": "0x498581ff718922c3f8e6a244956af099b2652b2b",
+      "mi": false
+    },
+    {
+      "addr": "0x3881ea36471de72def7a0401e40408a99d5570f6",
+      "v24": "0",
+      "pubAt": "1751856681000",
+      "t0": {
+        "addr": "0x3376ebca0a85fc8d791b1001a571c41fdd61514a",
+        "lg": "https://bin.bnbstatic.com/images/web3-data/public/token/logos/FD684B2349349C79704073DC3E4AB650.png",
+        "n": "brBTC",
+        "sym": "brBTC",
+        "liq": "0.00205656",
+        "liqUsd": "0"
+      },
+      "t1": {
+        "addr": "0x93919784c523f39cacaa98ee0a9d96c3f32b593e",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/36175.png",
+        "n": "uniBTC",
+        "sym": "uniBTC",
+        "liq": "0.00161163",
+        "liqUsd": "74.271796876894231944"
+      },
+      "bidx": 0,
+      "exid": 8521,
+      "exn": "Aerodrome Finance",
+      "liqUsd": "74.271796876894231944",
+      "fa": "0x420dd381b31aef6683db6b902084cb0ffece40da",
+      "lr": "0.00545291949309660392173969943508",
+      "mi": false
+    },
+    {
+      "addr": "0xa662763ca5e7cf1c9628685be33bbb3abfc00ddd",
+      "v24": "0",
+      "pubAt": "1756111649000",
+      "t0": {
+        "addr": "0x93919784c523f39cacaa98ee0a9d96c3f32b593e",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/36175.png",
+        "n": "uniBTC",
+        "sym": "uniBTC",
+        "liq": "0.00123763",
+        "liqUsd": "0"
+      },
+      "t1": {
+        "addr": "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/32994.png",
+        "n": "Coinbase Wrapped BTC",
+        "sym": "cbBTC",
+        "liq": "0.00124482",
+        "liqUsd": "64.583625851388232954"
+      },
+      "bidx": 0,
+      "exid": 8181,
+      "exn": "Pancakeswap v3 (Base)",
+      "liqUsd": "64.583625851388232954",
+      "fa": "0x0bfbcf9fa4f9c56b0f40a671ad40e0805a091865",
+      "mi": false
+    },
+    {
+      "addr": "0x70ef4d0c99df29b25372784fb005faf400a2d1e9398703ec89b4e82b1633b65d",
+      "v24": "0",
+      "pubAt": "1767519775000",
+      "t0": {
+        "addr": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3408.png",
+        "n": "USD Coin",
+        "sym": "USDC",
+        "liq": "62.46619",
+        "liqUsd": "62.455114178630260615"
+      },
+      "t1": {
+        "addr": "0x93919784c523f39cacaa98ee0a9d96c3f32b593e",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/36175.png",
+        "n": "uniBTC",
+        "sym": "uniBTC",
+        "liq": "0.0005861",
+        "liqUsd": "0"
+      },
+      "bidx": 1,
+      "exid": 11951,
+      "exn": "Uniswap v4 (Base)",
+      "liqUsd": "62.455114178630260615",
+      "fa": "0x498581ff718922c3f8e6a244956af099b2652b2b",
+      "mi": false
+    },
+    {
+      "addr": "0x8fa5c3f5e6c8497091c15791264f440fb31c569c1d793035dc41e517d9583445",
+      "v24": "0",
+      "pubAt": "1768228331000",
+      "t0": {
+        "addr": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/1027.png",
+        "n": "Ethereum",
+        "sym": "ETH",
+        "liq": "0.007111484466083316",
+        "liqUsd": "10.370458249888245925"
+      },
+      "t1": {
+        "addr": "0x93919784c523f39cacaa98ee0a9d96c3f32b593e",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/36175.png",
+        "n": "uniBTC",
+        "sym": "uniBTC",
+        "liq": "0.00021891",
+        "liqUsd": "0"
+      },
+      "bidx": 1,
+      "exid": 11951,
+      "exn": "Uniswap v4 (Base)",
+      "liqUsd": "10.370458249888245925",
+      "fa": "0x498581ff718922c3f8e6a244956af099b2652b2b",
+      "mi": false
+    },
+    {
+      "addr": "0x8e788c53eab590f1874a7f7fbfe7e1e43a55e812",
+      "v24": "0",
+      "pubAt": "1751882369000",
+      "t0": {
+        "addr": "0x93919784c523f39cacaa98ee0a9d96c3f32b593e",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/36175.png",
+        "n": "uniBTC",
+        "sym": "uniBTC",
+        "liq": "0.00016583",
+        "liqUsd": "0"
+      },
+      "t1": {
+        "addr": "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/32994.png",
+        "n": "Coinbase Wrapped BTC",
+        "sym": "cbBTC",
+        "liq": "0.00012813",
+        "liqUsd": "5.948547248758555267"
+      },
+      "bidx": 0,
+      "exid": 8521,
+      "exn": "Aerodrome Finance",
+      "liqUsd": "5.948547248758555267",
+      "fa": "0x420dd381b31aef6683db6b902084cb0ffece40da",
+      "lr": "0.16537125847527699685794608896974",
+      "mi": false
+    },
+    {
+      "addr": "0x6d2867030a67e757029e8a02a8f67571fa1aeeb1",
+      "v24": "0",
+      "pubAt": "1774195073000",
+      "t0": {
+        "addr": "0x93919784c523f39cacaa98ee0a9d96c3f32b593e",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/36175.png",
+        "n": "uniBTC",
+        "sym": "uniBTC",
+        "liq": "0.00001009",
+        "liqUsd": "0"
+      },
+      "t1": {
+        "addr": "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/32994.png",
+        "n": "Coinbase Wrapped BTC",
+        "sym": "cbBTC",
+        "liq": "0.00001014",
+        "liqUsd": "0.725142896769313464"
+      },
+      "bidx": 0,
+      "exid": 8521,
+      "exn": "Aerodrome Finance",
+      "liqUsd": "0.725142896769313464",
+      "fa": "0x420dd381b31aef6683db6b902084cb0ffece40da",
+      "lr": "1",
+      "mi": false
+    },
+    {
+      "addr": "0x28d0393e2e259ebc102b460aa1ac16fae25fef94",
+      "v24": "0",
+      "pubAt": "1756111915000",
+      "t0": {
+        "addr": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3408.png",
+        "n": "USD Coin",
+        "sym": "USDC",
+        "liq": "0.643969",
+        "liqUsd": "0.643866892799972953"
+      },
+      "t1": {
+        "addr": "0x93919784c523f39cacaa98ee0a9d96c3f32b593e",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/36175.png",
+        "n": "uniBTC",
+        "sym": "uniBTC",
+        "liq": "0.00019463",
+        "liqUsd": "0"
+      },
+      "bidx": 1,
+      "exid": 8181,
+      "exn": "Pancakeswap v3 (Base)",
+      "liqUsd": "0.643866892799972953",
+      "fa": "0x0bfbcf9fa4f9c56b0f40a671ad40e0805a091865",
+      "mi": false
+    },
+    {
+      "addr": "0x38043d767b9ab08befe8d18bc1171a790c1daf5d",
+      "v24": "0",
+      "pubAt": "1772911897000",
+      "t0": {
+        "addr": "0x272344bfc63d2c33cce7c11cadf6cb151c546442",
+        "n": "新币发动机",
+        "sym": "新币发动机lp分红",
+        "liq": "117567.428030112532907318",
+        "liqUsd": "0"
+      },
+      "t1": {
+        "addr": "0x93919784c523f39cacaa98ee0a9d96c3f32b593e",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/36175.png",
+        "n": "uniBTC",
+        "sym": "uniBTC",
+        "liq": "0.00000226",
+        "liqUsd": "0.143156945566687763"
+      },
+      "bidx": 0,
+      "liqUsd": "0.143156945566687763",
+      "fa": "0x591f122d1df761e616c13d265006fcbf4c6d6551",
+      "mi": false
+    },
+    {
+      "addr": "0x0f1c1e62ff24cc111b1a050ff2704a410088277d5d5a04ab0671313cf5a4cfb0",
+      "v24": "0",
+      "pubAt": "1795196678000",
+      "t0": {
+        "addr": "0x1d9b0ebd1e3b029ec6985e0f3b8afb9a3e1e1a1e",
+        "n": "uniBTC SYSTEM",
+        "sym": "BUBBTC",
+        "liq": "999999628.157969718715029542",
+        "liqUsd": "0.039592375883594134"
+      },
+      "t1": {
+        "addr": "0x93919784c523f39cacaa98ee0a9d96c3f32b593e",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/36175.png",
+        "n": "uniBTC",
+        "sym": "uniBTC",
+        "liq": "0.00000065",
+        "liqUsd": "0.039592375883594134"
+      },
+      "bidx": 0,
+      "exid": 11951,
+      "exn": "Uniswap v4 (Base)",
+      "liqUsd": "0.079184751767188268",
+      "fa": "0x498581ff718922c3f8e6a244956af099b2652b2b",
+      "mi": false
+    },
+    {
+      "addr": "0xf7492dbdc2d0ac7bdc1552b9d66aa3edc538e13b",
+      "v24": "0",
+      "pubAt": "1751547919000",
+      "t0": {
+        "addr": "0x93919784c523f39cacaa98ee0a9d96c3f32b593e",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/36175.png",
+        "n": "uniBTC",
+        "sym": "uniBTC",
+        "liq": "0.00000052",
+        "liqUsd": "0"
+      },
+      "t1": {
+        "addr": "0x940181a94a35a4569e4529a3cdfb74e38fd98631",
+        "lg": "https://dex-static.sintral.io/token-logo/199/0x940181a94a35a4569e4529a3cdfb74e38fd98631/1760355967995.jpeg",
+        "n": "Aerodrome",
+        "sym": "AERO",
+        "liq": "0.070341340443187503",
+        "liqUsd": "0.021447097275201866"
+      },
+      "bidx": 0,
+      "exid": 8521,
+      "exn": "Aerodrome Finance",
+      "liqUsd": "0.021447097275201866",
+      "fa": "0x420dd381b31aef6683db6b902084cb0ffece40da",
+      "lr": "1",
+      "mi": false
+    },
+    {
+      "addr": "0x08c311193fca8d61c13ad56a143fff1c16afc0b6",
+      "v24": "0",
+      "pubAt": "1792561511000",
+      "t0": {
+        "addr": "0x93919784c523f39cacaa98ee0a9d96c3f32b593e",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/36175.png",
+        "n": "uniBTC",
+        "sym": "uniBTC",
+        "liq": "0.00000004",
+        "liqUsd": "0"
+      },
+      "t1": {
+        "addr": "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/32994.png",
+        "n": "Coinbase Wrapped BTC",
+        "sym": "cbBTC",
+        "liq": "0.00000004",
+        "liqUsd": "0.003091060005585628"
+      },
+      "bidx": 0,
+      "exid": 35102,
+      "exn": "Aero Slipstream (Base)",
+      "liqUsd": "0.003091060005585628",
+      "fa": "0x9cb220581b91b0c83223012fe69688b92ad07a76",
+      "mi": false
+    },
+    {
+      "addr": "0xcb92e017a80b468e2ac1b2befb7810ac23c2a8b5",
+      "v24": "0",
+      "pubAt": "1774193455000",
+      "t0": {
+        "addr": "0x93919784c523f39cacaa98ee0a9d96c3f32b593e",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/36175.png",
+        "n": "uniBTC",
+        "sym": "uniBTC",
+        "liq": "0.00000002",
+        "liqUsd": "0"
+      },
+      "t1": {
+        "addr": "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/32994.png",
+        "n": "Coinbase Wrapped BTC",
+        "sym": "cbBTC",
+        "liq": "0.00000001",
+        "liqUsd": "0.000688114888648445"
+      },
+      "bidx": 0,
+      "exid": 32687,
+      "exn": "Aerodrome Slipstream 2",
+      "liqUsd": "0.000688114888648445",
+      "fa": "0xade65c38cd4849adba595a4323a8c7ddfe89716a",
+      "mi": false
+    }
+  ],
+  "status": {
+    "timestamp": "2026-12-09T16:41:43.728Z",
+    "error_code": "0",
+    "error_message": "",
+    "elapsed": 207,
+    "credit_count": 1
+  }
+}

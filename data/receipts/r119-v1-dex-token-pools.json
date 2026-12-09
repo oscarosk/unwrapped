@@ -1,0 +1,115 @@
+{
+  "data": [
+    {
+      "addr": "0xc41fddac9c21d3ccd5e080a32caa4da53e94a630bf4710ac57e64feb10035737",
+      "v24": "0",
+      "pubAt": "1766036881000",
+      "t0": {
+        "addr": "0x441fcb23dfe8289cf572126fedcf450974adc891",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3626.png",
+        "n": "RBTC",
+        "sym": "RBTC",
+        "liq": "0.000123941502403109",
+        "liqUsd": "0"
+      },
+      "t1": {
+        "addr": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3408.png",
+        "n": "USD Coin",
+        "sym": "USDC",
+        "liq": "9.81963",
+        "liqUsd": "9.818148495702503053"
+      },
+      "bidx": 0,
+      "exid": 11951,
+      "exn": "Uniswap v4 (Base)",
+      "liqUsd": "9.818148495702503053",
+      "fa": "0x498581ff718922c3f8e6a244956af099b2652b2b",
+      "mi": false
+    },
+    {
+      "addr": "0x5e1f751965c089c11155c40a84ab9d2aec00b894",
+      "v24": "0",
+      "pubAt": "1762939579000",
+      "t0": {
+        "addr": "0x441fcb23dfe8289cf572126fedcf450974adc891",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3626.png",
+        "n": "RBTC",
+        "sym": "RBTC",
+        "liq": "0.000266628154755956",
+        "liqUsd": "0"
+      },
+      "t1": {
+        "addr": "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/32994.png",
+        "n": "Coinbase Wrapped BTC",
+        "sym": "cbBTC",
+        "liq": "0.00010575",
+        "liqUsd": "8.784080334348119415"
+      },
+      "bidx": 0,
+      "exid": 7791,
+      "exn": "Uniswap v3 (Base)",
+      "liqUsd": "8.784080334348119415",
+      "fa": "0x33128a8fc17869897dce68ed026d694621f6fdfd",
+      "mi": false
+    },
+    {
+      "addr": "0x2d2ea662ee92948cab446e856113b8baa6754804",
+      "v24": "0",
+      "pubAt": "1772912809000",
+      "t0": {
+        "addr": "0x272344bfc63d2c33cce7c11cadf6cb151c546442",
+        "n": "新币发动机",
+        "sym": "新币发动机lp分红",
+        "liq": "105549.686410264618479928",
+        "liqUsd": "0"
+      },
+      "t1": {
+        "addr": "0x441fcb23dfe8289cf572126fedcf450974adc891",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3626.png",
+        "n": "RBTC",
+        "sym": "RBTC",
+        "liq": "0.000002502899537077",
+        "liqUsd": "0.193979152167999309"
+      },
+      "bidx": 0,
+      "liqUsd": "0.193979152167999309",
+      "fa": "0x591f122d1df761e616c13d265006fcbf4c6d6551",
+      "mi": false
+    },
+    {
+      "addr": "0xe8c1fb50c2418a181db88a0554fd15132434664d4ab3f51a20d87fbe08368cb1",
+      "pubAt": "1785798181000",
+      "t0": {
+        "addr": "0x441fcb23dfe8289cf572126fedcf450974adc891",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3626.png",
+        "n": "RBTC",
+        "sym": "RBTC",
+        "liq": "0.000000000000000001",
+        "liqUsd": "0"
+      },
+      "t1": {
+        "addr": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3408.png",
+        "n": "USD Coin",
+        "sym": "USDC",
+        "liq": "0.000001",
+        "liqUsd": "0.0000009998713759"
+      },
+      "bidx": 0,
+      "exid": 11951,
+      "exn": "Uniswap v4 (Base)",
+      "liqUsd": "0.0000009998713759",
+      "fa": "0x498581ff718922c3f8e6a244956af099b2652b2b",
+      "mi": false
+    }
+  ],
+  "status": {
+    "timestamp": "2026-12-09T16:41:55.552Z",
+    "error_code": "0",
+    "error_message": "",
+    "elapsed": 211,
+    "credit_count": 1
+  }
+}

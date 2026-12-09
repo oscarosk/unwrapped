@@ -1,0 +1,200 @@
+{
+  "data": [
+    {
+      "addr": "0xa8bac75653b9dca9ae5fde2d2f2295336534c92f",
+      "v24": "9.385533967312856455",
+      "pubAt": "1728638426000",
+      "t0": {
+        "addr": "0x6b2a01a5f79deb4c2f3c0eda7b01df456fbd726a",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/36175.png",
+        "n": "uniBTC",
+        "sym": "uniBTC",
+        "liq": "0.00460215",
+        "liqUsd": "0"
+      },
+      "t1": {
+        "addr": "0xaf88d065e77c8cc2239327c5edb3a432268e5831",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3408.png",
+        "n": "USD Coin",
+        "sym": "USDC",
+        "liq": "230.356543",
+        "liqUsd": "230.349610330284452488"
+      },
+      "bidx": 0,
+      "exid": 7475,
+      "exn": "Camelot v3",
+      "liqUsd": "230.349610330284452488",
+      "fa": "0x1a3c9b1d2f0529d97f2afc5136cc23e58f1fd35b",
+      "top": true,
+      "mi": false
+    },
+    {
+      "addr": "0xe50ceaac9a1b9d7fcb79c9a2883b46cb6e684404",
+      "v24": "7.27400497184639841",
+      "pubAt": "1726026456000",
+      "t0": {
+        "addr": "0x2f2a2543b76a4166549f7aab2e75bef0aefc5b0f",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3717.png",
+        "n": "Wrapped BTC",
+        "sym": "WBTC",
+        "liq": "0.00108699",
+        "liqUsd": "54.822368212057069995"
+      },
+      "t1": {
+        "addr": "0x6b2a01a5f79deb4c2f3c0eda7b01df456fbd726a",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/36175.png",
+        "n": "uniBTC",
+        "sym": "uniBTC",
+        "liq": "0.00618272",
+        "liqUsd": "0"
+      },
+      "bidx": 0,
+      "exid": 7930,
+      "exn": "PancakeSwap v3 (Arbitrum)",
+      "liqUsd": "54.822368212057069995",
+      "fa": "0x0bfbcf9fa4f9c56b0f40a671ad40e0805a091865",
+      "mi": false
+    },
+    {
+      "addr": "0x0b0e4428d9630d185c4f38b2464e179df293b8f653b16baed9b23e5320bb1b59",
+      "v24": "0",
+      "pubAt": "1767519895000",
+      "t0": {
+        "addr": "0x6b2a01a5f79deb4c2f3c0eda7b01df456fbd726a",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/36175.png",
+        "n": "uniBTC",
+        "sym": "uniBTC",
+        "liq": "0.00055149",
+        "liqUsd": "0"
+      },
+      "t1": {
+        "addr": "0xfd086bc7cd5c481dcc9c85ebe478a1c0b69fcbb9",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/825.png",
+        "n": "USD₮0",
+        "sym": "USD₮0",
+        "liq": "49.020703",
+        "liqUsd": "49.010949391499314673"
+      },
+      "bidx": 0,
+      "exid": 11950,
+      "exn": "Uniswap v4 (Arbitrum)",
+      "liqUsd": "49.010949391499314673",
+      "fa": "0x360e68faccca8ca495c1b759fd9eee466db9fb32",
+      "mi": false
+    },
+    {
+      "addr": "0xd9db577477801768543ed2a6851e5ef7c4687a8d",
+      "v24": "0",
+      "pubAt": "1727379218000",
+      "t0": {
+        "addr": "0x2f2a2543b76a4166549f7aab2e75bef0aefc5b0f",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3717.png",
+        "n": "Wrapped BTC",
+        "sym": "WBTC",
+        "liq": "0.00009344",
+        "liqUsd": "5.849461563869838266"
+      },
+      "t1": {
+        "addr": "0x6b2a01a5f79deb4c2f3c0eda7b01df456fbd726a",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/36175.png",
+        "n": "uniBTC",
+        "sym": "uniBTC",
+        "liq": "0.00015511",
+        "liqUsd": "0"
+      },
+      "bidx": 0,
+      "exid": 7475,
+      "exn": "Camelot v3",
+      "liqUsd": "5.849461563869838266",
+      "fa": "0x1a3c9b1d2f0529d97f2afc5136cc23e58f1fd35b",
+      "mi": false
+    },
+    {
+      "addr": "0x539e493ca4068a24b79ad102fc201d9546852f4e",
+      "v24": "0",
+      "pubAt": "1726124068000",
+      "t0": {
+        "addr": "0x2f2a2543b76a4166549f7aab2e75bef0aefc5b0f",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3717.png",
+        "n": "Wrapped BTC",
+        "sym": "WBTC",
+        "liq": "0.00008404",
+        "liqUsd": "5.820977389205900416"
+      },
+      "t1": {
+        "addr": "0x6b2a01a5f79deb4c2f3c0eda7b01df456fbd726a",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/36175.png",
+        "n": "uniBTC",
+        "sym": "uniBTC",
+        "liq": "0.00017695",
+        "liqUsd": "0"
+      },
+      "bidx": 0,
+      "exid": 7066,
+      "exn": "Ramses v2",
+      "liqUsd": "5.820977389205900416",
+      "fa": "0xaa2cd7477c451e703f3b9ba5663334914763edf8",
+      "mi": false
+    },
+    {
+      "addr": "0x6ec11a38147caf67e0f46ce4363a4b07d7da0117",
+      "v24": "0",
+      "pubAt": "1726731369000",
+      "t0": {
+        "addr": "0x2f2a2543b76a4166549f7aab2e75bef0aefc5b0f",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3717.png",
+        "n": "Wrapped BTC",
+        "sym": "WBTC",
+        "liq": "0.00012163",
+        "liqUsd": "5.800768640105117105"
+      },
+      "t1": {
+        "addr": "0x6b2a01a5f79deb4c2f3c0eda7b01df456fbd726a",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/36175.png",
+        "n": "uniBTC",
+        "sym": "uniBTC",
+        "liq": "0.00688735",
+        "liqUsd": "0"
+      },
+      "bidx": 0,
+      "exid": 1478,
+      "exn": "Uniswap v3 (Arbitrum)",
+      "liqUsd": "5.800768640105117105",
+      "fa": "0x1f98431c8ad98523631ae4a59f267346ea31f984",
+      "mi": false
+    },
+    {
+      "addr": "0xafb8ad917114e4758c3dcc02945503d6e821fb8b",
+      "pubAt": "1738763615000",
+      "t0": {
+        "addr": "0x2f2a2543b76a4166549f7aab2e75bef0aefc5b0f",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3717.png",
+        "n": "Wrapped BTC",
+        "sym": "WBTC",
+        "liq": "0.00000004",
+        "liqUsd": "0.004154353428599676"
+      },
+      "t1": {
+        "addr": "0x6b2a01a5f79deb4c2f3c0eda7b01df456fbd726a",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/36175.png",
+        "n": "uniBTC",
+        "sym": "uniBTC",
+        "liq": "0.00000006",
+        "liqUsd": "0"
+      },
+      "bidx": 0,
+      "exid": 1478,
+      "exn": "Uniswap v3 (Arbitrum)",
+      "liqUsd": "0.004154353428599676",
+      "fa": "0x1f98431c8ad98523631ae4a59f267346ea31f984",
+      "mi": false
+    }
+  ],
+  "status": {
+    "timestamp": "2026-12-09T16:41:44.368Z",
+    "error_code": "0",
+    "error_message": "",
+    "elapsed": 215,
+    "credit_count": 1
+  }
+}

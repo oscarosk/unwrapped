@@ -1,0 +1,534 @@
+{
+  "data": [
+    {
+      "addr": "CeaZcxBNLpJWtxzt58qQmfMBtJY8pQLvursXTJYGQpbN",
+      "v24": "3375540.166453173504256604",
+      "pubAt": "1731003605000",
+      "t0": {
+        "addr": "cbbtcf3aa214zXHbiAZQwf4122FBYbraNdFqgw4iMij",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/32994.png",
+        "n": "Coinbase Wrapped BTC",
+        "sym": "cbBTC",
+        "liq": "25.91837641",
+        "liqUsd": "1317294.224209806043001195"
+      },
+      "t1": {
+        "addr": "So11111111111111111111111111111111111111112",
+        "lg": "https://dex-static.sintral.io/token-logo/16/So11111111111111111111111111111111111111112/1766048405124.jpeg",
+        "n": "Wrapped SOL",
+        "sym": "wSOL",
+        "liq": "44327.011452318",
+        "liqUsd": "2761425.900526125098803156"
+      },
+      "bidx": 0,
+      "exid": 1426,
+      "exn": "Orca",
+      "liqUsd": "4078720.124735931141804351",
+      "fa": "whirLbMiicVdio4qvUfM5KAg6Ct8VwpYzGff3uctyCc",
+      "top": true,
+      "mi": false
+    },
+    {
+      "addr": "HxA6SKW5qA4o12fjVgTpXdq2YnZ5Zv1s7SB4FFomsyLM",
+      "v24": "13171271.603544860460480844",
+      "pubAt": "1731014840000",
+      "t0": {
+        "addr": "cbbtcf3aa214zXHbiAZQwf4122FBYbraNdFqgw4iMij",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/32994.png",
+        "n": "Coinbase Wrapped BTC",
+        "sym": "cbBTC",
+        "liq": "38.42924071",
+        "liqUsd": "1949867.973228547953950978"
+      },
+      "t1": {
+        "addr": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3408.png",
+        "n": "USD Coin",
+        "sym": "USDC",
+        "liq": "946077.48875",
+        "liqUsd": "946080.135773618898325076"
+      },
+      "bidx": 0,
+      "exid": 1426,
+      "exn": "Orca",
+      "liqUsd": "2895948.109002166852276054",
+      "fa": "whirLbMiicVdio4qvUfM5KAg6Ct8VwpYzGff3uctyCc",
+      "top": true,
+      "mi": false
+    },
+    {
+      "addr": "7wrbZ3oe5sZiFHvkSqD2xBvsLkctuJcpjsTUCeFxvRcp",
+      "v24": "0",
+      "pubAt": "1764558201000",
+      "t0": {
+        "addr": "3orqhCKM5admbcHkHQhRAEKbXhUT5VPgsQqz7fBa6QdF",
+        "lg": "https://bin.bnbstatic.com/images/web3-data/public/token/logos/2C41B4EF85FE764C853E63ACFC35CF62.jpg",
+        "n": "Fire Bitcoin",
+        "sym": "FBTC",
+        "liq": "17.51012254",
+        "liqUsd": "823082.314801171284123915"
+      },
+      "t1": {
+        "addr": "cbbtcf3aa214zXHbiAZQwf4122FBYbraNdFqgw4iMij",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/32994.png",
+        "n": "Coinbase Wrapped BTC",
+        "sym": "cbBTC",
+        "liq": "20.29815585",
+        "liqUsd": "951524.974797446096042171"
+      },
+      "bidx": 0,
+      "exid": 1426,
+      "exn": "Orca",
+      "liqUsd": "1774607.289598617380166085",
+      "fa": "whirLbMiicVdio4qvUfM5KAg6Ct8VwpYzGff3uctyCc",
+      "top": true,
+      "mi": false
+    },
+    {
+      "addr": "7ubS3GccjhQY99AYNKXjNJqnXjaokEdfdV915xnCb96r",
+      "v24": "4858607.1558801491385295",
+      "pubAt": "1731019707000",
+      "t0": {
+        "addr": "cbbtcf3aa214zXHbiAZQwf4122FBYbraNdFqgw4iMij",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/32994.png",
+        "n": "Coinbase Wrapped BTC",
+        "sym": "cbBTC",
+        "liq": "7.892036",
+        "liqUsd": "400682.873769254231464381"
+      },
+      "t1": {
+        "addr": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3408.png",
+        "n": "USD Coin",
+        "sym": "USDC",
+        "liq": "910586.888173",
+        "liqUsd": "910508.69108066474487406"
+      },
+      "bidx": 0,
+      "exid": 9882,
+      "exn": "Meteora DLMM",
+      "liqUsd": "1311191.56484991897633844",
+      "fa": "LBUZKhRxPF3XUpBCjp4YzTKgLccjZhTSDM9YuVaPwxo",
+      "top": true,
+      "mi": false
+    },
+    {
+      "addr": "4v8ufj8Hj7UvFgtofQJAtzUud5xomwZfEqfCTHZ4wM72",
+      "v24": "9286536.921391679945486598",
+      "pubAt": "1733712690000",
+      "t0": {
+        "addr": "3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
+        "lg": "https://bin.bnbstatic.com/images/web3-data/public/token/logos/034447FCA6E0DE22BDC6F23A02D1353F.png",
+        "n": "Wrapped BTC (Wormhole)",
+        "sym": "WBTC",
+        "liq": "14.27139016",
+        "liqUsd": "725152.332121282898694151"
+      },
+      "t1": {
+        "addr": "cbbtcf3aa214zXHbiAZQwf4122FBYbraNdFqgw4iMij",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/32994.png",
+        "n": "Coinbase Wrapped BTC",
+        "sym": "cbBTC",
+        "liq": "6.53102977",
+        "liqUsd": "331890.853135370585011931"
+      },
+      "bidx": 0,
+      "exid": 1426,
+      "exn": "Orca",
+      "liqUsd": "1057043.185256653483706081",
+      "fa": "whirLbMiicVdio4qvUfM5KAg6Ct8VwpYzGff3uctyCc",
+      "top": true,
+      "mi": false
+    },
+    {
+      "addr": "9Gx2jRszQQxTrExaoLxztgwsbMcWSVLRBsXGojHHAQo7",
+      "v24": "2183960.933473115714174721",
+      "t0": {
+        "addr": "cbbtcf3aa214zXHbiAZQwf4122FBYbraNdFqgw4iMij",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/32994.png",
+        "n": "Coinbase Wrapped BTC",
+        "sym": "cbBTC",
+        "liq": "6.45915315",
+        "liqUsd": "328285.278986465049746399"
+      },
+      "t1": {
+        "addr": "So11111111111111111111111111111111111111112",
+        "lg": "https://dex-static.sintral.io/token-logo/16/So11111111111111111111111111111111111111112/1766048405124.jpeg",
+        "n": "Wrapped SOL",
+        "sym": "wSOL",
+        "liq": "7517.813285308",
+        "liqUsd": "468334.851396423449819093"
+      },
+      "bidx": 0,
+      "exid": 32230,
+      "exn": "PancakeSwap (Solana)",
+      "liqUsd": "796620.130382888499565492",
+      "fa": "HpNfyc2Saw7RKkQd8nEL4khUcuPhQ7WwY1B2qjx8jxFq",
+      "top": true,
+      "mi": false
+    },
+    {
+      "addr": "CgurzM8AZeWbxS7yDkRr3uMWxvTqtVTtpjwtr8aZVjcQ",
+      "v24": "9225.945764062646734852",
+      "t0": {
+        "addr": "cbbtcf3aa214zXHbiAZQwf4122FBYbraNdFqgw4iMij",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/32994.png",
+        "n": "Coinbase Wrapped BTC",
+        "sym": "cbBTC",
+        "liq": "0.03649557",
+        "liqUsd": "1854.43007111444469838"
+      },
+      "t1": {
+        "addr": "So11111111111111111111111111111111111111112",
+        "lg": "https://dex-static.sintral.io/token-logo/16/So11111111111111111111111111111111111111112/1766048405124.jpeg",
+        "n": "Wrapped SOL",
+        "sym": "wSOL",
+        "liq": "8678.666064358",
+        "liqUsd": "540652.324902156186200023"
+      },
+      "bidx": 0,
+      "exid": 32230,
+      "exn": "PancakeSwap (Solana)",
+      "liqUsd": "542506.754973270630898403",
+      "fa": "HpNfyc2Saw7RKkQd8nEL4khUcuPhQ7WwY1B2qjx8jxFq",
+      "top": true,
+      "mi": false
+    },
+    {
+      "addr": "2gdjgchz31VdaAxmERiAbTAJbzAtGBei7LAwAMV45P1M",
+      "v24": "20252.067169824836477848",
+      "t0": {
+        "addr": "cbbtcf3aa214zXHbiAZQwf4122FBYbraNdFqgw4iMij",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/32994.png",
+        "n": "Coinbase Wrapped BTC",
+        "sym": "cbBTC",
+        "liq": "9.52536461",
+        "liqUsd": "481127.014605089532297393"
+      },
+      "t1": {
+        "addr": "LBTCgU4b3wsFKsPwBn1rRZDx5DoFutM6RPiEt1TPDsY",
+        "lg": "https://bin.bnbstatic.com/images/web3-data/public/token/logos/D0946C6D80310EACECF1A9E878D2804B.png",
+        "n": "Lombard Staked BTC",
+        "sym": "LBTC",
+        "liq": "0.48278895",
+        "liqUsd": "24413.09574801514865342"
+      },
+      "bidx": 0,
+      "exid": 9882,
+      "exn": "Meteora DLMM",
+      "liqUsd": "505540.110353104680950813",
+      "fa": "LBUZKhRxPF3XUpBCjp4YzTKgLccjZhTSDM9YuVaPwxo",
+      "top": true,
+      "mi": false
+    },
+    {
+      "addr": "D2Re5cigvHjWncpmGsBZCioj9PUAS6hJoTsiA7uxgyhn",
+      "v24": "184763.138570909306377769",
+      "t0": {
+        "addr": "27G8MtK7VtTcCHkpASjSDdkWWYfoqT6ggEuKidVJidD4",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/28853.png",
+        "n": "Jupiter Perps LP",
+        "sym": "JLP",
+        "liq": "70786.307832",
+        "liqUsd": "239877.709465359939767519"
+      },
+      "t1": {
+        "addr": "cbbtcf3aa214zXHbiAZQwf4122FBYbraNdFqgw4iMij",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/32994.png",
+        "n": "Coinbase Wrapped BTC",
+        "sym": "cbBTC",
+        "liq": "3.40469424",
+        "liqUsd": "172422.686985480382232549"
+      },
+      "bidx": 0,
+      "exid": 1426,
+      "exn": "Orca",
+      "liqUsd": "412300.396450840322000068",
+      "fa": "whirLbMiicVdio4qvUfM5KAg6Ct8VwpYzGff3uctyCc",
+      "top": true,
+      "mi": false
+    },
+    {
+      "addr": "53oyyjgybx6dH7i5aGeKfBUi3xPJQDeBkaENPri57x2H",
+      "v24": "351816.781697396990616999",
+      "pubAt": "1731006950000",
+      "t0": {
+        "addr": "3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
+        "lg": "https://bin.bnbstatic.com/images/web3-data/public/token/logos/034447FCA6E0DE22BDC6F23A02D1353F.png",
+        "n": "Wrapped BTC (Wormhole)",
+        "sym": "WBTC",
+        "liq": "1.93492887",
+        "liqUsd": "98298.77688863329127274"
+      },
+      "t1": {
+        "addr": "cbbtcf3aa214zXHbiAZQwf4122FBYbraNdFqgw4iMij",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/32994.png",
+        "n": "Coinbase Wrapped BTC",
+        "sym": "cbBTC",
+        "liq": "2.34966262",
+        "liqUsd": "119427.846675511797128426"
+      },
+      "bidx": 0,
+      "exid": 9882,
+      "exn": "Meteora DLMM",
+      "liqUsd": "217726.623564145088401165",
+      "fa": "LBUZKhRxPF3XUpBCjp4YzTKgLccjZhTSDM9YuVaPwxo",
+      "top": true,
+      "mi": false
+    },
+    {
+      "addr": "9NkuAWB4LgCVFV77omEkJEjXqgV5PGupwMTu3B3pBRhc",
+      "v24": "0",
+      "t0": {
+        "addr": "cbbtcf3aa214zXHbiAZQwf4122FBYbraNdFqgw4iMij",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/32994.png",
+        "n": "Coinbase Wrapped BTC",
+        "sym": "cbBTC",
+        "liq": "3.55084899",
+        "liqUsd": "268554.674081866682025119"
+      },
+      "t1": {
+        "addr": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3408.png",
+        "n": "USD Coin",
+        "sym": "USDC",
+        "liq": "3797268.860274",
+        "liqUsd": "3796380.716961324319994069"
+      },
+      "bidx": 0,
+      "exid": 33165,
+      "exn": "Tessera V",
+      "liqUsd": "4064935.391043191002019188",
+      "fa": "TessVdML9pBGgG9yGks7o4HewRaXVAMuoVj4x83GLQH",
+      "mi": false
+    },
+    {
+      "addr": "9nfqrkAfinRmCwg5hwBtrqUsz6qd93i8uqpuF9iyq1i9",
+      "v24": "0",
+      "pubAt": "1766837659000",
+      "t0": {
+        "addr": "75ncuwouFAcCsBUqFRyc83BxkYnVyvepwhrbvYQSPiFi",
+        "lg": "https://ipfs.sintral.me/cdn-cgi/image/width=480,quality=100,format=webp/url/https%3A%2F%2Fipfs.sintral.me%2Fcdn-cgi%2Fimage%2Fwidth%3D480%2Cquality%3D100%2Cformat%3Dwebp%2Fipfs%2FQmbLkArMhFSZte2uwsycv185p6N9AJTx7QMBn7eFMCzzpr",
+        "n": "Βіtсօіn",
+        "sym": "ΒΤⅭ",
+        "liq": "14.9638",
+        "liqUsd": "1322287.1836323484843"
+      },
+      "t1": {
+        "addr": "cbbtcf3aa214zXHbiAZQwf4122FBYbraNdFqgw4iMij",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/32994.png",
+        "n": "Coinbase Wrapped BTC",
+        "sym": "cbBTC",
+        "liq": "0.03924264",
+        "liqUsd": "3446.3510093457668378"
+      },
+      "bidx": 0,
+      "exid": 9882,
+      "exn": "Meteora DLMM",
+      "liqUsd": "1325733.5346416942511",
+      "fa": "LBUZKhRxPF3XUpBCjp4YzTKgLccjZhTSDM9YuVaPwxo",
+      "mi": false
+    },
+    {
+      "addr": "EiZTr2TCBdHEQXb8iLFHq8z7PyT3haAMFogbujct6M9a",
+      "v24": "0",
+      "t0": {
+        "addr": "3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
+        "lg": "https://bin.bnbstatic.com/images/web3-data/public/token/logos/034447FCA6E0DE22BDC6F23A02D1353F.png",
+        "n": "Wrapped BTC (Wormhole)",
+        "sym": "WBTC",
+        "liq": "3.93560691",
+        "liqUsd": "410299.48082385109913"
+      },
+      "t1": {
+        "addr": "cbbtcf3aa214zXHbiAZQwf4122FBYbraNdFqgw4iMij",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/32994.png",
+        "n": "Coinbase Wrapped BTC",
+        "sym": "cbBTC",
+        "liq": "2.41819463",
+        "liqUsd": "252177.59585798443692"
+      },
+      "bidx": 0,
+      "liqUsd": "662477.07668183553605",
+      "fa": "swapNyd8XiQwJ6ianp9snpu4brUqFxadzvHebnAXjJZ",
+      "mi": false
+    },
+    {
+      "addr": "Fup3R67MPYwiuKWAvh14CmPnykyE7bPZCd1DkZ7hUm5J",
+      "v24": "0",
+      "t0": {
+        "addr": "3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
+        "lg": "https://bin.bnbstatic.com/images/web3-data/public/token/logos/034447FCA6E0DE22BDC6F23A02D1353F.png",
+        "n": "Wrapped BTC (Wormhole)",
+        "sym": "WBTC",
+        "liq": "3.93031648",
+        "liqUsd": "409309.19075905146372"
+      },
+      "t1": {
+        "addr": "cbbtcf3aa214zXHbiAZQwf4122FBYbraNdFqgw4iMij",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/32994.png",
+        "n": "Coinbase Wrapped BTC",
+        "sym": "cbBTC",
+        "liq": "2.42613181",
+        "liqUsd": "252740.14590469176295"
+      },
+      "bidx": 0,
+      "liqUsd": "662049.33666374322667",
+      "fa": "swapNyd8XiQwJ6ianp9snpu4brUqFxadzvHebnAXjJZ",
+      "mi": false
+    },
+    {
+      "addr": "EFGUzqsqPMDWccpWi86VYz8fu1akeXhZhy1UmHqgTCMQ",
+      "t0": {
+        "addr": "3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
+        "lg": "https://bin.bnbstatic.com/images/web3-data/public/token/logos/034447FCA6E0DE22BDC6F23A02D1353F.png",
+        "n": "Wrapped BTC (Wormhole)",
+        "sym": "WBTC",
+        "liq": "1.64502496",
+        "liqUsd": "180862.57560860571043"
+      },
+      "t1": {
+        "addr": "cbbtcf3aa214zXHbiAZQwf4122FBYbraNdFqgw4iMij",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/32994.png",
+        "n": "Coinbase Wrapped BTC",
+        "sym": "cbBTC",
+        "liq": "3.06744664",
+        "liqUsd": "337373.16239452166547"
+      },
+      "bidx": 0,
+      "liqUsd": "518235.7380031273759",
+      "fa": "swapNyd8XiQwJ6ianp9snpu4brUqFxadzvHebnAXjJZ",
+      "mi": false
+    },
+    {
+      "addr": "HW1Waa2PxsPBgPhXREFJJ8BUfQept5pVHzicfTMNBCYh",
+      "v24": "0",
+      "t0": {
+        "addr": "21BTCo9hWHjGYYUQQLqjLgDBxjcn8vDt4Zic7TB3UbNE",
+        "lg": "https://bin.bnbstatic.com/images/web3-data/public/token/logos/225B34A47A8585B23220C610FEE3CFE5.png",
+        "n": "21.co Wrapped Bitcoin",
+        "sym": "21BTC",
+        "liq": "0.34421792",
+        "liqUsd": "35701.180142808242885"
+      },
+      "t1": {
+        "addr": "cbbtcf3aa214zXHbiAZQwf4122FBYbraNdFqgw4iMij",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/32994.png",
+        "n": "Coinbase Wrapped BTC",
+        "sym": "cbBTC",
+        "liq": "3.9762913",
+        "liqUsd": "413860.40564425261021"
+      },
+      "bidx": 0,
+      "liqUsd": "449561.5857870608531",
+      "fa": "swapNyd8XiQwJ6ianp9snpu4brUqFxadzvHebnAXjJZ",
+      "mi": false
+    },
+    {
+      "addr": "AWVGmTvNCGiqHFzjmBe4pLkkWm3he7aB8FeNqqfUSVXx",
+      "v24": "0",
+      "t0": {
+        "addr": "cbbtcf3aa214zXHbiAZQwf4122FBYbraNdFqgw4iMij",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/32994.png",
+        "n": "Coinbase Wrapped BTC",
+        "sym": "cbBTC",
+        "liq": "1.00106825",
+        "liqUsd": "106023.99809462660815"
+      },
+      "t1": {
+        "addr": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3408.png",
+        "n": "USD Coin",
+        "sym": "USDC",
+        "liq": "157435.995069",
+        "liqUsd": "157421.10526435137002"
+      },
+      "bidx": 0,
+      "liqUsd": "263445.10335897797817",
+      "fa": "ZERor4xhbUycZ6gb9ntrhqscUcZmAbQDjEAtCf4hbZY",
+      "mi": false
+    },
+    {
+      "addr": "4o9kDwyuBhcCF6mmp78HZHPc5Kdw1AmcSwBpcdyQhZvT",
+      "v24": "0",
+      "t0": {
+        "addr": "cbbtcf3aa214zXHbiAZQwf4122FBYbraNdFqgw4iMij",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/32994.png",
+        "n": "Coinbase Wrapped BTC",
+        "sym": "cbBTC",
+        "liq": "1.93321165",
+        "liqUsd": "124007.771845483812519546"
+      },
+      "t1": {
+        "addr": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3408.png",
+        "n": "USD Coin",
+        "sym": "USDC",
+        "liq": "104398.34656",
+        "liqUsd": "104389.150402678416459146"
+      },
+      "bidx": 0,
+      "liqUsd": "228396.922248162228978691",
+      "fa": "SoLFiHG9TfgtdUXUjWAxi3LtvYuFyDLVhBWxdMZxyCe",
+      "mi": false
+    },
+    {
+      "addr": "HDhWhQCBrSh9xNWmNtsTi86eWj3yCoEiaRodjgNydo1b",
+      "v24": "4312278.25347715887975843",
+      "pubAt": "1769763554000",
+      "t0": {
+        "addr": "cbbtcf3aa214zXHbiAZQwf4122FBYbraNdFqgw4iMij",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/32994.png",
+        "n": "Coinbase Wrapped BTC",
+        "sym": "cbBTC",
+        "liq": "1.05866942",
+        "liqUsd": "53795.535166002851968894"
+      },
+      "t1": {
+        "addr": "So11111111111111111111111111111111111111112",
+        "lg": "https://dex-static.sintral.io/token-logo/16/So11111111111111111111111111111111111111112/1766048405124.jpeg",
+        "n": "Wrapped SOL",
+        "sym": "wSOL",
+        "liq": "2308.143076393",
+        "liqUsd": "143790.471248867595302817"
+      },
+      "bidx": 0,
+      "exid": 9882,
+      "exn": "Meteora DLMM",
+      "liqUsd": "197586.006414870447271711",
+      "fa": "LBUZKhRxPF3XUpBCjp4YzTKgLccjZhTSDM9YuVaPwxo",
+      "mi": false
+    },
+    {
+      "addr": "2QEaskXh29Nj8TBdCyqfkcq2tmQPp1G9hhPTGb8wJVkp",
+      "v24": "0",
+      "t0": {
+        "addr": "cbbtcf3aa214zXHbiAZQwf4122FBYbraNdFqgw4iMij",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/32994.png",
+        "n": "Coinbase Wrapped BTC",
+        "sym": "cbBTC",
+        "liq": "0.97751685",
+        "liqUsd": "63372.954098513206106"
+      },
+      "t1": {
+        "addr": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3408.png",
+        "n": "USD Coin",
+        "sym": "USDC",
+        "liq": "133687.39002",
+        "liqUsd": "133627.63165923332645"
+      },
+      "bidx": 0,
+      "liqUsd": "197000.58575774653256",
+      "fa": "ZERor4xhbUycZ6gb9ntrhqscUcZmAbQDjEAtCf4hbZY",
+      "mi": false
+    }
+  ],
+  "status": {
+    "timestamp": "2026-12-09T16:41:06.854Z",
+    "error_code": "0",
+    "error_message": "",
+    "elapsed": 232,
+    "credit_count": 1
+  }
+}

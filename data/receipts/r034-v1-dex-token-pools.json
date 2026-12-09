@@ -1,0 +1,552 @@
+{
+  "data": [
+    {
+      "addr": "0x2f5e87c9312fa29aed5c179e456625d79015299c",
+      "v24": "20735181.627424621930052549",
+      "t0": {
+        "addr": "0x2f2a2543b76a4166549f7aab2e75bef0aefc5b0f",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3717.png",
+        "n": "Wrapped BTC",
+        "sym": "WBTC",
+        "liq": "142.15673768",
+        "liqUsd": "7224541.215781620434113415"
+      },
+      "t1": {
+        "addr": "0x82af49447d8a07e3bd95bd0d56f35241523fbab1",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/2396.png",
+        "n": "Wrapped Ether",
+        "sym": "WETH",
+        "liq": "5397.122209056372298487",
+        "liqUsd": "8192161.609289260536706337"
+      },
+      "bidx": 0,
+      "exid": 1478,
+      "exn": "Uniswap v3 (Arbitrum)",
+      "liqUsd": "15416702.825070880970819752",
+      "fa": "0x1f98431c8ad98523631ae4a59f267346ea31f984",
+      "top": true,
+      "mi": false
+    },
+    {
+      "addr": "0x0e4831319a50228b9e450861297ab92dee15b44f",
+      "v24": "7715629.430619723482712426",
+      "t0": {
+        "addr": "0x2f2a2543b76a4166549f7aab2e75bef0aefc5b0f",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3717.png",
+        "n": "Wrapped BTC",
+        "sym": "WBTC",
+        "liq": "45.99543453",
+        "liqUsd": "2332578.491065684739614877"
+      },
+      "t1": {
+        "addr": "0xaf88d065e77c8cc2239327c5edb3a432268e5831",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3408.png",
+        "n": "USD Coin",
+        "sym": "USDC",
+        "liq": "1313336.438853",
+        "liqUsd": "1313223.655446924058722626"
+      },
+      "bidx": 0,
+      "exid": 1478,
+      "exn": "Uniswap v3 (Arbitrum)",
+      "liqUsd": "3645802.146512608798337502",
+      "fa": "0x1f98431c8ad98523631ae4a59f267346ea31f984",
+      "top": true,
+      "mi": false
+    },
+    {
+      "addr": "0x42a4755709dd1bbfe959b3dea7200d4cb4f357d1",
+      "v24": "42395.781576865260047352",
+      "pubAt": "1754301211000",
+      "t0": {
+        "addr": "0x2f2a2543b76a4166549f7aab2e75bef0aefc5b0f",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3717.png",
+        "n": "Wrapped BTC",
+        "sym": "WBTC",
+        "liq": "21.74962557",
+        "liqUsd": "1080930.151297039413297011"
+      },
+      "t1": {
+        "addr": "0x45d9831d8751b2325f3dbf48db748723726e1c8c",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/33342.png",
+        "n": "EverValueCoin",
+        "sym": "EVA",
+        "liq": "64454.393853799058041129",
+        "liqUsd": "2031346.141897357469296286"
+      },
+      "bidx": 0,
+      "exid": 1478,
+      "exn": "Uniswap v3 (Arbitrum)",
+      "liqUsd": "3112276.293194396882593297",
+      "fa": "0x1f98431c8ad98523631ae4a59f267346ea31f984",
+      "top": true,
+      "mi": false
+    },
+    {
+      "addr": "0x5969efdde3cf5c0d9a88ae51e47d721096a97203",
+      "v24": "3859815.810701926277048288",
+      "t0": {
+        "addr": "0x2f2a2543b76a4166549f7aab2e75bef0aefc5b0f",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3717.png",
+        "n": "Wrapped BTC",
+        "sym": "WBTC",
+        "liq": "39.52032985",
+        "liqUsd": "2003959.837512523071218984"
+      },
+      "t1": {
+        "addr": "0xfd086bc7cd5c481dcc9c85ebe478a1c0b69fcbb9",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/825.png",
+        "n": "USD₮0",
+        "sym": "USD₮0",
+        "liq": "518714.533472",
+        "liqUsd": "518478.04270134373049539"
+      },
+      "bidx": 0,
+      "exid": 1478,
+      "exn": "Uniswap v3 (Arbitrum)",
+      "liqUsd": "2522437.880213866801714373",
+      "fa": "0x1f98431c8ad98523631ae4a59f267346ea31f984",
+      "top": true,
+      "mi": false
+    },
+    {
+      "addr": "0x80c735c5a0222241f211b3edb8df2ccefad94553ec18f1c29143f0399c78f500",
+      "v24": "1013830.476948050515622773",
+      "pubAt": "1738175619000",
+      "t0": {
+        "addr": "0x2f2a2543b76a4166549f7aab2e75bef0aefc5b0f",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3717.png",
+        "n": "Wrapped BTC",
+        "sym": "WBTC",
+        "liq": "25.1373252",
+        "liqUsd": "1274707.835225917913285868"
+      },
+      "t1": {
+        "addr": "0xaf88d065e77c8cc2239327c5edb3a432268e5831",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3408.png",
+        "n": "USD Coin",
+        "sym": "USDC",
+        "liq": "1112167.480259",
+        "liqUsd": "1112174.924354521848782509"
+      },
+      "bidx": 0,
+      "exid": 11950,
+      "exn": "Uniswap v4 (Arbitrum)",
+      "liqUsd": "2386882.759580439762068377",
+      "fa": "0x360e68faccca8ca495c1b759fd9eee466db9fb32",
+      "top": true,
+      "mi": false
+    },
+    {
+      "addr": "0x87258b75824906c350fe0175af168ed137cb3c91af558269667c005cc746b9d5",
+      "v24": "5763.181283539146408143",
+      "pubAt": "1741891687000",
+      "t0": {
+        "addr": "0x2f2a2543b76a4166549f7aab2e75bef0aefc5b0f",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3717.png",
+        "n": "Wrapped BTC",
+        "sym": "WBTC",
+        "liq": "4.68893839",
+        "liqUsd": "233034.581078776539064412"
+      },
+      "t1": {
+        "addr": "0x45d9831d8751b2325f3dbf48db748723726e1c8c",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/33342.png",
+        "n": "EverValueCoin",
+        "sym": "EVA",
+        "liq": "25663.492302787991006056",
+        "liqUsd": "808561.035049798537703861"
+      },
+      "bidx": 0,
+      "exid": 11950,
+      "exn": "Uniswap v4 (Arbitrum)",
+      "liqUsd": "1041595.616128575076768273",
+      "fa": "0x360e68faccca8ca495c1b759fd9eee466db9fb32",
+      "top": true,
+      "mi": false
+    },
+    {
+      "addr": "0x9b42809aaae8d088ee01fe637e948784730f0386",
+      "v24": "1984558.328233292536732965",
+      "pubAt": "1732183340000",
+      "t0": {
+        "addr": "0x2f2a2543b76a4166549f7aab2e75bef0aefc5b0f",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3717.png",
+        "n": "Wrapped BTC",
+        "sym": "WBTC",
+        "liq": "10.54993181",
+        "liqUsd": "534820.01393475738411088"
+      },
+      "t1": {
+        "addr": "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/32994.png",
+        "n": "Coinbase Wrapped BTC",
+        "sym": "cbBTC",
+        "liq": "8.95033288",
+        "liqUsd": "454228.233432161488844769"
+      },
+      "bidx": 0,
+      "exid": 1478,
+      "exn": "Uniswap v3 (Arbitrum)",
+      "liqUsd": "989048.247366918872955649",
+      "fa": "0x1f98431c8ad98523631ae4a59f267346ea31f984",
+      "top": true,
+      "mi": false
+    },
+    {
+      "addr": "0x70bf44c3a9b6b047bf60e5a05968225dbf3d6a5b9e8a95a73727e48921e889c1",
+      "v24": "6601.275571296344150303",
+      "pubAt": "1738182500000",
+      "t0": {
+        "addr": "0x2f2a2543b76a4166549f7aab2e75bef0aefc5b0f",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3717.png",
+        "n": "Wrapped BTC",
+        "sym": "WBTC",
+        "liq": "8.13879312",
+        "liqUsd": "413877.205404000455230728"
+      },
+      "t1": {
+        "addr": "0xaf88d065e77c8cc2239327c5edb3a432268e5831",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3408.png",
+        "n": "USD Coin",
+        "sym": "USDC",
+        "liq": "560162.534894",
+        "liqUsd": "560187.367231192172929921"
+      },
+      "bidx": 0,
+      "exid": 11950,
+      "exn": "Uniswap v4 (Arbitrum)",
+      "liqUsd": "974064.572635192628160648",
+      "fa": "0x360e68faccca8ca495c1b759fd9eee466db9fb32",
+      "top": true,
+      "mi": false
+    },
+    {
+      "addr": "0x57df9434cab6bc174899287fad42058da712ae85",
+      "v24": "11985.856878882879693292",
+      "pubAt": "1745339491000",
+      "t0": {
+        "addr": "0x2f2a2543b76a4166549f7aab2e75bef0aefc5b0f",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3717.png",
+        "n": "Wrapped BTC",
+        "sym": "WBTC",
+        "liq": "8.1678109",
+        "liqUsd": "412484.341920642557764863"
+      },
+      "t1": {
+        "addr": "0x45d9831d8751b2325f3dbf48db748723726e1c8c",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/33342.png",
+        "n": "EverValueCoin",
+        "sym": "EVA",
+        "liq": "13427.51702047611430296",
+        "liqUsd": "429350.03043311610563087"
+      },
+      "bidx": 0,
+      "exid": 7930,
+      "exn": "PancakeSwap v3 (Arbitrum)",
+      "liqUsd": "841834.372353758663395733",
+      "fa": "0x0bfbcf9fa4f9c56b0f40a671ad40e0805a091865",
+      "top": true,
+      "mi": false
+    },
+    {
+      "addr": "0x8b3781471ab98774c59775df9cc505ce20b36afffd297aef2dc17daafce3b140",
+      "v24": "332124.36421346822826364",
+      "pubAt": "1738356698000",
+      "t0": {
+        "addr": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/1027.png",
+        "n": "Ethereum",
+        "sym": "ETH",
+        "liq": "298.979035895575580919",
+        "liqUsd": "452619.736508015908383832"
+      },
+      "t1": {
+        "addr": "0x2f2a2543b76a4166549f7aab2e75bef0aefc5b0f",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3717.png",
+        "n": "Wrapped BTC",
+        "sym": "WBTC",
+        "liq": "7.26448017",
+        "liqUsd": "368176.164714290375834847"
+      },
+      "bidx": 0,
+      "exid": 11950,
+      "exn": "Uniswap v4 (Arbitrum)",
+      "liqUsd": "820795.901222306284218679",
+      "fa": "0x360e68faccca8ca495c1b759fd9eee466db9fb32",
+      "top": true,
+      "mi": false
+    },
+    {
+      "addr": "0x328d434488f420654de553df518ac4198027ef1a",
+      "v24": "0",
+      "pubAt": "1684954972000",
+      "t0": {
+        "addr": "0x2f2a2543b76a4166549f7aab2e75bef0aefc5b0f",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3717.png",
+        "n": "Wrapped BTC",
+        "sym": "WBTC",
+        "liq": "0.00724256",
+        "liqUsd": "7574850.689741237260021348"
+      },
+      "t1": {
+        "addr": "0x82af49447d8a07e3bd95bd0d56f35241523fbab1",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/2396.png",
+        "n": "Wrapped Ether",
+        "sym": "WETH",
+        "liq": "0",
+        "liqUsd": "0"
+      },
+      "bidx": 0,
+      "exid": 1701,
+      "exn": "KyberSwap Elastic (Arbitrum)",
+      "liqUsd": "7574850.689741237260021348",
+      "fa": "0xc7a590291e07b9fe9e64b86c58fd8fc764308c4a",
+      "mi": false
+    },
+    {
+      "addr": "0x4bfc22a4da7f31f8a912a79a7e44a822398b4390",
+      "v24": "2315004.89620761575709979",
+      "pubAt": "1713943834000",
+      "t0": {
+        "addr": "0x2f2a2543b76a4166549f7aab2e75bef0aefc5b0f",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3717.png",
+        "n": "Wrapped BTC",
+        "sym": "WBTC",
+        "liq": "4.69108065",
+        "liqUsd": "238404.617628679007005318"
+      },
+      "t1": {
+        "addr": "0x82af49447d8a07e3bd95bd0d56f35241523fbab1",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/2396.png",
+        "n": "Wrapped Ether",
+        "sym": "WETH",
+        "liq": "223.297599038919665984",
+        "liqUsd": "338938.039094900445220585"
+      },
+      "bidx": 0,
+      "exid": 7930,
+      "exn": "PancakeSwap v3 (Arbitrum)",
+      "liqUsd": "577342.656723579452225903",
+      "fa": "0x0bfbcf9fa4f9c56b0f40a671ad40e0805a091865",
+      "mi": false
+    },
+    {
+      "addr": "0x149e36e72726e0bcea5c59d40df2c43f60f5a22d",
+      "v24": "56361.384666020728517521",
+      "t0": {
+        "addr": "0x2f2a2543b76a4166549f7aab2e75bef0aefc5b0f",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3717.png",
+        "n": "Wrapped BTC",
+        "sym": "WBTC",
+        "liq": "2.25636144",
+        "liqUsd": "115136.332872680171164901"
+      },
+      "t1": {
+        "addr": "0x82af49447d8a07e3bd95bd0d56f35241523fbab1",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/2396.png",
+        "n": "Wrapped Ether",
+        "sym": "WETH",
+        "liq": "265.910975478164899188",
+        "liqUsd": "404706.683432008506932038"
+      },
+      "bidx": 0,
+      "exid": 1478,
+      "exn": "Uniswap v3 (Arbitrum)",
+      "liqUsd": "519843.016304688678096939",
+      "fa": "0x1f98431c8ad98523631ae4a59f267346ea31f984",
+      "mi": false
+    },
+    {
+      "addr": "0x6d2ee29f4415ebe8e7c18100894aeacafcdea99e0e92fbbcd155ca0b9d024443",
+      "v24": "6354.783077251894218251",
+      "pubAt": "1745243756000",
+      "t0": {
+        "addr": "0x2f2a2543b76a4166549f7aab2e75bef0aefc5b0f",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3717.png",
+        "n": "Wrapped BTC",
+        "sym": "WBTC",
+        "liq": "4.05307784",
+        "liqUsd": "204891.178126116378352641"
+      },
+      "t1": {
+        "addr": "0x45d9831d8751b2325f3dbf48db748723726e1c8c",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/33342.png",
+        "n": "EverValueCoin",
+        "sym": "EVA",
+        "liq": "7017.433977243451081523",
+        "liqUsd": "223028.474480457741361791"
+      },
+      "bidx": 0,
+      "exid": 11950,
+      "exn": "Uniswap v4 (Arbitrum)",
+      "liqUsd": "427919.652606574119714432",
+      "fa": "0x360e68faccca8ca495c1b759fd9eee466db9fb32",
+      "mi": false
+    },
+    {
+      "addr": "0x5520385bfcf07ec87c4c53a7d8d65595dff69fa4-0x2f2a2543b76a4166549f7aab2e75bef0aefc5b0f-0xaf88d065e77c8cc2239327c5edb3a432268e5831",
+      "v24": "654062.353408656833812566",
+      "t0": {
+        "addr": "0x2f2a2543b76a4166549f7aab2e75bef0aefc5b0f",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3717.png",
+        "n": "Wrapped BTC",
+        "sym": "WBTC",
+        "liq": "5.23173804",
+        "liqUsd": "264817.722279956068776283"
+      },
+      "t1": {
+        "addr": "0xaf88d065e77c8cc2239327c5edb3a432268e5831",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3408.png",
+        "n": "USD Coin",
+        "sym": "USDC",
+        "liq": "117946.753279",
+        "liqUsd": "117944.470545891654966415"
+      },
+      "bidx": 0,
+      "exid": 32910,
+      "exn": "WOOFi (Arbitrum)",
+      "liqUsd": "382762.192825847723742697",
+      "fa": "0x4c4af8dbc524681930a27b2f1af5bcc8062e6fb7",
+      "mi": false
+    },
+    {
+      "addr": "0x960ea3e3c7fb317332d990873d354e18d7645590-0x2f2a2543b76a4166549f7aab2e75bef0aefc5b0f-0x82af49447d8a07e3bd95bd0d56f35241523fbab1",
+      "v24": "6965.214037074966648593",
+      "t0": {
+        "addr": "0x2f2a2543b76a4166549f7aab2e75bef0aefc5b0f",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3717.png",
+        "n": "Wrapped BTC",
+        "sym": "WBTC",
+        "liq": "3.57775809",
+        "liqUsd": "182487.713474888986285747"
+      },
+      "t1": {
+        "addr": "0x82af49447d8a07e3bd95bd0d56f35241523fbab1",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/2396.png",
+        "n": "Wrapped Ether",
+        "sym": "WETH",
+        "liq": "118.32750125660925744",
+        "liqUsd": "180159.499244306068810284"
+      },
+      "bidx": 0,
+      "exid": 5118,
+      "exn": "Curve (Arbitrum)",
+      "liqUsd": "362647.21271919505509603",
+      "fa": "0xe64608e223433e8a03a1daaefd8cb638c14b552c",
+      "mi": false
+    },
+    {
+      "addr": "0x960ea3e3c7fb317332d990873d354e18d7645590-0x2f2a2543b76a4166549f7aab2e75bef0aefc5b0f-0xfd086bc7cd5c481dcc9c85ebe478a1c0b69fcbb9",
+      "v24": "49302.844387764732284251",
+      "t0": {
+        "addr": "0x2f2a2543b76a4166549f7aab2e75bef0aefc5b0f",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3717.png",
+        "n": "Wrapped BTC",
+        "sym": "WBTC",
+        "liq": "3.57775809",
+        "liqUsd": "180863.047418744670685154"
+      },
+      "t1": {
+        "addr": "0xfd086bc7cd5c481dcc9c85ebe478a1c0b69fcbb9",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/825.png",
+        "n": "USD₮0",
+        "sym": "USD₮0",
+        "liq": "181802.749683",
+        "liqUsd": "181743.098399179611541243"
+      },
+      "bidx": 0,
+      "exid": 5118,
+      "exn": "Curve (Arbitrum)",
+      "liqUsd": "362606.145817924282226396",
+      "fa": "0xe64608e223433e8a03a1daaefd8cb638c14b552c",
+      "mi": false
+    },
+    {
+      "addr": "0x5520385bfcf07ec87c4c53a7d8d65595dff69fa4-0x2f2a2543b76a4166549f7aab2e75bef0aefc5b0f-0xfd086bc7cd5c481dcc9c85ebe478a1c0b69fcbb9",
+      "v24": "407057.286135766322095573",
+      "t0": {
+        "addr": "0x2f2a2543b76a4166549f7aab2e75bef0aefc5b0f",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3717.png",
+        "n": "Wrapped BTC",
+        "sym": "WBTC",
+        "liq": "3.20081213",
+        "liqUsd": "162147.056392047688242689"
+      },
+      "t1": {
+        "addr": "0xfd086bc7cd5c481dcc9c85ebe478a1c0b69fcbb9",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/825.png",
+        "n": "USD₮0",
+        "sym": "USD₮0",
+        "liq": "142898.138036",
+        "liqUsd": "142852.123732987156894955"
+      },
+      "bidx": 0,
+      "exid": 32910,
+      "exn": "WOOFi (Arbitrum)",
+      "liqUsd": "304999.180125034845137643",
+      "fa": "0x4c4af8dbc524681930a27b2f1af5bcc8062e6fb7",
+      "mi": false
+    },
+    {
+      "addr": "0x5520385bfcf07ec87c4c53a7d8d65595dff69fa4-0x2f2a2543b76a4166549f7aab2e75bef0aefc5b0f-0x82af49447d8a07e3bd95bd0d56f35241523fbab1",
+      "v24": "727476.813033861733929239",
+      "t0": {
+        "addr": "0x2f2a2543b76a4166549f7aab2e75bef0aefc5b0f",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3717.png",
+        "n": "Wrapped BTC",
+        "sym": "WBTC",
+        "liq": "3.22061545",
+        "liqUsd": "164166.966017250401930303"
+      },
+      "t1": {
+        "addr": "0x82af49447d8a07e3bd95bd0d56f35241523fbab1",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/2396.png",
+        "n": "Wrapped Ether",
+        "sym": "WETH",
+        "liq": "82.427477356952295271",
+        "liqUsd": "125500.910780865246117114"
+      },
+      "bidx": 0,
+      "exid": 32910,
+      "exn": "WOOFi (Arbitrum)",
+      "liqUsd": "289667.876798115648047416",
+      "fa": "0x4c4af8dbc524681930a27b2f1af5bcc8062e6fb7",
+      "mi": false
+    },
+    {
+      "addr": "0x41b1e6b28a39199365f5348a2bf71d0f785167e920d05254b3f2efd1b9487db5",
+      "v24": "6930.959977692086203547",
+      "pubAt": "1738183291000",
+      "t0": {
+        "addr": "0x2f2a2543b76a4166549f7aab2e75bef0aefc5b0f",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3717.png",
+        "n": "Wrapped BTC",
+        "sym": "WBTC",
+        "liq": "3.0507647",
+        "liqUsd": "154619.161466107091537234"
+      },
+      "t1": {
+        "addr": "0xfd086bc7cd5c481dcc9c85ebe478a1c0b69fcbb9",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/825.png",
+        "n": "USD₮0",
+        "sym": "USD₮0",
+        "liq": "129851.716623",
+        "liqUsd": "129792.515018738664152216"
+      },
+      "bidx": 0,
+      "exid": 11950,
+      "exn": "Uniswap v4 (Arbitrum)",
+      "liqUsd": "284411.67648484575568945",
+      "fa": "0x360e68faccca8ca495c1b759fd9eee466db9fb32",
+      "mi": false
+    }
+  ],
+  "status": {
+    "timestamp": "2026-12-09T16:40:57.920Z",
+    "error_code": "0",
+    "error_message": "",
+    "elapsed": 203,
+    "credit_count": 1
+  }
+}

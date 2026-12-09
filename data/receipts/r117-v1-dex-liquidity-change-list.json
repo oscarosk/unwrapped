@@ -1,0 +1,53 @@
+{
+  "data": {
+    "lcs": [
+      {
+        "ts": "1796742743000",
+        "tp": "add",
+        "eid": 11955,
+        "en": "Uniswap v4 (Ethereum)",
+        "f": "0x000000000004444c5dc75cb358380d2e3de08a90",
+        "t0a": "0xc2d09cf86b9ff43cb29ef8ddca57a4eb4410d5f3",
+        "t1a": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+        "t0s": "gtBTC",
+        "t1s": "USDT",
+        "a0": 0.00050163,
+        "a1": 4.726604,
+        "tu": 4.723859560825412,
+        "m": "0xa0fedcc1a8ada97d13124ed976143436b7777777",
+        "txn": "0x56fc604aec15a2215af6c55c48d542739a07178621466fe2b7325d0a5517535e",
+        "h": "26586293",
+        "txId": "353",
+        "lgid": "353"
+      },
+      {
+        "ts": "1796742719000",
+        "tp": "remove",
+        "eid": 11955,
+        "en": "Uniswap v4 (Ethereum)",
+        "f": "0x000000000004444c5dc75cb358380d2e3de08a90",
+        "t0a": "0xc2d09cf86b9ff43cb29ef8ddca57a4eb4410d5f3",
+        "t1a": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+        "t0s": "gtBTC",
+        "t1s": "USDT",
+        "a0": -0.00006436,
+        "a1": -7.451504,
+        "tu": -15.534142177701177,
+        "m": "0xa0fedcc1a8ada97d13124ed976143436b7777777",
+        "txn": "0xadbb1255f040f468f0745ee35051effb3a79188a05263fcfc92a3e8b6337ec76",
+        "h": "26586291",
+        "txId": "235",
+        "lgid": "558"
+      }
+    ],
+    "tlu": 45.24995938870765,
+    "lpc": "1"
+  },
+  "status": {
+    "timestamp": "2026-12-09T16:41:53.858Z",
+    "error_code": "0",
+    "error_message": "",
+    "elapsed": 190,
+    "credit_count": 1
+  }
+}

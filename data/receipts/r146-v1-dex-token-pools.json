@@ -1,0 +1,405 @@
+{
+  "data": [
+    {
+      "addr": "0x660e8eb1afa84ce5556c100e1b7fd933dfb3fcae",
+      "v24": "1904338.118827837605715681",
+      "pubAt": "1731029444000",
+      "t0": {
+        "addr": "0x7130d2a12b9bcbfae4f2634d864a1ee1ce3ead9c",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/4023.png",
+        "n": "BTCB Token",
+        "sym": "BTCB",
+        "liq": "3.416433167241496058",
+        "liqUsd": "173331.953596030525114348"
+      },
+      "t1": {
+        "addr": "0xc58c1117da964aebe91fef88f6f5703e79bda574",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/28970.png",
+        "n": "teleBTC",
+        "sym": "TELEBTC",
+        "liq": "1.81367402",
+        "liqUsd": "92051.937387250029708744"
+      },
+      "bidx": 1,
+      "exid": 6706,
+      "exn": "PancakeSwap v3 (BSC)",
+      "liqUsd": "265383.890983280554823092",
+      "fa": "0x0bfbcf9fa4f9c56b0f40a671ad40e0805a091865",
+      "top": true,
+      "mi": false
+    },
+    {
+      "addr": "0x7a9cc3908b8288f56a9745ef136d1ca4a536a47312f056b00866cb7567bf9b8d",
+      "pubAt": "1792041862000",
+      "t0": {
+        "addr": "0x55d398326f99059ff775485246999027b3197955",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/825.png",
+        "n": "Tether USD",
+        "sym": "USDT",
+        "liq": "177.705000001149356134",
+        "liqUsd": "177.474547265186034884"
+      },
+      "t1": {
+        "addr": "0xc58c1117da964aebe91fef88f6f5703e79bda574",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/28970.png",
+        "n": "teleBTC",
+        "sym": "TELEBTC",
+        "liq": "0.00011847",
+        "liqUsd": "0"
+      },
+      "bidx": 1,
+      "exid": 12714,
+      "exn": "PancakeSwap v4 CLAMM(BSC)",
+      "liqUsd": "177.474547265186034884",
+      "fa": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+      "mi": false
+    },
+    {
+      "addr": "0xc4285ba96a228fce192ee78c5f6c7ca229e6eb73a956a64baee486566c1ae1ca",
+      "pubAt": "1774340843000",
+      "t0": {
+        "addr": "0x55d398326f99059ff775485246999027b3197955",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/825.png",
+        "n": "Tether USD",
+        "sym": "USDT",
+        "liq": "46.250300969480061579",
+        "liqUsd": "46.241938577265031884"
+      },
+      "t1": {
+        "addr": "0xc58c1117da964aebe91fef88f6f5703e79bda574",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/28970.png",
+        "n": "teleBTC",
+        "sym": "TELEBTC",
+        "liq": "0.00001397",
+        "liqUsd": "0"
+      },
+      "bidx": 1,
+      "exid": 12714,
+      "exn": "PancakeSwap v4 CLAMM(BSC)",
+      "liqUsd": "46.241938577265031884",
+      "fa": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+      "mi": false
+    },
+    {
+      "addr": "0xa16162f880fab7d0ba39e65110a630f07251f763d37f1cb9cab1b49ec1983ce8",
+      "pubAt": "1758862632000",
+      "t0": {
+        "addr": "0x55d398326f99059ff775485246999027b3197955",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/825.png",
+        "n": "Tether USD",
+        "sym": "USDT",
+        "liq": "25.033830681152762687",
+        "liqUsd": "25.000572739902754293"
+      },
+      "t1": {
+        "addr": "0xc58c1117da964aebe91fef88f6f5703e79bda574",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/28970.png",
+        "n": "teleBTC",
+        "sym": "TELEBTC",
+        "liq": "0.00022656",
+        "liqUsd": "0"
+      },
+      "bidx": 1,
+      "exid": 11953,
+      "exn": "Uniswap v4 (BSC)",
+      "liqUsd": "25.000572739902754293",
+      "fa": "0x28e2ea090877bf75740558f6bfb36a5ffee9e9df",
+      "mi": false
+    },
+    {
+      "addr": "0x144e815df01da3c4662124ea14e3674bd7abf918",
+      "v24": "0",
+      "pubAt": "1790831667000",
+      "t0": {
+        "addr": "0x25b54eea811a9ac54f094b74f3f754fe06553408",
+        "n": "Telebot",
+        "sym": "Telebot",
+        "liq": "999999999.999999992219116369",
+        "liqUsd": "0.316349111174861993"
+      },
+      "t1": {
+        "addr": "0xc58c1117da964aebe91fef88f6f5703e79bda574",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/28970.png",
+        "n": "teleBTC",
+        "sym": "TELEBTC",
+        "liq": "0.00000372",
+        "liqUsd": "0.316349111174861993"
+      },
+      "bidx": 0,
+      "exid": 6706,
+      "exn": "PancakeSwap v3 (BSC)",
+      "liqUsd": "0.632698222349723986",
+      "fa": "0x0bfbcf9fa4f9c56b0f40a671ad40e0805a091865",
+      "mi": false
+    },
+    {
+      "addr": "0xa53445b9a09a9b6b26d3751998fd00f211e8f477ba5a53915435b33eed006573",
+      "pubAt": "1790466050000",
+      "t0": {
+        "addr": "0x55d398326f99059ff775485246999027b3197955",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/825.png",
+        "n": "Tether USD",
+        "sym": "USDT",
+        "liq": "0.448334992470342355",
+        "liqUsd": "0.448228092616276987"
+      },
+      "t1": {
+        "addr": "0xc58c1117da964aebe91fef88f6f5703e79bda574",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/28970.png",
+        "n": "teleBTC",
+        "sym": "TELEBTC",
+        "liq": "0.00000059",
+        "liqUsd": "0"
+      },
+      "bidx": 1,
+      "exid": 12714,
+      "exn": "PancakeSwap v4 CLAMM(BSC)",
+      "liqUsd": "0.448228092616276987",
+      "fa": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+      "mi": false
+    },
+    {
+      "addr": "0x5ecfe6d88c2348c42d81eb196e84c298bd9dce08527cda821c6b40b78badf9c6",
+      "pubAt": "1790884682000",
+      "t0": {
+        "addr": "0x55d398326f99059ff775485246999027b3197955",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/825.png",
+        "n": "Tether USD",
+        "sym": "USDT",
+        "liq": "0.352034036547536435",
+        "liqUsd": "0.35187901038395549"
+      },
+      "t1": {
+        "addr": "0xc58c1117da964aebe91fef88f6f5703e79bda574",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/28970.png",
+        "n": "teleBTC",
+        "sym": "TELEBTC",
+        "liq": "0.00000352",
+        "liqUsd": "0"
+      },
+      "bidx": 1,
+      "exid": 11953,
+      "exn": "Uniswap v4 (BSC)",
+      "liqUsd": "0.35187901038395549",
+      "fa": "0x28e2ea090877bf75740558f6bfb36a5ffee9e9df",
+      "mi": false
+    },
+    {
+      "addr": "0x307f29b5bd08fb7e4e63cad5034f9d5afd90a73e2f057a02daa03ef18208ff11",
+      "pubAt": "1790884380000",
+      "t0": {
+        "addr": "0x55d398326f99059ff775485246999027b3197955",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/825.png",
+        "n": "Tether USD",
+        "sym": "USDT",
+        "liq": "0.299999999999215067",
+        "liqUsd": "0.299854445842258748"
+      },
+      "t1": {
+        "addr": "0xc58c1117da964aebe91fef88f6f5703e79bda574",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/28970.png",
+        "n": "teleBTC",
+        "sym": "TELEBTC",
+        "liq": "0",
+        "liqUsd": "0"
+      },
+      "bidx": 1,
+      "exid": 12714,
+      "exn": "PancakeSwap v4 CLAMM(BSC)",
+      "liqUsd": "0.299854445842258748",
+      "fa": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+      "mi": false
+    },
+    {
+      "addr": "0xb30c6c9005f254563f993faa97fa6e64043dd1eaa56b9f76e79be593451f338f",
+      "pubAt": "1793752302000",
+      "t0": {
+        "addr": "0x55d398326f99059ff775485246999027b3197955",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/825.png",
+        "n": "Tether USD",
+        "sym": "USDT",
+        "liq": "0.299999999985247703",
+        "liqUsd": "0.299617541696408271"
+      },
+      "t1": {
+        "addr": "0xc58c1117da964aebe91fef88f6f5703e79bda574",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/28970.png",
+        "n": "teleBTC",
+        "sym": "TELEBTC",
+        "liq": "0",
+        "liqUsd": "0"
+      },
+      "bidx": 1,
+      "exid": 11953,
+      "exn": "Uniswap v4 (BSC)",
+      "liqUsd": "0.299617541696408271",
+      "fa": "0x28e2ea090877bf75740558f6bfb36a5ffee9e9df",
+      "mi": false
+    },
+    {
+      "addr": "0xbe7cbfabfc1cf98d4eb92a390a77abbad4c5ccb1",
+      "v24": "0",
+      "pubAt": "1701819561000",
+      "t0": {
+        "addr": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c",
+        "lg": "https://dex-static.sintral.io/token-logo/14/0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c/1766048587507.png",
+        "n": "Wrapped BNB",
+        "sym": "WBNB",
+        "liq": "0.000346418613090834",
+        "liqUsd": "0.160709630321532234"
+      },
+      "t1": {
+        "addr": "0xc58c1117da964aebe91fef88f6f5703e79bda574",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/28970.png",
+        "n": "teleBTC",
+        "sym": "TELEBTC",
+        "liq": "0.00000316",
+        "liqUsd": "0"
+      },
+      "bidx": 1,
+      "exid": 1344,
+      "exn": "PancakeSwap v2 (BSC)",
+      "liqUsd": "0.160709630321532234",
+      "fa": "0xca143ce32fe78f1f7019d7d551a6402fc5350c73",
+      "lr": "0.00000754022097130291429238932019",
+      "mi": false
+    },
+    {
+      "addr": "0x421595b6ee96a11fe67c4b014536eab42bf050837054c2d5a89d5abde919b32a",
+      "pubAt": "1795874140000",
+      "t0": {
+        "addr": "0x7130d2a12b9bcbfae4f2634d864a1ee1ce3ead9c",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/4023.png",
+        "n": "BTCB Token",
+        "sym": "BTCB",
+        "liq": "0.000000160049472301",
+        "liqUsd": "0.009447337396948484"
+      },
+      "t1": {
+        "addr": "0xc58c1117da964aebe91fef88f6f5703e79bda574",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/28970.png",
+        "n": "teleBTC",
+        "sym": "TELEBTC",
+        "liq": "0.00000016",
+        "liqUsd": "0"
+      },
+      "bidx": 1,
+      "exid": 11953,
+      "exn": "Uniswap v4 (BSC)",
+      "liqUsd": "0.009447337396948484",
+      "fa": "0x28e2ea090877bf75740558f6bfb36a5ffee9e9df",
+      "mi": false
+    },
+    {
+      "addr": "0x604f3c510aeb5f05f471603b9151531b908d2f99d250dd6c63e498cdc2a3adbd",
+      "pubAt": "1794525685000",
+      "t0": {
+        "addr": "0x55d398326f99059ff775485246999027b3197955",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/825.png",
+        "n": "Tether USD",
+        "sym": "USDT",
+        "liq": "0.000286552827722535",
+        "liqUsd": "0.0002861997811351"
+      },
+      "t1": {
+        "addr": "0xc58c1117da964aebe91fef88f6f5703e79bda574",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/28970.png",
+        "n": "teleBTC",
+        "sym": "TELEBTC",
+        "liq": "0.00000656",
+        "liqUsd": "0"
+      },
+      "bidx": 1,
+      "exid": 12714,
+      "exn": "PancakeSwap v4 CLAMM(BSC)",
+      "liqUsd": "0.0002861997811351",
+      "fa": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+      "mi": false
+    },
+    {
+      "addr": "0x44dff64b1344380ef24143dd9c24b68f44d6bbcad4b6e453bef8063623e2db62",
+      "pubAt": "1790884503000",
+      "t0": {
+        "addr": "0x55d398326f99059ff775485246999027b3197955",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/825.png",
+        "n": "Tether USD",
+        "sym": "USDT",
+        "liq": "0.000017018640519345",
+        "liqUsd": "0.000017010764282897"
+      },
+      "t1": {
+        "addr": "0xc58c1117da964aebe91fef88f6f5703e79bda574",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/28970.png",
+        "n": "teleBTC",
+        "sym": "TELEBTC",
+        "liq": "0.00000118",
+        "liqUsd": "0"
+      },
+      "bidx": 1,
+      "exid": 12714,
+      "exn": "PancakeSwap v4 CLAMM(BSC)",
+      "liqUsd": "0.000017010764282897",
+      "fa": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+      "mi": false
+    },
+    {
+      "addr": "0x45a3f61d2d98386b2d1333dff540d0ec02197472fa47cd69611c4a044c47c816",
+      "pubAt": "1796247933000",
+      "t0": {
+        "addr": "0x55d398326f99059ff775485246999027b3197955",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/825.png",
+        "n": "Tether USD",
+        "sym": "USDT",
+        "liq": "0.000000000000000002",
+        "liqUsd": "0.000000000000000002"
+      },
+      "t1": {
+        "addr": "0xc58c1117da964aebe91fef88f6f5703e79bda574",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/28970.png",
+        "n": "teleBTC",
+        "sym": "TELEBTC",
+        "liq": "0.00000005",
+        "liqUsd": "0.000000000000000002"
+      },
+      "bidx": 1,
+      "exid": 11953,
+      "exn": "Uniswap v4 (BSC)",
+      "liqUsd": "0.000000000000000004",
+      "fa": "0x28e2ea090877bf75740558f6bfb36a5ffee9e9df",
+      "mi": false
+    },
+    {
+      "addr": "0x12777e06151751d51fda1381edbd3993dffb1c7f2fb19e11ceb29d2238ee68b5",
+      "pubAt": "1790311222000",
+      "t0": {
+        "addr": "0x55d398326f99059ff775485246999027b3197955",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/825.png",
+        "n": "Tether USD",
+        "sym": "USDT",
+        "liq": "0.000000000000000001",
+        "liqUsd": "0.000000000000000001"
+      },
+      "t1": {
+        "addr": "0xc58c1117da964aebe91fef88f6f5703e79bda574",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/28970.png",
+        "n": "teleBTC",
+        "sym": "TELEBTC",
+        "liq": "0.00000001",
+        "liqUsd": "0"
+      },
+      "bidx": 1,
+      "exid": 12714,
+      "exn": "PancakeSwap v4 CLAMM(BSC)",
+      "liqUsd": "0.000000000000000001",
+      "fa": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+      "mi": false
+    }
+  ],
+  "status": {
+    "timestamp": "2026-12-09T16:42:13.365Z",
+    "error_code": "0",
+    "error_message": "",
+    "elapsed": 213,
+    "credit_count": 1
+  }
+}

@@ -1,0 +1,549 @@
+{
+  "data": [
+    {
+      "addr": "0xf7bd964e2434ffe943bb4c7e43bc667fc6b04e45bd6f9b6dda769483a71c2e9a",
+      "v24": "0",
+      "pubAt": "1792121097000",
+      "t0": {
+        "addr": "0x55d398326f99059ff775485246999027b3197955",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/825.png",
+        "n": "Tether USD",
+        "sym": "USDT",
+        "liq": "260.163755531452791141",
+        "liqUsd": "259.882786930081313476"
+      },
+      "t1": {
+        "addr": "0xecac9c5f704e954931349da37f60e39f515c11c1",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/33652.png",
+        "n": "Lombard BTC",
+        "sym": "LBTC",
+        "liq": "0.00251608",
+        "liqUsd": "0"
+      },
+      "bidx": 1,
+      "exid": 11953,
+      "exn": "Uniswap v4 (BSC)",
+      "liqUsd": "259.882786930081313476",
+      "fa": "0x28e2ea090877bf75740558f6bfb36a5ffee9e9df",
+      "top": true,
+      "mi": false
+    },
+    {
+      "addr": "0x6ab6c55edc10e6869d1ee53f07b1227d833c95abccb70522c769511cf31eef5c",
+      "pubAt": "1775361506000",
+      "t0": {
+        "addr": "0x8ac76a51cc950d9822d68b83fe1ad97b32cd580d",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3408.png",
+        "n": "USD Coin",
+        "sym": "USDC",
+        "liq": "563.335977278287182373",
+        "liqUsd": "563.28493286775233612"
+      },
+      "t1": {
+        "addr": "0xecac9c5f704e954931349da37f60e39f515c11c1",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/33652.png",
+        "n": "Lombard BTC",
+        "sym": "LBTC",
+        "liq": "0.0065",
+        "liqUsd": "0"
+      },
+      "bidx": 1,
+      "exid": 11953,
+      "exn": "Uniswap v4 (BSC)",
+      "liqUsd": "563.28493286775233612",
+      "fa": "0x28e2ea090877bf75740558f6bfb36a5ffee9e9df",
+      "mi": false
+    },
+    {
+      "addr": "0x08625d37299672dc44614fc4db975aa13ca0ffb94a9cf89eaa7bad080112d280",
+      "pubAt": "1775192080000",
+      "t0": {
+        "addr": "0x55d398326f99059ff775485246999027b3197955",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/825.png",
+        "n": "Tether USD",
+        "sym": "USDT",
+        "liq": "523.787732599868916364",
+        "liqUsd": "523.68200474062003777"
+      },
+      "t1": {
+        "addr": "0xecac9c5f704e954931349da37f60e39f515c11c1",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/33652.png",
+        "n": "Lombard BTC",
+        "sym": "LBTC",
+        "liq": "0.00149643",
+        "liqUsd": "0"
+      },
+      "bidx": 1,
+      "exid": 11953,
+      "exn": "Uniswap v4 (BSC)",
+      "liqUsd": "523.68200474062003777",
+      "fa": "0x28e2ea090877bf75740558f6bfb36a5ffee9e9df",
+      "mi": false
+    },
+    {
+      "addr": "0xd64f4c7cef388bd8516c880b67b9041b19ac73e7e61d8575d7399ed27f6e6768",
+      "v24": "0",
+      "pubAt": "1760515566000",
+      "t0": {
+        "addr": "0x55d398326f99059ff775485246999027b3197955",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/825.png",
+        "n": "Tether USD",
+        "sym": "USDT",
+        "liq": "150.60333851830623174",
+        "liqUsd": "150.66824939303090938"
+      },
+      "t1": {
+        "addr": "0xecac9c5f704e954931349da37f60e39f515c11c1",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/33652.png",
+        "n": "Lombard BTC",
+        "sym": "LBTC",
+        "liq": "0.00182136",
+        "liqUsd": "0"
+      },
+      "bidx": 1,
+      "exid": 11953,
+      "exn": "Uniswap v4 (BSC)",
+      "liqUsd": "150.66824939303090938",
+      "fa": "0x28e2ea090877bf75740558f6bfb36a5ffee9e9df",
+      "mi": false
+    },
+    {
+      "addr": "0x3def999c2ddd7a64e2ab3b651c07bec6b867898301e614c5e71a530c7141a2b7",
+      "v24": "0",
+      "pubAt": "1764454850000",
+      "t0": {
+        "addr": "0x55d398326f99059ff775485246999027b3197955",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/825.png",
+        "n": "Tether USD",
+        "sym": "USDT",
+        "liq": "123.181717276800000021",
+        "liqUsd": "123.12493951662173596"
+      },
+      "t1": {
+        "addr": "0xecac9c5f704e954931349da37f60e39f515c11c1",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/33652.png",
+        "n": "Lombard BTC",
+        "sym": "LBTC",
+        "liq": "0.00368337",
+        "liqUsd": "0"
+      },
+      "bidx": 1,
+      "exid": 12714,
+      "exn": "PancakeSwap v4 CLAMM(BSC)",
+      "liqUsd": "123.12493951662173596",
+      "fa": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+      "mi": false
+    },
+    {
+      "addr": "0x4a5b1549e9c6bb3d56d1552c54e74eabd5a9673ece9e8c6025bb73d187f1d92d",
+      "v24": "0",
+      "pubAt": "1761658140000",
+      "t0": {
+        "addr": "0x55d398326f99059ff775485246999027b3197955",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/825.png",
+        "n": "Tether USD",
+        "sym": "USDT",
+        "liq": "82.336850930025919049",
+        "liqUsd": "82.319242696778626352"
+      },
+      "t1": {
+        "addr": "0xecac9c5f704e954931349da37f60e39f515c11c1",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/33652.png",
+        "n": "Lombard BTC",
+        "sym": "LBTC",
+        "liq": "0.00114267",
+        "liqUsd": "0"
+      },
+      "bidx": 1,
+      "exid": 11953,
+      "exn": "Uniswap v4 (BSC)",
+      "liqUsd": "82.319242696778626352",
+      "fa": "0x28e2ea090877bf75740558f6bfb36a5ffee9e9df",
+      "mi": false
+    },
+    {
+      "addr": "0xc5a3176fde9ebabf8f035b45ffa6feb24fe0393d584c5d8f3f0e8c418f42d81f",
+      "v24": "0",
+      "pubAt": "1766154996000",
+      "t0": {
+        "addr": "0x55d398326f99059ff775485246999027b3197955",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/825.png",
+        "n": "Tether USD",
+        "sym": "USDT",
+        "liq": "55.766541336379492002",
+        "liqUsd": "55.760063529895493809"
+      },
+      "t1": {
+        "addr": "0xecac9c5f704e954931349da37f60e39f515c11c1",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/33652.png",
+        "n": "Lombard BTC",
+        "sym": "LBTC",
+        "liq": "0.00085232",
+        "liqUsd": "0"
+      },
+      "bidx": 1,
+      "exid": 11953,
+      "exn": "Uniswap v4 (BSC)",
+      "liqUsd": "55.760063529895493809",
+      "fa": "0x28e2ea090877bf75740558f6bfb36a5ffee9e9df",
+      "mi": false
+    },
+    {
+      "addr": "0x557daf31ae03c4a2d3662fa0f45d6c14205d6accb3af0f92adba951ca142abdb",
+      "v24": "0",
+      "pubAt": "1791262773000",
+      "t0": {
+        "addr": "0x55d398326f99059ff775485246999027b3197955",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/825.png",
+        "n": "Tether USD",
+        "sym": "USDT",
+        "liq": "55.371912367185515761",
+        "liqUsd": "55.349300959398544752"
+      },
+      "t1": {
+        "addr": "0xecac9c5f704e954931349da37f60e39f515c11c1",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/33652.png",
+        "n": "Lombard BTC",
+        "sym": "LBTC",
+        "liq": "0.00767542",
+        "liqUsd": "0"
+      },
+      "bidx": 1,
+      "exid": 11953,
+      "exn": "Uniswap v4 (BSC)",
+      "liqUsd": "55.349300959398544752",
+      "fa": "0x28e2ea090877bf75740558f6bfb36a5ffee9e9df",
+      "mi": false
+    },
+    {
+      "addr": "0xb844c7c02dbc870640fd5909adeddfac956d14e23b751c7cd5997651457c117d",
+      "v24": "0",
+      "pubAt": "1760426176000",
+      "t0": {
+        "addr": "0x55d398326f99059ff775485246999027b3197955",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/825.png",
+        "n": "Tether USD",
+        "sym": "USDT",
+        "liq": "42.142516351453369887",
+        "liqUsd": "42.165959687743072117"
+      },
+      "t1": {
+        "addr": "0xecac9c5f704e954931349da37f60e39f515c11c1",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/33652.png",
+        "n": "Lombard BTC",
+        "sym": "LBTC",
+        "liq": "0.00161599",
+        "liqUsd": "0"
+      },
+      "bidx": 1,
+      "exid": 12714,
+      "exn": "PancakeSwap v4 CLAMM(BSC)",
+      "liqUsd": "42.165959687743072117",
+      "fa": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+      "mi": false
+    },
+    {
+      "addr": "0xbfc148ed5960c20483fd6fd8da383d14290e593cc1f4f57e43c73fdb3de7a831",
+      "v24": "0",
+      "pubAt": "1757954697000",
+      "t0": {
+        "addr": "0x8ac76a51cc950d9822d68b83fe1ad97b32cd580d",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3408.png",
+        "n": "USD Coin",
+        "sym": "USDC",
+        "liq": "41.316730744508316165",
+        "liqUsd": "41.309455605638533531"
+      },
+      "t1": {
+        "addr": "0xecac9c5f704e954931349da37f60e39f515c11c1",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/33652.png",
+        "n": "Lombard BTC",
+        "sym": "LBTC",
+        "liq": "0.00198638",
+        "liqUsd": "0"
+      },
+      "bidx": 1,
+      "exid": 11953,
+      "exn": "Uniswap v4 (BSC)",
+      "liqUsd": "41.309455605638533531",
+      "fa": "0x28e2ea090877bf75740558f6bfb36a5ffee9e9df",
+      "mi": false
+    },
+    {
+      "addr": "0x679ad7d9bd4d28ae7bb4c9a324ce9bd597cb5b0604e9293c0bb78bd15fb99672",
+      "v24": "0",
+      "pubAt": "1774178036000",
+      "t0": {
+        "addr": "0x55d398326f99059ff775485246999027b3197955",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/825.png",
+        "n": "Tether USD",
+        "sym": "USDT",
+        "liq": "26.305696956301280544",
+        "liqUsd": "26.294929665944276509"
+      },
+      "t1": {
+        "addr": "0xecac9c5f704e954931349da37f60e39f515c11c1",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/33652.png",
+        "n": "Lombard BTC",
+        "sym": "LBTC",
+        "liq": "0.00041423",
+        "liqUsd": "0"
+      },
+      "bidx": 1,
+      "exid": 11953,
+      "exn": "Uniswap v4 (BSC)",
+      "liqUsd": "26.294929665944276509",
+      "fa": "0x28e2ea090877bf75740558f6bfb36a5ffee9e9df",
+      "mi": false
+    },
+    {
+      "addr": "0x0e57847c764ba7a9f011dc575c27ce0aec6b630daed9f4cef86d512ea5bcde58",
+      "v24": "0",
+      "pubAt": "1757721318000",
+      "t0": {
+        "addr": "0x55d398326f99059ff775485246999027b3197955",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/825.png",
+        "n": "Tether USD",
+        "sym": "USDT",
+        "liq": "24.449125954504836184",
+        "liqUsd": "24.435426584203492971"
+      },
+      "t1": {
+        "addr": "0xecac9c5f704e954931349da37f60e39f515c11c1",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/33652.png",
+        "n": "Lombard BTC",
+        "sym": "LBTC",
+        "liq": "0.0007248",
+        "liqUsd": "0"
+      },
+      "bidx": 1,
+      "exid": 11953,
+      "exn": "Uniswap v4 (BSC)",
+      "liqUsd": "24.435426584203492971",
+      "fa": "0x28e2ea090877bf75740558f6bfb36a5ffee9e9df",
+      "mi": false
+    },
+    {
+      "addr": "0x4d605f6a43bafc1dafd2fc29a23b6da7bb31080f1f3f6eedf90025c7219f16a2",
+      "v24": "0",
+      "pubAt": "1757112006000",
+      "t0": {
+        "addr": "0x55d398326f99059ff775485246999027b3197955",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/825.png",
+        "n": "Tether USD",
+        "sym": "USDT",
+        "liq": "23.720468482010506684",
+        "liqUsd": "23.728629936535001174"
+      },
+      "t1": {
+        "addr": "0xecac9c5f704e954931349da37f60e39f515c11c1",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/33652.png",
+        "n": "Lombard BTC",
+        "sym": "LBTC",
+        "liq": "0.00415578",
+        "liqUsd": "0"
+      },
+      "bidx": 1,
+      "exid": 11953,
+      "exn": "Uniswap v4 (BSC)",
+      "liqUsd": "23.728629936535001174",
+      "fa": "0x28e2ea090877bf75740558f6bfb36a5ffee9e9df",
+      "mi": false
+    },
+    {
+      "addr": "0x1697c563040b97c5884895ee92db448c1719e310a3242b10b09122522b427998",
+      "v24": "0",
+      "pubAt": "1757945242000",
+      "t0": {
+        "addr": "0x55d398326f99059ff775485246999027b3197955",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/825.png",
+        "n": "Tether USD",
+        "sym": "USDT",
+        "liq": "10.467354483181310795",
+        "liqUsd": "10.473575712981041153"
+      },
+      "t1": {
+        "addr": "0xecac9c5f704e954931349da37f60e39f515c11c1",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/33652.png",
+        "n": "Lombard BTC",
+        "sym": "LBTC",
+        "liq": "0.00000001",
+        "liqUsd": "0"
+      },
+      "bidx": 1,
+      "exid": 11953,
+      "exn": "Uniswap v4 (BSC)",
+      "liqUsd": "10.473575712981041153",
+      "fa": "0x28e2ea090877bf75740558f6bfb36a5ffee9e9df",
+      "mi": false
+    },
+    {
+      "addr": "0xb04ebd510cb6a018e60ed9142433481855005ddedc0ee6f1122f3e5ad83d736b",
+      "v24": "0",
+      "pubAt": "1787758179000",
+      "t0": {
+        "addr": "0x55d398326f99059ff775485246999027b3197955",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/825.png",
+        "n": "Tether USD",
+        "sym": "USDT",
+        "liq": "9.917087406724270139",
+        "liqUsd": "9.914054583037740285"
+      },
+      "t1": {
+        "addr": "0xecac9c5f704e954931349da37f60e39f515c11c1",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/33652.png",
+        "n": "Lombard BTC",
+        "sym": "LBTC",
+        "liq": "0.0001313",
+        "liqUsd": "0"
+      },
+      "bidx": 1,
+      "exid": 11953,
+      "exn": "Uniswap v4 (BSC)",
+      "liqUsd": "9.914054583037740285",
+      "fa": "0x28e2ea090877bf75740558f6bfb36a5ffee9e9df",
+      "mi": false
+    },
+    {
+      "addr": "0x2cfa7b55eba0a82afbf55eabe3fa854bba3cf0896601582f712dcec2c3b17e60",
+      "v24": "0",
+      "pubAt": "1766168208000",
+      "t0": {
+        "addr": "0x55d398326f99059ff775485246999027b3197955",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/825.png",
+        "n": "Tether USD",
+        "sym": "USDT",
+        "liq": "8.917821446933070082",
+        "liqUsd": "8.908106290424846158"
+      },
+      "t1": {
+        "addr": "0xecac9c5f704e954931349da37f60e39f515c11c1",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/33652.png",
+        "n": "Lombard BTC",
+        "sym": "LBTC",
+        "liq": "0.00014084",
+        "liqUsd": "0"
+      },
+      "bidx": 1,
+      "exid": 11953,
+      "exn": "Uniswap v4 (BSC)",
+      "liqUsd": "8.908106290424846158",
+      "fa": "0x28e2ea090877bf75740558f6bfb36a5ffee9e9df",
+      "mi": false
+    },
+    {
+      "addr": "0x4b036d24980d23992c7e5c2d8d820a4a0d72f2c4f4fffe17c086060eec511165",
+      "pubAt": "1763427597000",
+      "t0": {
+        "addr": "0x55d398326f99059ff775485246999027b3197955",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/825.png",
+        "n": "Tether USD",
+        "sym": "USDT",
+        "liq": "8.612888278552310673",
+        "liqUsd": "8.602064692277753474"
+      },
+      "t1": {
+        "addr": "0xecac9c5f704e954931349da37f60e39f515c11c1",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/33652.png",
+        "n": "Lombard BTC",
+        "sym": "LBTC",
+        "liq": "0.00023572",
+        "liqUsd": "0"
+      },
+      "bidx": 1,
+      "exid": 11953,
+      "exn": "Uniswap v4 (BSC)",
+      "liqUsd": "8.602064692277753474",
+      "fa": "0x28e2ea090877bf75740558f6bfb36a5ffee9e9df",
+      "mi": false
+    },
+    {
+      "addr": "0xc83cbf6a246324e5fd30ddd61a19c88dce0d49907969b689f2240516ed6b9f8c",
+      "v24": "0",
+      "pubAt": "1760496901000",
+      "t0": {
+        "addr": "0x55d398326f99059ff775485246999027b3197955",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/825.png",
+        "n": "Tether USD",
+        "sym": "USDT",
+        "liq": "8.597617948995636055",
+        "liqUsd": "8.596399732506220548"
+      },
+      "t1": {
+        "addr": "0xecac9c5f704e954931349da37f60e39f515c11c1",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/33652.png",
+        "n": "Lombard BTC",
+        "sym": "LBTC",
+        "liq": "0.00025873",
+        "liqUsd": "0"
+      },
+      "bidx": 1,
+      "exid": 12714,
+      "exn": "PancakeSwap v4 CLAMM(BSC)",
+      "liqUsd": "8.596399732506220548",
+      "fa": "0xa0ffb9c1ce1fe56963b0321b32e7a0302114058b",
+      "mi": false
+    },
+    {
+      "addr": "0xf498ed91ee6479fa08c36e2be71438286df11f3733c9fa95491e1a1ecf375ecf",
+      "v24": "0",
+      "pubAt": "1758752266000",
+      "t0": {
+        "addr": "0x55d398326f99059ff775485246999027b3197955",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/825.png",
+        "n": "Tether USD",
+        "sym": "USDT",
+        "liq": "8.335779282252681084",
+        "liqUsd": "8.343076260537482696"
+      },
+      "t1": {
+        "addr": "0xecac9c5f704e954931349da37f60e39f515c11c1",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/33652.png",
+        "n": "Lombard BTC",
+        "sym": "LBTC",
+        "liq": "0.00009444",
+        "liqUsd": "0"
+      },
+      "bidx": 1,
+      "exid": 11953,
+      "exn": "Uniswap v4 (BSC)",
+      "liqUsd": "8.343076260537482696",
+      "fa": "0x28e2ea090877bf75740558f6bfb36a5ffee9e9df",
+      "mi": false
+    },
+    {
+      "addr": "0xa6163ae874995e93ea304ddbc9a395fdd25dffeb",
+      "v24": "0",
+      "pubAt": "1733426371000",
+      "t0": {
+        "addr": "0x7130d2a12b9bcbfae4f2634d864a1ee1ce3ead9c",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/4023.png",
+        "n": "BTCB Token",
+        "sym": "BTCB",
+        "liq": "0.000124519113805507",
+        "liqUsd": "6.30711311943259206"
+      },
+      "t1": {
+        "addr": "0xecac9c5f704e954931349da37f60e39f515c11c1",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/33652.png",
+        "n": "Lombard BTC",
+        "sym": "LBTC",
+        "liq": "0.00047483",
+        "liqUsd": "0"
+      },
+      "bidx": 1,
+      "exid": 6706,
+      "exn": "PancakeSwap v3 (BSC)",
+      "liqUsd": "6.30711311943259206",
+      "fa": "0x0bfbcf9fa4f9c56b0f40a671ad40e0805a091865",
+      "mi": false
+    }
+  ],
+  "status": {
+    "timestamp": "2026-12-09T16:41:15.306Z",
+    "error_code": "0",
+    "error_message": "",
+    "elapsed": 198,
+    "credit_count": 1
+  }
+}

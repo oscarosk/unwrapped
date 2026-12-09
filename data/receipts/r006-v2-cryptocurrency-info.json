@@ -1,0 +1,2511 @@
+{
+  "data": {
+    "3626": {
+      "id": 3626,
+      "name": "Bitcoin on Rootstock",
+      "symbol": "rBTC",
+      "category": "coin",
+      "slug": "rsk-smart-bitcoin",
+      "subreddit": "rootstock",
+      "tag-names": [
+        "Mineable",
+        "DeFi",
+        "Ethereum Ecosystem",
+        "Solana Ecosystem",
+        "Arbitrum Ecosystem",
+        "Bitcoin Ecosystem",
+        "Base Ecosystem",
+        "Rehypothecated Crypto",
+        "Rootstock RSK Ecosystem"
+      ],
+      "tag-groups": [
+        "OTHERS",
+        "CATEGORY",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "CATEGORY",
+        "PLATFORM"
+      ],
+      "platform": {
+        "id": "3626",
+        "name": "Bitcoin on Rootstock",
+        "symbol": "rBTC",
+        "slug": "rsk-smart-bitcoin"
+      },
+      "twitter_username": "rootstock_io",
+      "is_hidden": 0,
+      "date_launched": "2018-01-16T00:00:00.000Z",
+      "contract_address": [
+        {
+          "contract_address": "0x1e44f98cC78d505A61F63b26D13b116CF51dbB87",
+          "platform": {
+            "name": "Ethereum",
+            "coin": {
+              "id": "1027",
+              "name": "Ethereum",
+              "symbol": "ETH",
+              "slug": "ethereum"
+            }
+          }
+        },
+        {
+          "contract_address": "8yev7nLen2PFN2uYGhzsUbu243wMa9z4ZrCwuXs6DEQw",
+          "platform": {
+            "name": "Solana",
+            "coin": {
+              "id": "5426",
+              "name": "Solana",
+              "symbol": "SOL",
+              "slug": "solana"
+            }
+          }
+        },
+        {
+          "contract_address": "0x441Fcb23dFe8289cf572126FEDCf450974ADc891",
+          "platform": {
+            "name": "Arbitrum",
+            "coin": {
+              "id": "11841",
+              "name": "Arbitrum",
+              "symbol": "ARB",
+              "slug": "arbitrum"
+            }
+          }
+        },
+        {
+          "contract_address": "0x0000000000000000000000000000000001000006",
+          "platform": {
+            "name": "Rootstock RSK",
+            "coin": {
+              "id": "15164",
+              "name": "RSK blockchain",
+              "symbol": "RSK",
+              "slug": "rsk"
+            }
+          }
+        },
+        {
+          "contract_address": "0x441Fcb23dFe8289cf572126FEDCf450974ADc891",
+          "platform": {
+            "name": "Base",
+            "coin": {
+              "id": "27716",
+              "name": "Base",
+              "symbol": "-",
+              "slug": "base"
+            }
+          }
+        }
+      ],
+      "self_reported_circulating_supply": 1006.7,
+      "self_reported_tags": [
+        "PoW",
+        "Asset Management",
+        "Store Of Value",
+        "AI & Big Data",
+        "Distributed Computing",
+        "DeFi",
+        "Smart Contracts",
+        "Ethereum Ecosystem",
+        "Binance Chain",
+        "Sidechain",
+        "Solana Ecosystem",
+        "Wrapped Tokens",
+        "Web3",
+        "Arbitrum Ecosystem",
+        "Base Ecosystem",
+        "Rootstock RSK Ecosystem"
+      ],
+      "self_reported_market_cap": 50595976.42597608,
+      "infinite_supply": false
+    },
+    "3717": {
+      "id": 3717,
+      "name": "Wrapped Bitcoin",
+      "symbol": "WBTC",
+      "category": "token",
+      "slug": "wrapped-bitcoin",
+      "subreddit": "",
+      "tag-names": [
+        "Medium of Exchange",
+        "DeFi",
+        "Privacy",
+        "Ethereum Ecosystem",
+        "Waves Ecosystem",
+        "Avalanche Ecosystem",
+        "Solana Ecosystem",
+        "Wrapped Tokens",
+        "Polygon Ecosystem",
+        "Fantom Ecosystem",
+        "Terra Ecosystem",
+        "Near Protocol Ecosystem",
+        "Arbitrum Ecosystem",
+        "IoTeX Ecosystem",
+        "Zilliqa Ecosystem",
+        "Harmony Ecosystem",
+        "Moonriver Ecosystem",
+        "Cronos Ecosystem",
+        "Moonbeam Ecosystem",
+        "Everscale Ecosystem",
+        "Velas Ecosystem",
+        "Ethereum PoW Ecosystem",
+        "Sui Ecosystem",
+        "Optimism Ecosystem",
+        "Osmosis Ecosystem",
+        "Bitcoin Ecosystem",
+        "FTX Bankruptcy Estate ",
+        "zkSync Era Ecosystem",
+        "Toncoin Ecosystem",
+        "MoveVM (MVM)",
+        "Rehypothecated Crypto",
+        "Viction Ecosystem",
+        "Conflux Ecosystem",
+        "KCC Ecosystem",
+        "Tron20 Ecosystem",
+        "Telos Ecosystem",
+        "Aurora Ecosystem",
+        "Metis Andromeda Ecosystem",
+        "Stacks Ecosystem",
+        "Starknet Ecosystem",
+        "Merlin Ecosystem",
+        "B² Network Ecosystem",
+        "World Liberty Financial Portfolio",
+        "Binance Ecosystem",
+        "Binance Listing",
+        "Etherlink Ecosystem",
+        "Unichain Ecosystem",
+        "Monad Ecosystem",
+        "Xlayer Ecosystem"
+      ],
+      "tag-groups": [
+        "INDUSTRY",
+        "CATEGORY",
+        "CATEGORY",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "CATEGORY",
+        "PLATFORM",
+        "PLATFORM",
+        "CATEGORY",
+        "CATEGORY",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "CATEGORY",
+        "CATEGORY",
+        "CATEGORY",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "CATEGORY"
+      ],
+      "platform": {
+        "id": "1027",
+        "name": "Ethereum",
+        "symbol": "ETH",
+        "slug": "ethereum",
+        "token_address": "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599"
+      },
+      "twitter_username": "WrappedBTC",
+      "is_hidden": 0,
+      "date_launched": "2019-01-30T00:00:00.000Z",
+      "contract_address": [
+        {
+          "contract_address": "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
+          "platform": {
+            "name": "Ethereum",
+            "coin": {
+              "id": "1027",
+              "name": "Ethereum",
+              "symbol": "ETH",
+              "slug": "ethereum"
+            }
+          }
+        },
+        {
+          "contract_address": "0x503b2ddc059b81788fd1239561596614b27faade",
+          "platform": {
+            "name": "Viction",
+            "coin": {
+              "id": "2570",
+              "name": "Viction",
+              "symbol": "VIC",
+              "slug": "viction"
+            }
+          }
+        },
+        {
+          "contract_address": "5XZw2LKTyrfvfiskJ78AMpackRjPcyCif1WhUsPDuVqQ",
+          "platform": {
+            "name": "Solana",
+            "coin": {
+              "id": "5426",
+              "name": "Solana",
+              "symbol": "SOL",
+              "slug": "solana"
+            }
+          }
+        },
+        {
+          "contract_address": "terra1aa7upykmmqqc63l924l5qfap8mrmx5rfdm0v55",
+          "platform": {
+            "name": "Terra Classic",
+            "coin": {
+              "id": "4172",
+              "name": "Terra Classic",
+              "symbol": "LUNC",
+              "slug": "terra-luna"
+            }
+          }
+        },
+        {
+          "contract_address": "CPhNn4f754kvEvt7UFbC5NScGT7BNWuZivuEwPF2BpPY",
+          "platform": {
+            "name": "Waves",
+            "coin": {
+              "id": "1274",
+              "name": "Waves",
+              "symbol": "WAVES",
+              "slug": "waves"
+            }
+          }
+        },
+        {
+          "contract_address": "0x321162Cd933E2Be498Cd2267a90534A804051b11",
+          "platform": {
+            "name": "Fantom",
+            "coin": {
+              "id": "3513",
+              "name": "Fantom (Migrated to Sonic)",
+              "symbol": "FTM",
+              "slug": "fantom"
+            }
+          }
+        },
+        {
+          "contract_address": "0x1bfd67037b42cf73acf2047067bd4f2c47d9bfd6",
+          "platform": {
+            "name": "Polygon",
+            "coin": {
+              "id": "28321",
+              "name": "Polygon (prev. MATIC)",
+              "symbol": "POL",
+              "slug": "polygon-ecosystem-token"
+            }
+          }
+        },
+        {
+          "contract_address": "0x408d4cd0adb7cebd1f1a1c33a0ba2098e1295bab",
+          "platform": {
+            "name": "Avalanche C-Chain",
+            "coin": {
+              "id": "5805",
+              "name": "Avalanche",
+              "symbol": "AVAX",
+              "slug": "avalanche"
+            }
+          }
+        },
+        {
+          "contract_address": "0x1f545487c62e5acfea45dcadd9c627361d1616d8",
+          "platform": {
+            "name": "Conflux",
+            "coin": {
+              "id": "7334",
+              "name": "Conflux",
+              "symbol": "CFX",
+              "slug": "conflux-network"
+            }
+          }
+        },
+        {
+          "contract_address": "0x68f180fcce6836688e9084f035309e29bf0a2095",
+          "platform": {
+            "name": "Optimism",
+            "coin": {
+              "id": "11840",
+              "name": "Optimism",
+              "symbol": "OP",
+              "slug": "optimism-ethereum"
+            }
+          }
+        },
+        {
+          "contract_address": "0xfA93C12Cd345c658bc4644D1D4E1B9615952258C",
+          "platform": {
+            "name": "KCC",
+            "coin": {
+              "id": "2087",
+              "name": "KuCoin Token",
+              "symbol": "KCS",
+              "slug": "kucoin-token"
+            }
+          }
+        },
+        {
+          "contract_address": "TYhWwKpw43ENFWBTGpzLHn3882f2au7SMi",
+          "platform": {
+            "name": "Tron20",
+            "coin": {
+              "id": "1958",
+              "name": "TRON",
+              "symbol": "TRX",
+              "slug": "tron"
+            }
+          }
+        },
+        {
+          "contract_address": "0x3095c7557bcb296ccc6e363de01b760ba031f2d9",
+          "platform": {
+            "name": "Harmony",
+            "coin": {
+              "id": "3945",
+              "name": "Harmony",
+              "symbol": "ONE",
+              "slug": "harmony"
+            }
+          }
+        },
+        {
+          "contract_address": "zil1wha8mzaxhm22dpm5cav2tepuldnr8kwkvmqtjq",
+          "platform": {
+            "name": "Zilliqa",
+            "coin": {
+              "id": "2469",
+              "name": "Zilliqa",
+              "symbol": "ZIL",
+              "slug": "zilliqa"
+            }
+          }
+        },
+        {
+          "contract_address": "0x922d641a426dcffaef11680e5358f34d97d112e1",
+          "platform": {
+            "name": "Moonbeam",
+            "coin": {
+              "id": "6836",
+              "name": "Moonbeam",
+              "symbol": "GLMR",
+              "slug": "moonbeam"
+            }
+          }
+        },
+        {
+          "contract_address": "0x2f2a2543B76A4166549F7aaB2e75Bef0aefC5B0f",
+          "platform": {
+            "name": "Arbitrum",
+            "coin": {
+              "id": "11841",
+              "name": "Arbitrum",
+              "symbol": "ARB",
+              "slug": "arbitrum"
+            }
+          }
+        },
+        {
+          "contract_address": "0x78f811a431d248c1edcf6d95ec8551879b2897c3",
+          "platform": {
+            "name": "Moonriver",
+            "coin": {
+              "id": "9285",
+              "name": "Moonriver",
+              "symbol": "MOVR",
+              "slug": "moonriver"
+            }
+          }
+        },
+        {
+          "contract_address": "0xC7b93720F73b037394cE00f954f849Ed484a3dEA",
+          "platform": {
+            "name": "IoTex",
+            "coin": {
+              "id": "2777",
+              "name": "IoTeX",
+              "symbol": "IOTX",
+              "slug": "iotex"
+            }
+          }
+        },
+        {
+          "contract_address": "2260fac5e5542a773aa44fbcfedf7c193bc2c599.factory.bridge.near",
+          "platform": {
+            "name": "Near",
+            "coin": {
+              "id": "6535",
+              "name": "NEAR Protocol",
+              "symbol": "NEAR",
+              "slug": "near-protocol"
+            }
+          }
+        },
+        {
+          "contract_address": "0x7627b27594bc71e6Ab0fCE755aE8931EB1E12DAC",
+          "platform": {
+            "name": "Telos",
+            "coin": {
+              "id": "4660",
+              "name": "Telos",
+              "symbol": "TLOS",
+              "slug": "telos"
+            }
+          }
+        },
+        {
+          "contract_address": "0x313dbD8e65C6499dE939e5317cA97Ccc6eD4c621",
+          "platform": {
+            "name": "Velas",
+            "coin": {
+              "id": "4747",
+              "name": "Velas",
+              "symbol": "VLX",
+              "slug": "velas"
+            }
+          }
+        },
+        {
+          "contract_address": "0x062E66477Faf219F25D27dCED647BF57C3107d52",
+          "platform": {
+            "name": "Cronos",
+            "coin": {
+              "id": "3635",
+              "name": "Cronos",
+              "symbol": "CRO",
+              "slug": "cronos"
+            }
+          }
+        },
+        {
+          "contract_address": "factory/osmo1z0qrq605sjgcqpylfl4aa6s90x738j7m58wyatt0tdzflg2ha26q67k743/wbtc",
+          "platform": {
+            "name": "Osmosis",
+            "coin": {
+              "id": "12220",
+              "name": "Osmosis",
+              "symbol": "OSMO",
+              "slug": "osmosis"
+            }
+          }
+        },
+        {
+          "contract_address": "0xf4eb217ba2454613b15dbdea6e5f22276410e89e",
+          "platform": {
+            "name": "Aurora",
+            "coin": {
+              "id": "14803",
+              "name": "Aurora",
+              "symbol": "AURORA",
+              "slug": "aurora-near"
+            }
+          }
+        },
+        {
+          "contract_address": "0xa5B55ab1dAF0F8e1EFc0eB1931a957fd89B918f4",
+          "platform": {
+            "name": "Metis Andromeda",
+            "coin": {
+              "id": "9640",
+              "name": "Metis",
+              "symbol": "METIS",
+              "slug": "metisdao"
+            }
+          }
+        },
+        {
+          "contract_address": "SP3K8BC0PPEVCV7NZ6QSRWPQ2JE9E5B6N3PA0KBR9.token-wbtc",
+          "platform": {
+            "name": "Stacks",
+            "coin": {
+              "id": "4847",
+              "name": "Stacks",
+              "symbol": "STX",
+              "slug": "stacks"
+            }
+          }
+        },
+        {
+          "contract_address": "0:2ba32b75870d572e255809b7b423f30f36dd5dea075bd5f026863fceb81f2bcf",
+          "platform": {
+            "name": "Everscale",
+            "coin": {
+              "id": "7505",
+              "name": "Everscale",
+              "symbol": "EVER",
+              "slug": "everscale"
+            }
+          }
+        },
+        {
+          "contract_address": "0x4bbd68d8b1f25ae7b460e3347c637fe9e7338e0c",
+          "platform": {
+            "name": "EthereumPoW",
+            "coin": {
+              "id": "21296",
+              "name": "EthereumPoW",
+              "symbol": "ETHW",
+              "slug": "ethereum-pow"
+            }
+          }
+        },
+        {
+          "contract_address": "EQDcBkGHmC4pTf34x3Gm05XvepO5w60DNxZ-XT4I6-UGG5L5",
+          "platform": {
+            "name": "TON",
+            "coin": {
+              "id": "11419",
+              "name": "Gram (prev. Toncoin)",
+              "symbol": "GRAM",
+              "slug": "gram"
+            }
+          }
+        },
+        {
+          "contract_address": "0xaafb102dd0902f5055cadecd687fb5b71ca82ef0e0285d90afde828ec58ca96b::btc::BTC",
+          "platform": {
+            "name": "Sui Network",
+            "coin": {
+              "id": "20947",
+              "name": "Sui",
+              "symbol": "SUI",
+              "slug": "sui"
+            }
+          }
+        },
+        {
+          "contract_address": "0xBBeB516fb02a01611cBBE0453Fe3c580D7281011",
+          "platform": {
+            "name": "zkSync Era",
+            "coin": {
+              "id": "24091",
+              "name": "ZKsync",
+              "symbol": "ZK",
+              "slug": "zksync"
+            }
+          }
+        },
+        {
+          "contract_address": "0x03fe2b97c1fd336e750087d68b9b867997fd64a2661ff3ca5a7c771641e8e7ac",
+          "platform": {
+            "name": "Starknet",
+            "coin": {
+              "id": "22691",
+              "name": "Starknet",
+              "symbol": "STRK",
+              "slug": "starknet-token"
+            }
+          }
+        },
+        {
+          "contract_address": "0xf6d226f9dc15d9bb51182815b320d3fbe324e1ba",
+          "platform": {
+            "name": "Merlin",
+            "coin": {
+              "id": "30712",
+              "name": "Merlin Chain",
+              "symbol": "MERL",
+              "slug": "merlin-chain"
+            }
+          }
+        },
+        {
+          "contract_address": "0x0555E30da8f98308EdB960aa94C0Db47230d2B9c",
+          "platform": {
+            "name": "Unichain",
+            "coin": {
+              "id": "7083",
+              "name": "Uniswap",
+              "symbol": "UNI",
+              "slug": "uniswap"
+            }
+          }
+        },
+        {
+          "contract_address": "0x0555E30da8f98308EdB960aa94C0Db47230d2B9c",
+          "platform": {
+            "name": "Monad",
+            "coin": {
+              "id": "30495",
+              "name": "Monad",
+              "symbol": "MON",
+              "slug": "monad"
+            }
+          }
+        },
+        {
+          "contract_address": "0xbfc94cd2b1e55999cfc7347a9313e88702b83d0f",
+          "platform": {
+            "name": "Etherlink",
+            "coin": {
+              "id": "2011",
+              "name": "Tezos",
+              "symbol": "XTZ",
+              "slug": "tezos"
+            }
+          }
+        }
+      ],
+      "self_reported_circulating_supply": 125330,
+      "self_reported_tags": [
+        "Store Of Value",
+        "DeFi",
+        "Smart Contracts",
+        "Stablecoin",
+        "Token"
+      ],
+      "self_reported_market_cap": 6353332136.147107,
+      "infinite_supply": false
+    },
+    "4023": {
+      "id": 4023,
+      "name": "Bitcoin BEP2",
+      "symbol": "BTCB",
+      "category": "token",
+      "slug": "bitcoin-bep2",
+      "subreddit": "",
+      "tag-names": [
+        "DeFi",
+        "BNB Chain Ecosystem",
+        "Bitcoin Ecosystem",
+        "Rehypothecated Crypto"
+      ],
+      "tag-groups": [
+        "CATEGORY",
+        "PLATFORM",
+        "PLATFORM",
+        "CATEGORY"
+      ],
+      "platform": {
+        "id": "1839",
+        "name": "BNB",
+        "symbol": "BNB",
+        "slug": "bnb",
+        "token_address": "0x7130d2a12b9bcbfae4f2634d864a1ee1ce3ead9c"
+      },
+      "twitter_username": "",
+      "is_hidden": 0,
+      "contract_address": [
+        {
+          "contract_address": "0x7130d2a12b9bcbfae4f2634d864a1ee1ce3ead9c",
+          "platform": {
+            "name": "BNB Smart Chain (BEP20)",
+            "coin": {
+              "id": "1839",
+              "name": "BNB",
+              "symbol": "BNB",
+              "slug": "bnb"
+            }
+          }
+        },
+        {
+          "contract_address": "BTCB-1DE",
+          "platform": {
+            "name": "BNB Beacon Chain (BEP2)",
+            "coin": {
+              "id": "1839",
+              "name": "BNB",
+              "symbol": "BNB",
+              "slug": "bnb"
+            }
+          }
+        }
+      ],
+      "infinite_supply": false
+    },
+    "5777": {
+      "id": 5777,
+      "name": "renBTC",
+      "symbol": "RENBTC",
+      "category": "token",
+      "slug": "renbtc",
+      "subreddit": "renproject",
+      "tag-names": [
+        "DeFi",
+        "Ethereum Ecosystem",
+        "Wrapped Tokens",
+        "Polygon Ecosystem",
+        "Fantom Ecosystem",
+        "BNB Chain Ecosystem",
+        "Bitcoin Ecosystem",
+        "Rehypothecated Crypto",
+        "Gnosis Chain Ecosystem"
+      ],
+      "tag-groups": [
+        "CATEGORY",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "CATEGORY",
+        "PLATFORM"
+      ],
+      "platform": {
+        "id": "1027",
+        "name": "Ethereum",
+        "symbol": "ETH",
+        "slug": "ethereum",
+        "token_address": "0xeb4c2781e4eba804ce9a9803c67d0893436bb27d"
+      },
+      "twitter_username": "renprotocol",
+      "is_hidden": 0,
+      "date_launched": "2020-05-26T00:00:00.000Z",
+      "contract_address": [
+        {
+          "contract_address": "0xeb4c2781e4eba804ce9a9803c67d0893436bb27d",
+          "platform": {
+            "name": "Ethereum",
+            "coin": {
+              "id": "1027",
+              "name": "Ethereum",
+              "symbol": "ETH",
+              "slug": "ethereum"
+            }
+          }
+        },
+        {
+          "contract_address": "0x4A88248BAa5b39bB4A9CAa697Fb7f8ae0C3f0ddB",
+          "platform": {
+            "name": "Gnosis Chain",
+            "coin": {
+              "id": "1659",
+              "name": "Gnosis",
+              "symbol": "GNO",
+              "slug": "gnosis-gno"
+            }
+          }
+        },
+        {
+          "contract_address": "0xfce146bf3146100cfe5db4129cf6c82b0ef4ad8c",
+          "platform": {
+            "name": "BNB Smart Chain (BEP20)",
+            "coin": {
+              "id": "1839",
+              "name": "BNB",
+              "symbol": "BNB",
+              "slug": "bnb"
+            }
+          }
+        },
+        {
+          "contract_address": "0xDBf31dF14B66535aF65AaC99C32e9eA844e14501",
+          "platform": {
+            "name": "Fantom",
+            "coin": {
+              "id": "3513",
+              "name": "Fantom (Migrated to Sonic)",
+              "symbol": "FTM",
+              "slug": "fantom"
+            }
+          }
+        },
+        {
+          "contract_address": "0xDBf31dF14B66535aF65AaC99C32e9eA844e14501",
+          "platform": {
+            "name": "Polygon",
+            "coin": {
+              "id": "28321",
+              "name": "Polygon (prev. MATIC)",
+              "symbol": "POL",
+              "slug": "polygon-ecosystem-token"
+            }
+          }
+        }
+      ],
+      "infinite_supply": false
+    },
+    "9486": {
+      "id": 9486,
+      "name": "Bitcoin TRC20",
+      "symbol": "BTCT",
+      "category": "token",
+      "slug": "bitcoin-trc20",
+      "subreddit": "",
+      "tag-names": [
+        "DeFi",
+        "Rehypothecated Crypto",
+        "Tron20 Ecosystem"
+      ],
+      "tag-groups": [
+        "CATEGORY",
+        "CATEGORY",
+        "PLATFORM"
+      ],
+      "platform": {
+        "id": "1958",
+        "name": "TRON",
+        "symbol": "TRX",
+        "slug": "tron",
+        "token_address": "TN3W4H6rK2ce4vX9YnFQHwKENnHjoxb3m9"
+      },
+      "twitter_username": "",
+      "is_hidden": 0,
+      "date_launched": "2020-09-29T00:00:00.000Z",
+      "contract_address": [
+        {
+          "contract_address": "TN3W4H6rK2ce4vX9YnFQHwKENnHjoxb3m9",
+          "platform": {
+            "name": "Tron20",
+            "coin": {
+              "id": "1958",
+              "name": "TRON",
+              "symbol": "TRX",
+              "slug": "tron"
+            }
+          }
+        }
+      ],
+      "self_reported_circulating_supply": 25000,
+      "self_reported_market_cap": 1263858081.4181151,
+      "infinite_supply": false
+    },
+    "20721": {
+      "id": 20721,
+      "name": "Lombard Bridged BTC",
+      "symbol": "BTC.b",
+      "category": "token",
+      "slug": "bitcoin-avalanche-bridged",
+      "subreddit": "",
+      "tag-names": [
+        "DeFi",
+        "Ethereum Ecosystem",
+        "Avalanche Ecosystem",
+        "Bitcoin Ecosystem",
+        "Rehypothecated Crypto",
+        "Monad Ecosystem"
+      ],
+      "tag-groups": [
+        "CATEGORY",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "CATEGORY",
+        "PLATFORM"
+      ],
+      "platform": {
+        "id": "1027",
+        "name": "Ethereum",
+        "symbol": "ETH",
+        "slug": "ethereum",
+        "token_address": "0xB0F70C0bD6FD87dbEb7C10dC692a2a6106817072"
+      },
+      "twitter_username": "Lombard_Finance",
+      "is_hidden": 0,
+      "date_launched": "2025-10-14T00:00:00.000Z",
+      "contract_address": [
+        {
+          "contract_address": "0xB0F70C0bD6FD87dbEb7C10dC692a2a6106817072",
+          "platform": {
+            "name": "Ethereum",
+            "coin": {
+              "id": "1027",
+              "name": "Ethereum",
+              "symbol": "ETH",
+              "slug": "ethereum"
+            }
+          }
+        },
+        {
+          "contract_address": "0x152b9d0FdC40C096757F570A51E494bd4b943E50",
+          "platform": {
+            "name": "Avalanche C-Chain",
+            "coin": {
+              "id": "5805",
+              "name": "Avalanche",
+              "symbol": "AVAX",
+              "slug": "avalanche"
+            }
+          }
+        },
+        {
+          "contract_address": "0xB0F70C0bD6FD87dbEb7C10dC692a2a6106817072",
+          "platform": {
+            "name": "Monad",
+            "coin": {
+              "id": "30495",
+              "name": "Monad",
+              "symbol": "MON",
+              "slug": "monad"
+            }
+          }
+        },
+        {
+          "contract_address": "0xB0F70C0bD6FD87dbEb7C10dC692a2a6106817072",
+          "platform": {
+            "name": "MegaETH",
+            "coin": {
+              "id": "38770",
+              "name": "MegaETH",
+              "symbol": "MEGA",
+              "slug": "megaeth"
+            }
+          }
+        },
+        {
+          "contract_address": "0xB0F70C0bD6FD87dbEb7C10dC692a2a6106817072",
+          "platform": {
+            "name": "Katana",
+            "coin": {
+              "id": "38769",
+              "name": "Katana",
+              "symbol": "KAT",
+              "slug": "katana-network"
+            }
+          }
+        },
+        {
+          "contract_address": "0xB0F70C0bD6FD87dbEb7C10dC692a2a6106817072",
+          "platform": {
+            "name": "Stable",
+            "coin": {
+              "id": "38517",
+              "name": "USDT0",
+              "symbol": "USDT0",
+              "slug": "usdt0"
+            }
+          }
+        }
+      ],
+      "self_reported_tags": [
+        "DeFi"
+      ],
+      "infinite_supply": false
+    },
+    "26133": {
+      "id": 26133,
+      "name": "tBTC",
+      "symbol": "tBTC",
+      "category": "token",
+      "slug": "tbtc-token",
+      "subreddit": "thresholdnetwork",
+      "tag-names": [
+        "DeFi",
+        "Ethereum Ecosystem",
+        "Solana Ecosystem",
+        "Polygon Ecosystem",
+        "Arbitrum Ecosystem",
+        "Optimism Ecosystem",
+        "Bitcoin Ecosystem",
+        "Base Ecosystem",
+        "Rehypothecated Crypto",
+        "Starknet Ecosystem"
+      ],
+      "tag-groups": [
+        "CATEGORY",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "CATEGORY",
+        "PLATFORM"
+      ],
+      "platform": {
+        "id": "1027",
+        "name": "Ethereum",
+        "symbol": "ETH",
+        "slug": "ethereum",
+        "token_address": "0x18084fba666a33d37592fa2633fd49a74dd93a88"
+      },
+      "twitter_username": "tBTC_project",
+      "is_hidden": 0,
+      "date_launched": "2023-01-30T00:00:00.000Z",
+      "contract_address": [
+        {
+          "contract_address": "0x18084fba666a33d37592fa2633fd49a74dd93a88",
+          "platform": {
+            "name": "Ethereum",
+            "coin": {
+              "id": "1027",
+              "name": "Ethereum",
+              "symbol": "ETH",
+              "slug": "ethereum"
+            }
+          }
+        },
+        {
+          "contract_address": "6DNSN2BJsaPFdFFc1zP37kkeNe4Usc1Sqkzr9C9vPWcU",
+          "platform": {
+            "name": "Solana",
+            "coin": {
+              "id": "5426",
+              "name": "Solana",
+              "symbol": "SOL",
+              "slug": "solana"
+            }
+          }
+        },
+        {
+          "contract_address": "0x236aa50979D5f3De3Bd1Eeb40E81137F22ab794b",
+          "platform": {
+            "name": "Polygon",
+            "coin": {
+              "id": "28321",
+              "name": "Polygon (prev. MATIC)",
+              "symbol": "POL",
+              "slug": "polygon-ecosystem-token"
+            }
+          }
+        },
+        {
+          "contract_address": "0x6c84a8f1c29108F47a79964b5Fe888D4f4D0dE40",
+          "platform": {
+            "name": "Optimism",
+            "coin": {
+              "id": "11840",
+              "name": "Optimism",
+              "symbol": "OP",
+              "slug": "optimism-ethereum"
+            }
+          }
+        },
+        {
+          "contract_address": "0x6c84a8f1c29108f47a79964b5fe888d4f4d0de40",
+          "platform": {
+            "name": "Arbitrum",
+            "coin": {
+              "id": "11841",
+              "name": "Arbitrum",
+              "symbol": "ARB",
+              "slug": "arbitrum"
+            }
+          }
+        },
+        {
+          "contract_address": "0x04daa17763b286d1e59b97c283c0b8c949994c361e426a28f743c67bdfe9a32f",
+          "platform": {
+            "name": "Starknet",
+            "coin": {
+              "id": "22691",
+              "name": "Starknet",
+              "symbol": "STRK",
+              "slug": "starknet-token"
+            }
+          }
+        },
+        {
+          "contract_address": "0x236aa50979d5f3de3bd1eeb40e81137f22ab794b",
+          "platform": {
+            "name": "Base",
+            "coin": {
+              "id": "27716",
+              "name": "Base",
+              "symbol": "-",
+              "slug": "base"
+            }
+          }
+        }
+      ],
+      "self_reported_circulating_supply": 6080.1,
+      "self_reported_tags": [
+        "DeFi",
+        "Ethereum Ecosystem",
+        "Polkadot Ecosystem",
+        "Solana Ecosystem",
+        "Lending & Borrowing",
+        "Wrapped Tokens",
+        "Polygon Ecosystem",
+        "Web3",
+        "Arbitrum Ecosystem",
+        "Sui Ecosystem",
+        "Optimism Ecosystem",
+        "Bitcoin Ecosystem",
+        "Base Ecosystem",
+        "Starknet Ecosystem",
+        "BTCfi",
+        "Tokenized Assets"
+      ],
+      "self_reported_market_cap": 307137124.3035378,
+      "infinite_supply": false
+    },
+    "26597": {
+      "id": 26597,
+      "name": "XenBitcoin",
+      "symbol": "XBTC",
+      "category": "token",
+      "slug": "xen-bitcoin",
+      "subreddit": "",
+      "tag-names": [
+        "Pulsechain Ecosystem"
+      ],
+      "tag-groups": [
+        "PLATFORM"
+      ],
+      "platform": {
+        "id": "11145",
+        "name": "Pulsechain",
+        "symbol": "PLS",
+        "slug": "pulsechain",
+        "token_address": "0xB971a3429c04d96F8a75EDaC7bc79e7C4672b4E6"
+      },
+      "twitter_username": "Xen_Bitcoin",
+      "is_hidden": 0,
+      "contract_address": [
+        {
+          "contract_address": "0xB971a3429c04d96F8a75EDaC7bc79e7C4672b4E6",
+          "platform": {
+            "name": "PulseChain",
+            "coin": {
+              "id": "11145",
+              "name": "Pulsechain",
+              "symbol": "PLS",
+              "slug": "pulsechain"
+            }
+          }
+        }
+      ],
+      "infinite_supply": false
+    },
+    "28909": {
+      "id": 28909,
+      "name": "Chain-key Bitcoin",
+      "symbol": "CKBTC",
+      "category": "token",
+      "slug": "chain-key-bitcoin",
+      "subreddit": "",
+      "tag-names": [
+        "DeFi",
+        "[Deprecated] ICP Ecosystem",
+        "Internet Computer Ecosystem",
+        "DePIN",
+        "Rehypothecated Crypto"
+      ],
+      "tag-groups": [
+        "CATEGORY",
+        "PLATFORM",
+        "PLATFORM",
+        "INDUSTRY",
+        "CATEGORY"
+      ],
+      "platform": {
+        "id": "8916",
+        "name": "Internet Computer",
+        "symbol": "ICP",
+        "slug": "internet-computer",
+        "token_address": "mxzaz-hqaaa-aaaar-qaada-cai"
+      },
+      "twitter_username": "dfinity",
+      "is_hidden": 0,
+      "date_launched": "2023-02-03T00:00:00.000Z",
+      "contract_address": [
+        {
+          "contract_address": "mxzaz-hqaaa-aaaar-qaada-cai",
+          "platform": {
+            "name": "ICP",
+            "coin": {
+              "id": "8916",
+              "name": "Internet Computer",
+              "symbol": "ICP",
+              "slug": "internet-computer"
+            }
+          }
+        }
+      ],
+      "self_reported_circulating_supply": 233.39,
+      "self_reported_tags": [
+        "Cross-Chain",
+        "Rehypothecated Crypto",
+        "BTCfi"
+      ],
+      "self_reported_market_cap": 12779587.585607652,
+      "infinite_supply": false
+    },
+    "28970": {
+      "id": 28970,
+      "name": "teleBTC",
+      "symbol": "TELEBTC",
+      "category": "token",
+      "slug": "telebtc-new",
+      "subreddit": "",
+      "tag-names": [
+        "DeFi",
+        "Wrapped Tokens",
+        "Polygon Ecosystem",
+        "BNB Chain Ecosystem",
+        "Rehypothecated Crypto"
+      ],
+      "tag-groups": [
+        "CATEGORY",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "CATEGORY"
+      ],
+      "platform": {
+        "id": "28321",
+        "name": "Polygon (prev. MATIC)",
+        "symbol": "POL",
+        "slug": "polygon-ecosystem-token",
+        "token_address": "0x3BF668Fe1ec79a84cA8481CEAD5dbb30d61cC685"
+      },
+      "twitter_username": "teleport_dao",
+      "is_hidden": 0,
+      "date_launched": "2023-03-15T00:00:00.000Z",
+      "contract_address": [
+        {
+          "contract_address": "0x3BF668Fe1ec79a84cA8481CEAD5dbb30d61cC685",
+          "platform": {
+            "name": "Polygon",
+            "coin": {
+              "id": "28321",
+              "name": "Polygon (prev. MATIC)",
+              "symbol": "POL",
+              "slug": "polygon-ecosystem-token"
+            }
+          }
+        },
+        {
+          "contract_address": "0xC58C1117DA964aEbe91fEF88f6f5703e79bdA574",
+          "platform": {
+            "name": "BNB Smart Chain (BEP20)",
+            "coin": {
+              "id": "1839",
+              "name": "BNB",
+              "symbol": "BNB",
+              "slug": "bnb"
+            }
+          }
+        }
+      ],
+      "infinite_supply": false
+    },
+    "32306": {
+      "id": 32306,
+      "name": "Function",
+      "symbol": "FBTC",
+      "category": "token",
+      "slug": "ignition-fbtc",
+      "subreddit": "",
+      "tag-names": [
+        "DeFi",
+        "Interoperability",
+        "Ethereum Ecosystem",
+        "Bitcoin Ecosystem",
+        "Rehypothecated Crypto",
+        "Mantle Ecosystem"
+      ],
+      "tag-groups": [
+        "CATEGORY",
+        "CATEGORY",
+        "PLATFORM",
+        "PLATFORM",
+        "CATEGORY",
+        "PLATFORM"
+      ],
+      "platform": {
+        "id": "1027",
+        "name": "Ethereum",
+        "symbol": "ETH",
+        "slug": "ethereum",
+        "token_address": "0xC96dE26018A54D51c097160568752c4E3BD6C364"
+      },
+      "twitter_username": "FunctionBTC",
+      "is_hidden": 0,
+      "date_launched": "2024-07-11T00:00:00.000Z",
+      "contract_address": [
+        {
+          "contract_address": "0xC96dE26018A54D51c097160568752c4E3BD6C364",
+          "platform": {
+            "name": "Ethereum",
+            "coin": {
+              "id": "1027",
+              "name": "Ethereum",
+              "symbol": "ETH",
+              "slug": "ethereum"
+            }
+          }
+        },
+        {
+          "contract_address": "0xc96de26018a54d51c097160568752c4e3bd6c364",
+          "platform": {
+            "name": "Mantle",
+            "coin": {
+              "id": "27075",
+              "name": "Mantle",
+              "symbol": "MNT",
+              "slug": "mantle"
+            }
+          }
+        }
+      ],
+      "infinite_supply": false
+    },
+    "32994": {
+      "id": 32994,
+      "name": "Coinbase Wrapped BTC",
+      "symbol": "CBBTC",
+      "category": "token",
+      "slug": "coinbase-wrapped-btc",
+      "subreddit": "",
+      "tag-names": [
+        "DeFi",
+        "Ethereum Ecosystem",
+        "Solana Ecosystem",
+        "Wrapped Tokens",
+        "Arbitrum Ecosystem",
+        "Bitcoin Ecosystem",
+        "Base Ecosystem",
+        "Rehypothecated Crypto",
+        "Monad Ecosystem",
+        "Robinhood Ecosystem"
+      ],
+      "tag-groups": [
+        "CATEGORY",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "CATEGORY",
+        "PLATFORM",
+        "CATEGORY"
+      ],
+      "platform": {
+        "id": "1027",
+        "name": "Ethereum",
+        "symbol": "ETH",
+        "slug": "ethereum",
+        "token_address": "0xcbB7C0000aB88B473b1f5aFd9ef808440eed33Bf"
+      },
+      "twitter_username": "coinbase",
+      "is_hidden": 0,
+      "date_launched": "2024-09-11T00:00:00.000Z",
+      "contract_address": [
+        {
+          "contract_address": "0xcbB7C0000aB88B473b1f5aFd9ef808440eed33Bf",
+          "platform": {
+            "name": "Ethereum",
+            "coin": {
+              "id": "1027",
+              "name": "Ethereum",
+              "symbol": "ETH",
+              "slug": "ethereum"
+            }
+          }
+        },
+        {
+          "contract_address": "0xcbB7C0000aB88B473b1f5aFd9ef808440eed33Bf",
+          "platform": {
+            "name": "Base",
+            "coin": {
+              "id": "27716",
+              "name": "Base",
+              "symbol": "-",
+              "slug": "base"
+            }
+          }
+        },
+        {
+          "contract_address": "cbbtcf3aa214zXHbiAZQwf4122FBYbraNdFqgw4iMij",
+          "platform": {
+            "name": "Solana",
+            "coin": {
+              "id": "5426",
+              "name": "Solana",
+              "symbol": "SOL",
+              "slug": "solana"
+            }
+          }
+        },
+        {
+          "contract_address": "0xd18B7EC58Cdf4876f6AFebd3Ed1730e4Ce10414b",
+          "platform": {
+            "name": "Monad",
+            "coin": {
+              "id": "30495",
+              "name": "Monad",
+              "symbol": "MON",
+              "slug": "monad"
+            }
+          }
+        },
+        {
+          "contract_address": "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
+          "platform": {
+            "name": "Arbitrum",
+            "coin": {
+              "id": "11841",
+              "name": "Arbitrum",
+              "symbol": "ARB",
+              "slug": "arbitrum"
+            }
+          }
+        },
+        {
+          "contract_address": "0xcec185eb182c47d1ba1efc84e6959e18cd620be4",
+          "platform": {
+            "name": "Robinhood Chain",
+            "coin": {
+              "id": "40670",
+              "name": "Robinhood",
+              "symbol": "-",
+              "slug": "robinhood-placeholder"
+            }
+          }
+        }
+      ],
+      "infinite_supply": false
+    },
+    "33310": {
+      "id": 33310,
+      "name": "xSolvBTC",
+      "symbol": "xSolvBTC",
+      "category": "token",
+      "slug": "xsolvbtc",
+      "subreddit": "",
+      "tag-names": [
+        "DeFi",
+        "Ethereum Ecosystem",
+        "Avalanche Ecosystem",
+        "BNB Chain Ecosystem",
+        "Bitcoin Ecosystem",
+        "Rehypothecated Crypto",
+        "Merlin Ecosystem",
+        "Corn Ecosystem"
+      ],
+      "tag-groups": [
+        "CATEGORY",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "CATEGORY",
+        "PLATFORM",
+        "CATEGORY"
+      ],
+      "platform": {
+        "id": "1027",
+        "name": "Ethereum",
+        "symbol": "ETH",
+        "slug": "ethereum",
+        "token_address": "0xd9d920aa40f578ab794426f5c90f6c731d159def"
+      },
+      "twitter_username": "SolvProtocol",
+      "is_hidden": 0,
+      "date_launched": "2021-05-01T00:00:00.000Z",
+      "contract_address": [
+        {
+          "contract_address": "0xd9d920aa40f578ab794426f5c90f6c731d159def",
+          "platform": {
+            "name": "Ethereum",
+            "coin": {
+              "id": "1027",
+              "name": "Ethereum",
+              "symbol": "ETH",
+              "slug": "ethereum"
+            }
+          }
+        },
+        {
+          "contract_address": "0x1346b618dc92810ec74163e4c27004c921d446a5",
+          "platform": {
+            "name": "BNB Smart Chain (BEP20)",
+            "coin": {
+              "id": "1839",
+              "name": "BNB",
+              "symbol": "BNB",
+              "slug": "bnb"
+            }
+          }
+        },
+        {
+          "contract_address": "0xcc0966d8418d412c599a6421b760a847eb169a8c",
+          "platform": {
+            "name": "Avalanche C-Chain",
+            "coin": {
+              "id": "5805",
+              "name": "Avalanche",
+              "symbol": "AVAX",
+              "slug": "avalanche"
+            }
+          }
+        },
+        {
+          "contract_address": "0x1760900aCA15B90Fa2ECa70CE4b4EC441c2CF6c5",
+          "platform": {
+            "name": "Merlin",
+            "coin": {
+              "id": "30712",
+              "name": "Merlin Chain",
+              "symbol": "MERL",
+              "slug": "merlin-chain"
+            }
+          }
+        }
+      ],
+      "self_reported_circulating_supply": 21000000,
+      "self_reported_tags": [
+        "Platform",
+        "DeFi"
+      ],
+      "self_reported_market_cap": 1016089098729.8461,
+      "infinite_supply": false
+    },
+    "33312": {
+      "id": 33312,
+      "name": "SolvBTC",
+      "symbol": "SolvBTC",
+      "category": "token",
+      "slug": "solv-btc",
+      "subreddit": "",
+      "tag-names": [
+        "DeFi",
+        "Ethereum Ecosystem",
+        "Avalanche Ecosystem",
+        "Arbitrum Ecosystem",
+        "BNB Chain Ecosystem",
+        "Bitcoin Ecosystem",
+        "Rehypothecated Crypto",
+        "Starknet Ecosystem",
+        "Merlin Ecosystem",
+        "Corn Ecosystem"
+      ],
+      "tag-groups": [
+        "CATEGORY",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "CATEGORY",
+        "PLATFORM",
+        "PLATFORM",
+        "CATEGORY"
+      ],
+      "platform": {
+        "id": "1027",
+        "name": "Ethereum",
+        "symbol": "ETH",
+        "slug": "ethereum",
+        "token_address": "0x7a56e1c57c7475ccf742a1832b028f0456652f97"
+      },
+      "twitter_username": "SolvProtocol",
+      "is_hidden": 0,
+      "date_launched": "2021-04-30T00:00:00.000Z",
+      "contract_address": [
+        {
+          "contract_address": "0x7a56e1c57c7475ccf742a1832b028f0456652f97",
+          "platform": {
+            "name": "Ethereum",
+            "coin": {
+              "id": "1027",
+              "name": "Ethereum",
+              "symbol": "ETH",
+              "slug": "ethereum"
+            }
+          }
+        },
+        {
+          "contract_address": "0x4aae823a6a0b376De6A78e74eCC5b079d38cBCf7",
+          "platform": {
+            "name": "BNB Smart Chain (BEP20)",
+            "coin": {
+              "id": "1839",
+              "name": "BNB",
+              "symbol": "BNB",
+              "slug": "bnb"
+            }
+          }
+        },
+        {
+          "contract_address": "0x3647c54c4c2c65bc7a2d63c0da2809b399dbbdc0",
+          "platform": {
+            "name": "Arbitrum",
+            "coin": {
+              "id": "11841",
+              "name": "Arbitrum",
+              "symbol": "ARB",
+              "slug": "arbitrum"
+            }
+          }
+        },
+        {
+          "contract_address": "0x41D9036454BE47d3745A823C4aaCD0e29cFB0f71",
+          "platform": {
+            "name": "Merlin",
+            "coin": {
+              "id": "30712",
+              "name": "Merlin Chain",
+              "symbol": "MERL",
+              "slug": "merlin-chain"
+            }
+          }
+        },
+        {
+          "contract_address": "0xbc78d84ba0c46dfe32cf2895a19939c86b81a777",
+          "platform": {
+            "name": "Avalanche C-Chain",
+            "coin": {
+              "id": "5805",
+              "name": "Avalanche",
+              "symbol": "AVAX",
+              "slug": "avalanche"
+            }
+          }
+        },
+        {
+          "contract_address": "0x0593e034dda23eea82d2ba9a30960ed42cf4a01502cc2351dc9b9881f9931a68",
+          "platform": {
+            "name": "Starknet",
+            "coin": {
+              "id": "22691",
+              "name": "Starknet",
+              "symbol": "STRK",
+              "slug": "starknet-token"
+            }
+          }
+        }
+      ],
+      "self_reported_circulating_supply": 21000000,
+      "self_reported_market_cap": 1018514866518.3187,
+      "infinite_supply": false
+    },
+    "33513": {
+      "id": 33513,
+      "name": "Kraken Wrapped Bitcoin",
+      "symbol": "kBTC",
+      "category": "token",
+      "slug": "kraken-wrapped-bitcoin",
+      "subreddit": "",
+      "tag-names": [
+        "DeFi",
+        "Ethereum Ecosystem",
+        "Optimism Ecosystem",
+        "Rehypothecated Crypto"
+      ],
+      "tag-groups": [
+        "CATEGORY",
+        "PLATFORM",
+        "PLATFORM",
+        "CATEGORY"
+      ],
+      "platform": {
+        "id": "1027",
+        "name": "Ethereum",
+        "symbol": "ETH",
+        "slug": "ethereum",
+        "token_address": "0x73e0c0d45e048d25fc26fa3159b0aa04bfa4db98"
+      },
+      "twitter_username": "krakenfx",
+      "is_hidden": 0,
+      "contract_address": [
+        {
+          "contract_address": "0x73e0c0d45e048d25fc26fa3159b0aa04bfa4db98",
+          "platform": {
+            "name": "Ethereum",
+            "coin": {
+              "id": "1027",
+              "name": "Ethereum",
+              "symbol": "ETH",
+              "slug": "ethereum"
+            }
+          }
+        },
+        {
+          "contract_address": "0x73e0c0d45e048d25fc26fa3159b0aa04bfa4db98",
+          "platform": {
+            "name": "Optimism",
+            "coin": {
+              "id": "11840",
+              "name": "Optimism",
+              "symbol": "OP",
+              "slug": "optimism-ethereum"
+            }
+          }
+        }
+      ],
+      "infinite_supply": false
+    },
+    "33652": {
+      "id": 33652,
+      "name": "Lombard BTC",
+      "symbol": "LBTC",
+      "category": "token",
+      "slug": "lombard-staked-btc",
+      "subreddit": "",
+      "tag-names": [
+        "DeFi",
+        "Ethereum Ecosystem",
+        "BNB Chain Ecosystem",
+        "Bitcoin Ecosystem",
+        "Base Ecosystem",
+        "Restaking",
+        "Rehypothecated Crypto",
+        "Starknet Ecosystem",
+        "Corn Ecosystem",
+        "Etherlink Ecosystem"
+      ],
+      "tag-groups": [
+        "CATEGORY",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "CATEGORY",
+        "CATEGORY",
+        "PLATFORM",
+        "CATEGORY",
+        "PLATFORM"
+      ],
+      "platform": {
+        "id": "1027",
+        "name": "Ethereum",
+        "symbol": "ETH",
+        "slug": "ethereum",
+        "token_address": "0x8236a87084f8b84306f72007f36f2618a5634494"
+      },
+      "twitter_username": "Lombard_Finance",
+      "is_hidden": 0,
+      "date_launched": "2024-09-03T00:00:00.000Z",
+      "contract_address": [
+        {
+          "contract_address": "0x8236a87084f8b84306f72007f36f2618a5634494",
+          "platform": {
+            "name": "Ethereum",
+            "coin": {
+              "id": "1027",
+              "name": "Ethereum",
+              "symbol": "ETH",
+              "slug": "ethereum"
+            }
+          }
+        },
+        {
+          "contract_address": "0xecac9c5f704e954931349da37f60e39f515c11c1",
+          "platform": {
+            "name": "BNB Smart Chain (BEP20)",
+            "coin": {
+              "id": "1839",
+              "name": "BNB",
+              "symbol": "BNB",
+              "slug": "bnb"
+            }
+          }
+        },
+        {
+          "contract_address": "0x036834a40984312f7f7de8d31e3f6305b325389eaeea5b1c0664b2fb936461a4",
+          "platform": {
+            "name": "Starknet",
+            "coin": {
+              "id": "22691",
+              "name": "Starknet",
+              "symbol": "STRK",
+              "slug": "starknet-token"
+            }
+          }
+        },
+        {
+          "contract_address": "0xecac9c5f704e954931349da37f60e39f515c11c1",
+          "platform": {
+            "name": "Base",
+            "coin": {
+              "id": "27716",
+              "name": "Base",
+              "symbol": "-",
+              "slug": "base"
+            }
+          }
+        }
+      ],
+      "self_reported_circulating_supply": 10343.91,
+      "self_reported_tags": [
+        "DeFi"
+      ],
+      "self_reported_market_cap": 521203083.06914103,
+      "infinite_supply": false
+    },
+    "33696": {
+      "id": 33696,
+      "name": "ether.fi Staked BTC",
+      "symbol": "EBTC",
+      "category": "token",
+      "slug": "etherfi-ebtc",
+      "subreddit": "",
+      "tag-names": [
+        "DeFi",
+        "Ethereum Ecosystem",
+        "Rehypothecated Crypto"
+      ],
+      "tag-groups": [
+        "CATEGORY",
+        "PLATFORM",
+        "CATEGORY"
+      ],
+      "platform": {
+        "id": "1027",
+        "name": "Ethereum",
+        "symbol": "ETH",
+        "slug": "ethereum",
+        "token_address": "0x657e8C867D8B37dCC18fA4Caead9C45EB088C642"
+      },
+      "twitter_username": "ether_fi",
+      "is_hidden": 0,
+      "date_launched": "2024-08-13T00:00:00.000Z",
+      "contract_address": [
+        {
+          "contract_address": "0x657e8C867D8B37dCC18fA4Caead9C45EB088C642",
+          "platform": {
+            "name": "Ethereum",
+            "coin": {
+              "id": "1027",
+              "name": "Ethereum",
+              "symbol": "ETH",
+              "slug": "ethereum"
+            }
+          }
+        }
+      ],
+      "infinite_supply": false
+    },
+    "36175": {
+      "id": 36175,
+      "name": "Universal BTC",
+      "symbol": "UNIBTC",
+      "category": "token",
+      "slug": "universal-btc",
+      "subreddit": "",
+      "tag-names": [
+        "DeFi",
+        "Ethereum Ecosystem",
+        "Solana Ecosystem",
+        "Arbitrum Ecosystem",
+        "IoTeX Ecosystem",
+        "BNB Chain Ecosystem",
+        "Aptos Ecosystem",
+        "Optimism Ecosystem",
+        "Base Ecosystem",
+        "Restaking",
+        "MoveVM (MVM)",
+        "Rehypothecated Crypto",
+        "Rootstock RSK Ecosystem",
+        "Mantle Ecosystem",
+        "Zeta Ecosystem",
+        "Merlin Ecosystem",
+        "B² Network Ecosystem",
+        "Mode Ecosystem",
+        "Taiko Ecosystem",
+        "Corn Ecosystem",
+        "Sonic Ecosystem",
+        "Bera Chain Ecosystem",
+        "Unichain Ecosystem",
+        "DuckChain Ecosystem"
+      ],
+      "tag-groups": [
+        "CATEGORY",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "CATEGORY",
+        "CATEGORY",
+        "CATEGORY",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "CATEGORY",
+        "CATEGORY",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM"
+      ],
+      "platform": {
+        "id": "1027",
+        "name": "Ethereum",
+        "symbol": "ETH",
+        "slug": "ethereum",
+        "token_address": "0x004e9c3ef86bc1ca1f0bb5c7662861ee93350568"
+      },
+      "twitter_username": "Bedrock_DeFi",
+      "is_hidden": 0,
+      "contract_address": [
+        {
+          "contract_address": "0x004e9c3ef86bc1ca1f0bb5c7662861ee93350568",
+          "platform": {
+            "name": "Ethereum",
+            "coin": {
+              "id": "1027",
+              "name": "Ethereum",
+              "symbol": "ETH",
+              "slug": "ethereum"
+            }
+          }
+        },
+        {
+          "contract_address": "0x6b2a01a5f79deb4c2f3c0eda7b01df456fbd726a",
+          "platform": {
+            "name": "Zeta",
+            "coin": {
+              "id": "21259",
+              "name": "ZetaChain",
+              "symbol": "ZETA",
+              "slug": "zetachain"
+            }
+          }
+        },
+        {
+          "contract_address": "0x6b2a01a5f79deb4c2f3c0eda7b01df456fbd726a",
+          "platform": {
+            "name": "BNB Smart Chain (BEP20)",
+            "coin": {
+              "id": "1839",
+              "name": "BNB",
+              "symbol": "BNB",
+              "slug": "bnb"
+            }
+          }
+        },
+        {
+          "contract_address": "0x93919784c523f39cacaa98ee0a9d96c3f32b593e",
+          "platform": {
+            "name": "Optimism",
+            "coin": {
+              "id": "11840",
+              "name": "Optimism",
+              "symbol": "OP",
+              "slug": "optimism-ethereum"
+            }
+          }
+        },
+        {
+          "contract_address": "0x6b2a01a5f79deb4c2f3c0eda7b01df456fbd726a",
+          "platform": {
+            "name": "Arbitrum",
+            "coin": {
+              "id": "11841",
+              "name": "Arbitrum",
+              "symbol": "ARB",
+              "slug": "arbitrum"
+            }
+          }
+        },
+        {
+          "contract_address": "0x93919784c523f39cacaa98ee0a9d96c3f32b593e",
+          "platform": {
+            "name": "IoTex",
+            "coin": {
+              "id": "2777",
+              "name": "IoTeX",
+              "symbol": "IOTX",
+              "slug": "iotex"
+            }
+          }
+        },
+        {
+          "contract_address": "0x93919784C523f39CACaa98Ee0a9d96c3F32b593e",
+          "platform": {
+            "name": "Taiko",
+            "coin": {
+              "id": "31525",
+              "name": "Taiko",
+              "symbol": "TAIKO",
+              "slug": "taiko"
+            }
+          }
+        },
+        {
+          "contract_address": "0x6B2a01A5f79dEb4c2f3c0eDa7b01DF456FbD726a",
+          "platform": {
+            "name": "Mode",
+            "coin": {
+              "id": "31016",
+              "name": "Mode",
+              "symbol": "MODE",
+              "slug": "mode"
+            }
+          }
+        },
+        {
+          "contract_address": "0x93919784C523f39CACaa98Ee0a9d96c3F32b593e",
+          "platform": {
+            "name": "Mantle",
+            "coin": {
+              "id": "27075",
+              "name": "Mantle",
+              "symbol": "MNT",
+              "slug": "mantle"
+            }
+          }
+        },
+        {
+          "contract_address": "0x93919784C523f39CACaa98Ee0a9d96c3F32b593e",
+          "platform": {
+            "name": "Merlin",
+            "coin": {
+              "id": "30712",
+              "name": "Merlin Chain",
+              "symbol": "MERL",
+              "slug": "merlin-chain"
+            }
+          }
+        },
+        {
+          "contract_address": "0x93919784C523f39CACaa98Ee0a9d96c3F32b593e",
+          "platform": {
+            "name": "Corn",
+            "coin": {
+              "id": "36164",
+              "name": "Corn",
+              "symbol": "CORN",
+              "slug": "use-corn"
+            }
+          }
+        },
+        {
+          "contract_address": "0xC3827A4BC8224ee2D116637023b124CED6db6e90",
+          "platform": {
+            "name": "Bera Chain",
+            "coin": {
+              "id": "24647",
+              "name": "Berachain",
+              "symbol": "BERA",
+              "slug": "berachain"
+            }
+          }
+        },
+        {
+          "contract_address": "0xC3827A4BC8224ee2D116637023b124CED6db6e90",
+          "platform": {
+            "name": "Sonic",
+            "coin": {
+              "id": "32684",
+              "name": "Sonic",
+              "symbol": "S",
+              "slug": "sonic"
+            }
+          }
+        },
+        {
+          "contract_address": "0x93919784C523f39CACaa98Ee0a9d96c3F32b593e",
+          "platform": {
+            "name": "Base",
+            "coin": {
+              "id": "27716",
+              "name": "Base",
+              "symbol": "-",
+              "slug": "base"
+            }
+          }
+        },
+        {
+          "contract_address": "0xd3C8Da379d71A33BFEe8875F87AC2748beb1D58d",
+          "platform": {
+            "name": "Rootstock RSK",
+            "coin": {
+              "id": "15164",
+              "name": "RSK blockchain",
+              "symbol": "RSK",
+              "slug": "rsk"
+            }
+          }
+        },
+        {
+          "contract_address": "0x93919784C523f39CACaa98Ee0a9d96c3F32b593e",
+          "platform": {
+            "name": "DuckChain",
+            "coin": {
+              "id": "35298",
+              "name": "DuckChain",
+              "symbol": "DUCK",
+              "slug": "duckchain"
+            }
+          }
+        },
+        {
+          "contract_address": "0xd3c8dA379d71a33BfEE8875F87Ac2748bEB1d58d",
+          "platform": {
+            "name": "Unichain",
+            "coin": {
+              "id": "7083",
+              "name": "Uniswap",
+              "symbol": "UNI",
+              "slug": "uniswap"
+            }
+          }
+        },
+        {
+          "contract_address": "uniBKsEV37qLRFZD7v3Z9drX6voyiCM8WcaePqeSSLc",
+          "platform": {
+            "name": "Solana",
+            "coin": {
+              "id": "5426",
+              "name": "Solana",
+              "symbol": "SOL",
+              "slug": "solana"
+            }
+          }
+        },
+        {
+          "contract_address": "0xf764dbfd6999067ac052a8e722ae359bec389bd7dba19ead586801b99b81b075",
+          "platform": {
+            "name": "Aptos",
+            "coin": {
+              "id": "21794",
+              "name": "Aptos",
+              "symbol": "APT",
+              "slug": "aptos"
+            }
+          }
+        }
+      ],
+      "infinite_supply": false
+    },
+    "38906": {
+      "id": 38906,
+      "name": "sBTC",
+      "symbol": "SBTC",
+      "category": "token",
+      "slug": "sbtc-stacks",
+      "subreddit": "",
+      "tag-names": [
+        "DeFi",
+        "Staking",
+        "Rehypothecated Crypto",
+        "Stacks Ecosystem"
+      ],
+      "tag-groups": [
+        "CATEGORY",
+        "CATEGORY",
+        "CATEGORY",
+        "PLATFORM"
+      ],
+      "platform": {
+        "id": "4847",
+        "name": "Stacks",
+        "symbol": "STX",
+        "slug": "stacks",
+        "token_address": "SM3VDXK3WZZSA84XXFKAFAF15NNZX32CTSG82JFQ4.sbtc-token"
+      },
+      "twitter_username": "Stacks",
+      "is_hidden": 0,
+      "contract_address": [
+        {
+          "contract_address": "SM3VDXK3WZZSA84XXFKAFAF15NNZX32CTSG82JFQ4.sbtc-token",
+          "platform": {
+            "name": "Stacks",
+            "coin": {
+              "id": "4847",
+              "name": "Stacks",
+              "symbol": "STX",
+              "slug": "stacks"
+            }
+          }
+        }
+      ],
+      "self_reported_circulating_supply": 4370,
+      "self_reported_market_cap": 221238356.68392834,
+      "infinite_supply": true
+    },
+    "39090": {
+      "id": 39090,
+      "name": "GTBTC",
+      "symbol": "GTBTC",
+      "category": "token",
+      "slug": "gtbtc",
+      "subreddit": "",
+      "tag-names": [
+        "DeFi",
+        "Ethereum Ecosystem",
+        "Solana Ecosystem",
+        "Wrapped Tokens",
+        "BNB Chain Ecosystem",
+        "Base Ecosystem",
+        "Rehypothecated Crypto"
+      ],
+      "tag-groups": [
+        "CATEGORY",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "CATEGORY"
+      ],
+      "platform": {
+        "id": "1027",
+        "name": "Ethereum",
+        "symbol": "ETH",
+        "slug": "ethereum",
+        "token_address": "0xc2d09cf86b9ff43cb29ef8ddca57a4eb4410d5f3"
+      },
+      "twitter_username": "Gate",
+      "is_hidden": 0,
+      "date_launched": "2025-07-29T00:00:00.000Z",
+      "contract_address": [
+        {
+          "contract_address": "0xc2d09cf86b9ff43cb29ef8ddca57a4eb4410d5f3",
+          "platform": {
+            "name": "Ethereum",
+            "coin": {
+              "id": "1027",
+              "name": "Ethereum",
+              "symbol": "ETH",
+              "slug": "ethereum"
+            }
+          }
+        },
+        {
+          "contract_address": "gtBTCGWvSRYYoZpU9UZj6i3eUGUpgksXzzsbHk2K9So",
+          "platform": {
+            "name": "Solana",
+            "coin": {
+              "id": "5426",
+              "name": "Solana",
+              "symbol": "SOL",
+              "slug": "solana"
+            }
+          }
+        },
+        {
+          "contract_address": "0xc2d09cf86b9ff43cb29ef8ddca57a4eb4410d5f3",
+          "platform": {
+            "name": "BNB Smart Chain (BEP20)",
+            "coin": {
+              "id": "1839",
+              "name": "BNB",
+              "symbol": "BNB",
+              "slug": "bnb"
+            }
+          }
+        },
+        {
+          "contract_address": "0xc2d09cf86b9ff43cb29ef8ddca57a4eb4410d5f3",
+          "platform": {
+            "name": "Base",
+            "coin": {
+              "id": "27716",
+              "name": "Base",
+              "symbol": "-",
+              "slug": "base"
+            }
+          }
+        }
+      ],
+      "self_reported_circulating_supply": 3000,
+      "self_reported_market_cap": 152691348.72966263,
+      "infinite_supply": false
+    },
+    "39577": {
+      "id": 39577,
+      "name": "OKX Wrapped BTC",
+      "symbol": "XBTC",
+      "category": "token",
+      "slug": "okx-wrapped-btc",
+      "subreddit": "",
+      "tag-names": [
+        "DeFi",
+        "Wrapped Tokens",
+        "Rehypothecated Crypto",
+        "X Layer Ecosystem"
+      ],
+      "tag-groups": [
+        "CATEGORY",
+        "PLATFORM",
+        "CATEGORY",
+        "PLATFORM"
+      ],
+      "platform": {
+        "id": "3897",
+        "name": "OKB",
+        "symbol": "OKB",
+        "slug": "okb",
+        "token_address": "0xb7c00000bcdeef966b20b3d884b98e64d2b06b4f"
+      },
+      "twitter_username": "",
+      "is_hidden": 0,
+      "contract_address": [
+        {
+          "contract_address": "0xb7c00000bcdeef966b20b3d884b98e64d2b06b4f",
+          "platform": {
+            "name": "X Layer",
+            "coin": {
+              "id": "3897",
+              "name": "OKB",
+              "symbol": "OKB",
+              "slug": "okb"
+            }
+          }
+        }
+      ],
+      "infinite_supply": false
+    },
+    "39614": {
+      "id": 39614,
+      "name": "VaultBridge Bridged WBTC (Katana)",
+      "symbol": "VBWBTC",
+      "category": "token",
+      "slug": "vaultbridge-bridged-wbtc-katana",
+      "subreddit": "",
+      "tag-names": [
+        "DeFi",
+        "Wrapped Tokens",
+        "Rehypothecated Crypto"
+      ],
+      "tag-groups": [
+        "CATEGORY",
+        "PLATFORM",
+        "CATEGORY"
+      ],
+      "platform": {
+        "id": "38769",
+        "name": "Katana",
+        "symbol": "KAT",
+        "slug": "katana-network",
+        "token_address": "0x0913da6da4b42f538b445599b46bb4622342cf52"
+      },
+      "twitter_username": "",
+      "is_hidden": 0,
+      "contract_address": [
+        {
+          "contract_address": "0x0913da6da4b42f538b445599b46bb4622342cf52",
+          "platform": {
+            "name": "Katana",
+            "coin": {
+              "id": "38769",
+              "name": "Katana",
+              "symbol": "KAT",
+              "slug": "katana-network"
+            }
+          }
+        }
+      ],
+      "infinite_supply": true
+    },
+    "39829": {
+      "id": 39829,
+      "name": "Circle Wrapped Bitcoin",
+      "symbol": "cirBTC",
+      "category": "token",
+      "slug": "circle-wrapped-bitcoin",
+      "subreddit": "",
+      "tag-names": [
+        "DeFi",
+        "Ethereum Ecosystem",
+        "Wrapped Tokens",
+        "Bitcoin Ecosystem",
+        "Rehypothecated Crypto",
+        "Arc Ecosystem"
+      ],
+      "tag-groups": [
+        "CATEGORY",
+        "PLATFORM",
+        "PLATFORM",
+        "PLATFORM",
+        "CATEGORY",
+        "PLATFORM"
+      ],
+      "platform": {
+        "id": "1027",
+        "name": "Ethereum",
+        "symbol": "ETH",
+        "slug": "ethereum",
+        "token_address": "0x72DFB2E44f59C5AD2bAFE84314E5b99a7cd5075E"
+      },
+      "twitter_username": "circle",
+      "is_hidden": 0,
+      "contract_address": [
+        {
+          "contract_address": "0x72DFB2E44f59C5AD2bAFE84314E5b99a7cd5075E",
+          "platform": {
+            "name": "Ethereum",
+            "coin": {
+              "id": "1027",
+              "name": "Ethereum",
+              "symbol": "ETH",
+              "slug": "ethereum"
+            }
+          }
+        },
+        {
+          "contract_address": "0x171A4217b86A807A64eB94757Db6849fb4bDbAA0",
+          "platform": {
+            "name": "Arc",
+            "coin": {
+              "id": "40977",
+              "name": "Arc",
+              "symbol": "-",
+              "slug": "arc-token"
+            }
+          }
+        }
+      ],
+      "infinite_supply": false
+    },
+    "39950": {
+      "id": 39950,
+      "name": "Wrapped Bitcoin (Canton)",
+      "symbol": "CBTC",
+      "category": "coin",
+      "slug": "wrapped-bitcoin-canton",
+      "subreddit": "",
+      "tag-names": [
+        "DeFi",
+        "Wrapped Tokens",
+        "Rehypothecated Crypto"
+      ],
+      "tag-groups": [
+        "CATEGORY",
+        "PLATFORM",
+        "CATEGORY"
+      ],
+      "platform": {
+        "id": "39950",
+        "name": "Wrapped Bitcoin (Canton)",
+        "symbol": "CBTC",
+        "slug": "wrapped-bitcoin-canton"
+      },
+      "twitter_username": "BitSafe_Finance",
+      "is_hidden": 0,
+      "infinite_supply": false
+    }
+  },
+  "status": {
+    "timestamp": "2026-12-09T16:40:34.290Z",
+    "error_code": 0,
+    "error_message": null,
+    "elapsed": 48,
+    "credit_count": 1,
+    "notice": null
+  }
+}

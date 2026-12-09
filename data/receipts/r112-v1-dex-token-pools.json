@@ -1,0 +1,39 @@
+{
+  "data": [
+    {
+      "addr": "0xec7e8a05063b23c7d2df78f75fe935ad48deeaf188ed9c77845ac11329e0cc12",
+      "v24": "0",
+      "pubAt": "1787064053000",
+      "t0": {
+        "addr": "0x55d398326f99059ff775485246999027b3197955",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/825.png",
+        "n": "Tether USD",
+        "sym": "USDT",
+        "liq": "3.713351246568653209",
+        "liqUsd": "3.709406433940869141"
+      },
+      "t1": {
+        "addr": "0xc2d09cf86b9ff43cb29ef8ddca57a4eb4410d5f3",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/39090.png",
+        "n": "Gate Wrapped BTC",
+        "sym": "gtBTC",
+        "liq": "0.00013124",
+        "liqUsd": "0"
+      },
+      "bidx": 1,
+      "exid": 11953,
+      "exn": "Uniswap v4 (BSC)",
+      "liqUsd": "3.709406433940869141",
+      "fa": "0x28e2ea090877bf75740558f6bfb36a5ffee9e9df",
+      "top": true,
+      "mi": false
+    }
+  ],
+  "status": {
+    "timestamp": "2026-12-09T16:41:50.671Z",
+    "error_code": "0",
+    "error_message": "",
+    "elapsed": 194,
+    "credit_count": 1
+  }
+}

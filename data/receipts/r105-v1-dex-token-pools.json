@@ -1,0 +1,275 @@
+{
+  "data": [
+    {
+      "addr": "0xd4bee5632960572c83f66f5a5a32b8d8d49355ae",
+      "v24": "0",
+      "t0": {
+        "addr": "0x68f180fcce6836688e9084f035309e29bf0a2095",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3717.png",
+        "n": "Wrapped BTC",
+        "sym": "WBTC",
+        "liq": "7.37741975",
+        "liqUsd": "307228.784013231618079403"
+      },
+      "t1": {
+        "addr": "0x93919784c523f39cacaa98ee0a9d96c3f32b593e",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/36175.png",
+        "n": "uniBTC",
+        "sym": "uniBTC",
+        "liq": "3.88608233",
+        "liqUsd": "160937.721363499316013183"
+      },
+      "bidx": 0,
+      "exid": 10357,
+      "exn": "Velodrome Slipsteam",
+      "liqUsd": "468166.505376730934092586",
+      "fa": "0xcc0bddb707055e04e497ab22a59c2af4391cd12f",
+      "top": true,
+      "mi": false
+    },
+    {
+      "addr": "0xa5b6d588ceb3aa1bf543d095038479188f884690",
+      "v24": "0",
+      "pubAt": "1721999107000",
+      "t0": {
+        "addr": "0x68f180fcce6836688e9084f035309e29bf0a2095",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3717.png",
+        "n": "Wrapped BTC",
+        "sym": "WBTC",
+        "liq": "0.00388953",
+        "liqUsd": "164.266240947581703952"
+      },
+      "t1": {
+        "addr": "0x93919784c523f39cacaa98ee0a9d96c3f32b593e",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/36175.png",
+        "n": "uniBTC",
+        "sym": "uniBTC",
+        "liq": "0.01392961",
+        "liqUsd": "0"
+      },
+      "bidx": 0,
+      "exid": 1419,
+      "exn": "Uniswap v3 (Optimism)",
+      "liqUsd": "164.266240947581703952",
+      "fa": "0x1f98431c8ad98523631ae4a59f267346ea31f984",
+      "mi": false
+    },
+    {
+      "addr": "0x5904a85373d4e73554751502996409490b8475be",
+      "v24": "0",
+      "pubAt": "1724705781000",
+      "t0": {
+        "addr": "0x68f180fcce6836688e9084f035309e29bf0a2095",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3717.png",
+        "n": "Wrapped BTC",
+        "sym": "WBTC",
+        "liq": "0.00018405",
+        "liqUsd": "11.612381059889182782"
+      },
+      "t1": {
+        "addr": "0x93919784c523f39cacaa98ee0a9d96c3f32b593e",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/36175.png",
+        "n": "uniBTC",
+        "sym": "uniBTC",
+        "liq": "0.00018377",
+        "liqUsd": "0"
+      },
+      "bidx": 0,
+      "exid": 9390,
+      "exn": "Uniswap v2 (Optimism)",
+      "liqUsd": "11.612381059889182782",
+      "fa": "0x0c3c1c532f1e39edf36be9fe0be1410313e074bf",
+      "mi": false
+    },
+    {
+      "addr": "0xf37795f72c2a08df85e5aba3cad28ba4b731257a",
+      "v24": "0",
+      "pubAt": "1727451321000",
+      "t0": {
+        "addr": "0x68f180fcce6836688e9084f035309e29bf0a2095",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3717.png",
+        "n": "Wrapped BTC",
+        "sym": "WBTC",
+        "liq": "0.00002498",
+        "liqUsd": "1.59593382811382411"
+      },
+      "t1": {
+        "addr": "0x93919784c523f39cacaa98ee0a9d96c3f32b593e",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/36175.png",
+        "n": "uniBTC",
+        "sym": "uniBTC",
+        "liq": "0.00006331",
+        "liqUsd": "0"
+      },
+      "bidx": 0,
+      "exid": 1419,
+      "exn": "Uniswap v3 (Optimism)",
+      "liqUsd": "1.59593382811382411",
+      "fa": "0x1f98431c8ad98523631ae4a59f267346ea31f984",
+      "mi": false
+    },
+    {
+      "addr": "0x8b9d5a71f347bc1967f39435b5d83c7c581afbcf",
+      "v24": "0",
+      "pubAt": "1728636961000",
+      "t0": {
+        "addr": "0x68f180fcce6836688e9084f035309e29bf0a2095",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3717.png",
+        "n": "Wrapped BTC",
+        "sym": "WBTC",
+        "liq": "0.00001027",
+        "liqUsd": "0.538667433643318237"
+      },
+      "t1": {
+        "addr": "0x93919784c523f39cacaa98ee0a9d96c3f32b593e",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/36175.png",
+        "n": "uniBTC",
+        "sym": "uniBTC",
+        "liq": "0.00001013",
+        "liqUsd": "0"
+      },
+      "bidx": 0,
+      "exid": 7490,
+      "exn": "Velodrome Finance v2",
+      "liqUsd": "0.538667433643318237",
+      "fa": "0xf1046053aa5682b4f9a81b5481394da16be5ff5a",
+      "mi": false
+    },
+    {
+      "addr": "0x0ad4ef5ad0a5f18f2fd480ace2c2422d5fd3ca47",
+      "v24": "0",
+      "t0": {
+        "addr": "0x0b2c639c533813f4aa9d7837caf62653d097ff85",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3408.png",
+        "n": "USD Coin",
+        "sym": "USDC",
+        "liq": "0.198362",
+        "liqUsd": "0.198334110883885968"
+      },
+      "t1": {
+        "addr": "0x93919784c523f39cacaa98ee0a9d96c3f32b593e",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/36175.png",
+        "n": "uniBTC",
+        "sym": "uniBTC",
+        "liq": "0.00000441",
+        "liqUsd": "0"
+      },
+      "bidx": 1,
+      "exid": 7490,
+      "exn": "Velodrome Finance v2",
+      "liqUsd": "0.198334110883885968",
+      "fa": "0xf1046053aa5682b4f9a81b5481394da16be5ff5a",
+      "mi": false
+    },
+    {
+      "addr": "0x331e39f06e8b19a6d72e49a3744d90f8de428a30",
+      "v24": "0",
+      "pubAt": "1736594637000",
+      "t0": {
+        "addr": "0x1f32b1c2345538c0c6f582fcb022739c4a194ebb",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/12409.png",
+        "n": "Wrapped liquid staked Ether 2.0",
+        "sym": "wstETH",
+        "liq": "0.000002494439865397",
+        "liqUsd": "0.004271391179862767"
+      },
+      "t1": {
+        "addr": "0x93919784c523f39cacaa98ee0a9d96c3f32b593e",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/36175.png",
+        "n": "uniBTC",
+        "sym": "uniBTC",
+        "liq": "0.00000218",
+        "liqUsd": "0"
+      },
+      "bidx": 0,
+      "exid": 1419,
+      "exn": "Uniswap v3 (Optimism)",
+      "liqUsd": "0.004271391179862767",
+      "fa": "0x1f98431c8ad98523631ae4a59f267346ea31f984",
+      "mi": false
+    },
+    {
+      "addr": "0xfc8e83141aa816ba3cf9c463b34e3e5ea583df75",
+      "pubAt": "1792559987000",
+      "t0": {
+        "addr": "0x68f180fcce6836688e9084f035309e29bf0a2095",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3717.png",
+        "n": "Wrapped BTC",
+        "sym": "WBTC",
+        "liq": "0.00000003",
+        "liqUsd": "0.00231702985554954"
+      },
+      "t1": {
+        "addr": "0x93919784c523f39cacaa98ee0a9d96c3f32b593e",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/36175.png",
+        "n": "uniBTC",
+        "sym": "uniBTC",
+        "liq": "0.00000003",
+        "liqUsd": "0"
+      },
+      "bidx": 0,
+      "liqUsd": "0.00231702985554954",
+      "fa": "0xfeab42d90055db3a0616249f76b6002d72266778",
+      "mi": false
+    },
+    {
+      "addr": "0x5813953c165e23caaec1f33c3511ed650c63184f",
+      "v24": "0",
+      "t0": {
+        "addr": "0x4200000000000000000000000000000000000042",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/11840.png",
+        "n": "Optimism",
+        "sym": "OP",
+        "liq": "0.024326399963199401",
+        "liqUsd": "0.002183125807922295"
+      },
+      "t1": {
+        "addr": "0x93919784c523f39cacaa98ee0a9d96c3f32b593e",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/36175.png",
+        "n": "uniBTC",
+        "sym": "uniBTC",
+        "liq": "0.00000003",
+        "liqUsd": "0"
+      },
+      "bidx": 0,
+      "exid": 7490,
+      "exn": "Velodrome Finance v2",
+      "liqUsd": "0.002183125807922295",
+      "fa": "0xf1046053aa5682b4f9a81b5481394da16be5ff5a",
+      "mi": false
+    },
+    {
+      "addr": "0xdd5fdd3012ee1c62c51de8188a10f0e380104598",
+      "pubAt": "1724661911000",
+      "t0": {
+        "addr": "0x4200000000000000000000000000000000000042",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/11840.png",
+        "n": "Optimism",
+        "sym": "OP",
+        "liq": "0.000000000000000001",
+        "liqUsd": "0.000000000000000001"
+      },
+      "t1": {
+        "addr": "0x93919784c523f39cacaa98ee0a9d96c3f32b593e",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/36175.png",
+        "n": "uniBTC",
+        "sym": "uniBTC",
+        "liq": "0",
+        "liqUsd": "0"
+      },
+      "bidx": 0,
+      "exid": 1419,
+      "exn": "Uniswap v3 (Optimism)",
+      "liqUsd": "0.000000000000000001",
+      "fa": "0x1f98431c8ad98523631ae4a59f267346ea31f984",
+      "mi": false
+    }
+  ],
+  "status": {
+    "timestamp": "2026-12-09T16:41:46.267Z",
+    "error_code": "0",
+    "error_message": "",
+    "elapsed": 196,
+    "credit_count": 1
+  }
+}

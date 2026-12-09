@@ -1,0 +1,170 @@
+{
+  "data": {
+    "n": "renBTC",
+    "sym": "renBTC",
+    "addr": "0xeb4c2781e4eba804ce9a9803c67d0893436bb27d",
+    "plt": "Ethereum",
+    "pdex": "Ethereum",
+    "pcid": 1027,
+    "pid": 1,
+    "dec": 8,
+    "own": "0xe4b679400f0f267212d5d812b95f58c83243ee71",
+    "web": "https://renproject.io/",
+    "tw": "https://twitter.com/renprotocol",
+    "tg": "",
+    "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/5777.png",
+    "pubAt": "1590451200000",
+    "mcap": "2250432.479274263839390653",
+    "ts": "302.02621734",
+    "liqUsd": "61935.160244678191975023",
+    "hld": "0",
+    "p": "7451.116327232229274095415702693123",
+    "ph24h": "7516.604854628526657752203848520710063078",
+    "pl24h": "6862.522925916397585374435755138800995231",
+    "pt": "1796834231000",
+    "fpt": "1740320099000",
+    "fpct": "1590011249000",
+    "sts": [
+      {
+        "tp": "5m",
+        "vu": "144.812892886738009876",
+        "txs": "1",
+        "nb": "0",
+        "ns": "1",
+        "bvu": "0",
+        "svu": "144.812892886738009876",
+        "but": "0",
+        "sut": "1",
+        "pc": -0.0087,
+        "ut": "1"
+      },
+      {
+        "tp": "1h",
+        "vu": "144.825595948942332086",
+        "txs": "2",
+        "nb": "0",
+        "ns": "2",
+        "bvu": "0",
+        "svu": "144.825595948942332086",
+        "but": "0",
+        "sut": "2",
+        "pc": -0.0087,
+        "ut": "2"
+      },
+      {
+        "tp": "4h",
+        "vu": "226.363964701842481342",
+        "txs": "5",
+        "nb": "1",
+        "ns": "4",
+        "bvu": "81.220140601880778082",
+        "svu": "145.143824099961703261",
+        "but": "1",
+        "sut": "4",
+        "pc": 0.0448,
+        "ut": "5"
+      },
+      {
+        "tp": "24h",
+        "vu": "501.381032913284886189",
+        "txs": "19",
+        "nb": "9",
+        "ns": "10",
+        "bvu": "326.07021264922073101",
+        "svu": "175.310820264064155179",
+        "but": "8",
+        "sut": "8",
+        "pc": 0.0858,
+        "ut": "15"
+      },
+      {
+        "tp": "1m",
+        "vu": "144.812892886738009876",
+        "txs": "1",
+        "nb": "0",
+        "ns": "1",
+        "bvu": "0",
+        "svu": "144.812892886738009876",
+        "but": "0",
+        "sut": "1",
+        "pc": -0.0087,
+        "ut": "1"
+      }
+    ],
+    "pls": [
+      {
+        "addr": "0x81fbef4704776cc5bba0a5df3a90056d2c6900b3",
+        "v24": "501.381032913284886189",
+        "pubAt": "1590768777000",
+        "t0": {
+          "addr": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+          "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/2396.png",
+          "n": "Wrapped Ether",
+          "sym": "WETH",
+          "liq": "19.715964971352036965",
+          "liqUsd": "29936.176457657857014798"
+        },
+        "t1": {
+          "addr": "0xeb4c2781e4eba804ce9a9803c67d0893436bb27d",
+          "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/5777.png",
+          "n": "renBTC",
+          "sym": "renBTC",
+          "liq": "4.02505873",
+          "liqUsd": "29991.18082117162117706"
+        },
+        "bidx": 1,
+        "exid": 1069,
+        "exn": "Uniswap v2",
+        "liqUsd": "59927.357278829478191858",
+        "fa": "0x5c69bee701ef814a2b6a3edd4b1652cb9cc5aa6f",
+        "mi": false
+      },
+      {
+        "addr": "0xdd71f5e002143d34ea24696600bc4d82b904fafa",
+        "v24": "34.867660578363231099",
+        "pubAt": "1591730337000",
+        "t0": {
+          "addr": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+          "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3408.png",
+          "n": "USD Coin",
+          "sym": "USDC",
+          "liq": "1008.343099",
+          "liqUsd": "1008.509197403218225314"
+        },
+        "t1": {
+          "addr": "0xeb4c2781e4eba804ce9a9803c67d0893436bb27d",
+          "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/5777.png",
+          "n": "renBTC",
+          "sym": "renBTC",
+          "liq": "0.139654",
+          "liqUsd": "999.293768445495557852"
+        },
+        "bidx": 1,
+        "exid": 1069,
+        "exn": "Uniswap v2",
+        "liqUsd": "2007.802965848713783166",
+        "fa": "0x5c69bee701ef814a2b6a3edd4b1652cb9cc5aa6f",
+        "mi": false
+      }
+    ],
+    "turl": "https://app.uniswap.org/#/swap?outputCurrency=0xeb4c2781e4eba804ce9a9803c67d0893436bb27d",
+    "nps": "2",
+    "rl": "safe",
+    "lf": 1,
+    "cid": 5777,
+    "lmc": "2407165.224755155576076185",
+    "lsmc": "2407165.224755155576076185",
+    "ltcs": "327.42131172",
+    "ltda": "1593302400000",
+    "cexs": [],
+    "ecs": 0,
+    "la": 0
+  },
+  "status": {
+    "timestamp": "2026-12-09T16:42:21.321Z",
+    "error_code": "0",
+    "error_message": "",
+    "elapsed": 178,
+    "credit_count": 1
+  }
+}

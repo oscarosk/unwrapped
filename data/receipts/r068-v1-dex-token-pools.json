@@ -1,0 +1,302 @@
+{
+  "data": [
+    {
+      "addr": "0xe9bc0589974b779661a1c4ceda5b0bee8d9ceda5",
+      "v24": "0",
+      "t0": {
+        "addr": "0x78c1b0c915c4faa5fffa6cabf0219da63d7f4cb8",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/27614.png",
+        "n": "Wrapped Mantle",
+        "sym": "WMNT",
+        "liq": "1.864450976185323907",
+        "liqUsd": "0.489428642663028118"
+      },
+      "t1": {
+        "addr": "0xc96de26018a54d51c097160568752c4e3bd6c364",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/32306.png",
+        "n": "Fire Bitcoin",
+        "sym": "FBTC",
+        "liq": "0.00001049",
+        "liqUsd": "0"
+      },
+      "bidx": 1,
+      "exid": 9168,
+      "exn": "Merchant Moe",
+      "liqUsd": "0.489428642663028118",
+      "fa": "0x5bef015ca9424a7c07b68490616a4c1f094bedec",
+      "top": true,
+      "mi": false
+    },
+    {
+      "addr": "0x9608fecddbeea59cff57f61353f6654962500566",
+      "v24": "527955.168676259398584807",
+      "pubAt": "1782357580000",
+      "t0": {
+        "addr": "0x779ded0c9e1022225f8e0630b35a9b54be713736",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/38517.png",
+        "n": "USDT0",
+        "sym": "USDT0",
+        "liq": "1701154.747153",
+        "liqUsd": "1699692.292411916804147707"
+      },
+      "t1": {
+        "addr": "0xc96de26018a54d51c097160568752c4e3bd6c364",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/32306.png",
+        "n": "Fire Bitcoin",
+        "sym": "FBTC",
+        "liq": "31.44019329",
+        "liqUsd": "1590387.190667622467819321"
+      },
+      "bidx": 0,
+      "exid": 7731,
+      "exn": "Agni Finance (Mantle)",
+      "liqUsd": "3290079.483079539271967028",
+      "fa": "0x25780dc8fc3cfbd75f33bfdab65e969b603b2035",
+      "mi": false
+    },
+    {
+      "addr": "0x81ce5b3acf2ddfd28013a28edd90fa4b1f61430d",
+      "v24": "0",
+      "t0": {
+        "addr": "0xc96de26018a54d51c097160568752c4e3bd6c364",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/32306.png",
+        "n": "Fire Bitcoin",
+        "sym": "FBTC",
+        "liq": "11.42455943",
+        "liqUsd": "676432.910817278516455143"
+      },
+      "t1": {
+        "addr": "0x779ded0c9e1022225f8e0630b35a9b54be713736",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/38517.png",
+        "n": "USDT0",
+        "sym": "USDT0",
+        "liq": "561021.652484",
+        "liqUsd": "558086.7955427087669327"
+      },
+      "bidx": 0,
+      "exid": 9782,
+      "exn": "Merchant Moe v2.2 (Mantle)",
+      "liqUsd": "1234519.706359987283387842",
+      "fa": "0xa6630671775c4ea2743840f9a5016dcf2a104054",
+      "mi": false
+    },
+    {
+      "addr": "0x3b9ee1bb1df98a2271bc656151e1f672823938ff",
+      "v24": "0",
+      "pubAt": "1724726492000",
+      "t0": {
+        "addr": "0xc96de26018a54d51c097160568752c4e3bd6c364",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/32306.png",
+        "n": "Fire Bitcoin",
+        "sym": "FBTC",
+        "liq": "1.99385394",
+        "liqUsd": "161078.080465217147789757"
+      },
+      "t1": {
+        "addr": "0xcabae6f6ea1ecab08ad02fe02ce9a44f09aebfa2",
+        "lg": "https://bin.bnbstatic.com/images/web3-data/public/token/logos/721C8F3775CE6E8FB9453F94983183DF.png",
+        "n": "Wrapped BTC",
+        "sym": "WBTC",
+        "liq": "0.19022665",
+        "liqUsd": "15352.34713003231338235"
+      },
+      "bidx": 0,
+      "exid": 7731,
+      "exn": "Agni Finance (Mantle)",
+      "liqUsd": "176430.427595249461172107",
+      "fa": "0x25780dc8fc3cfbd75f33bfdab65e969b603b2035",
+      "mi": false
+    },
+    {
+      "addr": "0x651c9d1f9da787688225f49d63ad1623ba89a8d5",
+      "v24": "126.753852058007025193",
+      "pubAt": "1720702340000",
+      "t0": {
+        "addr": "0xc96de26018a54d51c097160568752c4e3bd6c364",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/32306.png",
+        "n": "Fire Bitcoin",
+        "sym": "FBTC",
+        "liq": "0.00411314",
+        "liqUsd": "204.145549935306273174"
+      },
+      "t1": {
+        "addr": "0xcda86a272531e8640cd7f1a92c01839911b90bb0",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/29035.png",
+        "n": "mETH",
+        "sym": "mETH",
+        "liq": "2.277871050166097053",
+        "liqUsd": "3739.227527776895696389"
+      },
+      "bidx": 0,
+      "exid": 7731,
+      "exn": "Agni Finance (Mantle)",
+      "liqUsd": "3943.373077712201969563",
+      "fa": "0x25780dc8fc3cfbd75f33bfdab65e969b603b2035",
+      "mi": false
+    },
+    {
+      "addr": "0xf1aee748dce6c13bcd30ed40b4d8f3590822f122",
+      "v24": "0",
+      "pubAt": "1749026106000",
+      "t0": {
+        "addr": "0x201eba5cc46d216ce6dc03f6a759e8e766e956ae",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/825.png",
+        "n": "Tether USD",
+        "sym": "USDT",
+        "liq": "3096.125256",
+        "liqUsd": "3097.3575797039829104"
+      },
+      "t1": {
+        "addr": "0xc96de26018a54d51c097160568752c4e3bd6c364",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/32306.png",
+        "n": "Fire Bitcoin",
+        "sym": "FBTC",
+        "liq": "0.00019995",
+        "liqUsd": "23.858336394280429138"
+      },
+      "bidx": 1,
+      "liqUsd": "3121.2159160982633395",
+      "fa": "0xaaa32926fce6be95ea2c51cb4fcb60836d320c42",
+      "mi": false
+    },
+    {
+      "addr": "0xc455fe28a76da80022d4c35a37eb08ff405eb78f",
+      "v24": "0",
+      "t0": {
+        "addr": "0xc96de26018a54d51c097160568752c4e3bd6c364",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/32306.png",
+        "n": "Fire Bitcoin",
+        "sym": "FBTC",
+        "liq": "0.00897712",
+        "liqUsd": "593.912970544595696807"
+      },
+      "t1": {
+        "addr": "0xcabae6f6ea1ecab08ad02fe02ce9a44f09aebfa2",
+        "lg": "https://bin.bnbstatic.com/images/web3-data/public/token/logos/721C8F3775CE6E8FB9453F94983183DF.png",
+        "n": "Wrapped BTC",
+        "sym": "WBTC",
+        "liq": "0.02251489",
+        "liqUsd": "1482.355891661364575046"
+      },
+      "bidx": 0,
+      "exid": 9782,
+      "exn": "Merchant Moe v2.2 (Mantle)",
+      "liqUsd": "2076.268862205960271852",
+      "fa": "0xa6630671775c4ea2743840f9a5016dcf2a104054",
+      "mi": false
+    },
+    {
+      "addr": "0xea2a184da675f9eff9e5af3cf269fb4946082241",
+      "v24": "0",
+      "pubAt": "1740644992000",
+      "t0": {
+        "addr": "0xc96de26018a54d51c097160568752c4e3bd6c364",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/32306.png",
+        "n": "Fire Bitcoin",
+        "sym": "FBTC",
+        "liq": "0.00248115",
+        "liqUsd": "199.902654685505064453"
+      },
+      "t1": {
+        "addr": "0xe6829d9a7ee3040e1276fa75293bde931859e8fa",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/33978.png",
+        "n": "cmETH",
+        "sym": "cmETH",
+        "liq": "0.083417342284008797",
+        "liqUsd": "0"
+      },
+      "bidx": 0,
+      "exid": 7731,
+      "exn": "Agni Finance (Mantle)",
+      "liqUsd": "199.902654685505064453",
+      "fa": "0x25780dc8fc3cfbd75f33bfdab65e969b603b2035",
+      "mi": false
+    },
+    {
+      "addr": "0x2612e3280ca8836f58173bf7ecc35e258dc1b54b",
+      "v24": "0",
+      "pubAt": "1730219364000",
+      "t0": {
+        "addr": "0xc96de26018a54d51c097160568752c4e3bd6c364",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/32306.png",
+        "n": "Fire Bitcoin",
+        "sym": "FBTC",
+        "liq": "0.0019644",
+        "liqUsd": "0"
+      },
+      "t1": {
+        "addr": "0xe6829d9a7ee3040e1276fa75293bde931859e8fa",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/33978.png",
+        "n": "cmETH",
+        "sym": "cmETH",
+        "liq": "0.044855765771812657",
+        "liqUsd": "91.301196141336717572"
+      },
+      "bidx": 0,
+      "exid": 9782,
+      "exn": "Merchant Moe v2.2 (Mantle)",
+      "liqUsd": "91.301196141336717572",
+      "fa": "0xa6630671775c4ea2743840f9a5016dcf2a104054",
+      "mi": false
+    },
+    {
+      "addr": "0x3880233e78966eb13a9c2881d5f162d646633178",
+      "v24": "0.017150597145210885",
+      "t0": {
+        "addr": "0xc96de26018a54d51c097160568752c4e3bd6c364",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/32306.png",
+        "n": "Fire Bitcoin",
+        "sym": "FBTC",
+        "liq": "0.00106993",
+        "liqUsd": "70.576686167598005303"
+      },
+      "t1": {
+        "addr": "0xcda86a272531e8640cd7f1a92c01839911b90bb0",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/29035.png",
+        "n": "mETH",
+        "sym": "mETH",
+        "liq": "1.55990038214203103",
+        "liqUsd": "0"
+      },
+      "bidx": 0,
+      "exid": 9782,
+      "exn": "Merchant Moe v2.2 (Mantle)",
+      "liqUsd": "70.576686167598005303",
+      "fa": "0xa6630671775c4ea2743840f9a5016dcf2a104054",
+      "mi": false
+    },
+    {
+      "addr": "0x45b376f13f8815e1c57703d1bf001077ef7ed362",
+      "v24": "0",
+      "t0": {
+        "addr": "0xc96de26018a54d51c097160568752c4e3bd6c364",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/32306.png",
+        "n": "Fire Bitcoin",
+        "sym": "FBTC",
+        "liq": "0.00002729",
+        "liqUsd": "1.800153061895403966"
+      },
+      "t1": {
+        "addr": "0xcabae6f6ea1ecab08ad02fe02ce9a44f09aebfa2",
+        "lg": "https://bin.bnbstatic.com/images/web3-data/public/token/logos/721C8F3775CE6E8FB9453F94983183DF.png",
+        "n": "Wrapped BTC",
+        "sym": "WBTC",
+        "liq": "0.00001128",
+        "liqUsd": "0"
+      },
+      "bidx": 0,
+      "exid": 9782,
+      "exn": "Merchant Moe v2.2 (Mantle)",
+      "liqUsd": "1.800153061895403966",
+      "fa": "0xa6630671775c4ea2743840f9a5016dcf2a104054",
+      "mi": false
+    }
+  ],
+  "status": {
+    "timestamp": "2026-12-09T16:41:21.065Z",
+    "error_code": "0",
+    "error_message": "",
+    "elapsed": 194,
+    "credit_count": 1
+  }
+}

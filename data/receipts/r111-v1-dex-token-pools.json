@@ -1,0 +1,39 @@
+{
+  "data": [
+    {
+      "addr": "0xdeb9b09ce91a074975a304d98170d41b43857d11efe3055ef56471f0128e801c",
+      "v24": "0",
+      "pubAt": "1787064025000",
+      "t0": {
+        "addr": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3408.png",
+        "n": "USD Coin",
+        "sym": "USDC",
+        "liq": "3.680958",
+        "liqUsd": "3.68026586833463585"
+      },
+      "t1": {
+        "addr": "0xc2d09cf86b9ff43cb29ef8ddca57a4eb4410d5f3",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/39090.png",
+        "n": "Gate Wrapped BTC",
+        "sym": "gtBTC",
+        "liq": "0.00013766",
+        "liqUsd": "0"
+      },
+      "bidx": 1,
+      "exid": 11951,
+      "exn": "Uniswap v4 (Base)",
+      "liqUsd": "3.68026586833463585",
+      "fa": "0x498581ff718922c3f8e6a244956af099b2652b2b",
+      "top": true,
+      "mi": false
+    }
+  ],
+  "status": {
+    "timestamp": "2026-12-09T16:41:50.044Z",
+    "error_code": "0",
+    "error_message": "",
+    "elapsed": 201,
+    "credit_count": 1
+  }
+}

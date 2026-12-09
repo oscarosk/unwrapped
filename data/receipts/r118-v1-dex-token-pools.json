@@ -1,0 +1,66 @@
+{
+  "data": [
+    {
+      "addr": "0x8d164463f85e5093c46958e1c715d8f40ec94487a6af918ff5d3927268229c59",
+      "v24": "0",
+      "pubAt": "1766673875000",
+      "t0": {
+        "addr": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/1027.png",
+        "n": "Ethereum",
+        "sym": "ETH",
+        "liq": "0.129378632729412105",
+        "liqUsd": "193.209261924395899958"
+      },
+      "t1": {
+        "addr": "0x1e44f98cc78d505a61f63b26d13b116cf51dbb87",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3626.png",
+        "n": "RBTC",
+        "sym": "RBTC",
+        "liq": "0.003668157395044347",
+        "liqUsd": "0"
+      },
+      "bidx": 1,
+      "exid": 11955,
+      "exn": "Uniswap v4 (Ethereum)",
+      "liqUsd": "193.209261924395899958",
+      "fa": "0x000000000004444c5dc75cb358380d2e3de08a90",
+      "top": true,
+      "mi": false
+    },
+    {
+      "addr": "0x658471464f4abb01f4953a1940a2fb59d37dbb366cc7ba4ac6d6342c71829d0c",
+      "v24": "0",
+      "pubAt": "1766037059000",
+      "t0": {
+        "addr": "0x1e44f98cc78d505a61f63b26d13b116cf51dbb87",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3626.png",
+        "n": "RBTC",
+        "sym": "RBTC",
+        "liq": "0.000171791725674018",
+        "liqUsd": "0"
+      },
+      "t1": {
+        "addr": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/825.png",
+        "n": "Tether USD",
+        "sym": "USDT",
+        "liq": "25.839378",
+        "liqUsd": "25.7973613452149256"
+      },
+      "bidx": 0,
+      "exid": 11955,
+      "exn": "Uniswap v4 (Ethereum)",
+      "liqUsd": "25.7973613452149256",
+      "fa": "0x000000000004444c5dc75cb358380d2e3de08a90",
+      "mi": false
+    }
+  ],
+  "status": {
+    "timestamp": "2026-12-09T16:41:54.474Z",
+    "error_code": "0",
+    "error_message": "",
+    "elapsed": 188,
+    "credit_count": 1
+  }
+}

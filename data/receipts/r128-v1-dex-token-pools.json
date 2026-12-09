@@ -1,0 +1,135 @@
+{
+  "data": [
+    {
+      "addr": "0xa9c57684b0745a6b330dd0d8d56f4aed5c626e5b97c1524bc8336cd63b1ac576",
+      "v24": "0",
+      "pubAt": "1770963028000",
+      "t0": {
+        "addr": "0x754704bc059f8c67012fed69bc8a327a5aafb603",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3408.png",
+        "n": "USDC",
+        "sym": "USDC",
+        "liq": "318.571631",
+        "liqUsd": "318.479740356872456479"
+      },
+      "t1": {
+        "addr": "0xb0f70c0bd6fd87dbeb7c10dc692a2a6106817072",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/20721.png",
+        "n": "Bitcoin",
+        "sym": "BTC.b",
+        "liq": "0.00174454",
+        "liqUsd": "0"
+      },
+      "bidx": 0,
+      "liqUsd": "318.479740356872456479",
+      "fa": "0x188d586ddcf52439676ca21a244753fa19f9ea8e",
+      "top": true,
+      "mi": false
+    },
+    {
+      "addr": "0x67a3a1dd3f669881d063b2bd4fcb30a69089ca35b66f280f56fc5c41febfa1c3",
+      "v24": "0",
+      "pubAt": "1770737588000",
+      "t0": {
+        "addr": "0x754704bc059f8c67012fed69bc8a327a5aafb603",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3408.png",
+        "n": "USDC",
+        "sym": "USDC",
+        "liq": "2.227678",
+        "liqUsd": "2.227425430412051453"
+      },
+      "t1": {
+        "addr": "0xb0f70c0bd6fd87dbeb7c10dc692a2a6106817072",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/20721.png",
+        "n": "Bitcoin",
+        "sym": "BTC.b",
+        "liq": "0.00000002",
+        "liqUsd": "0"
+      },
+      "bidx": 0,
+      "liqUsd": "2.227425430412051453",
+      "fa": "0x188d586ddcf52439676ca21a244753fa19f9ea8e",
+      "mi": false
+    },
+    {
+      "addr": "0xf0819c53e7018093d2f8bf27dbd0dac01068f589",
+      "v24": "0",
+      "pubAt": "1765285525000",
+      "t0": {
+        "addr": "0x3bd359c1119da7da1d913d1c4d2b7c461115433a",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/35888.png",
+        "n": "Wrapped MON",
+        "sym": "WMON",
+        "liq": "40.945159369234721953",
+        "liqUsd": "0.327861559214345275"
+      },
+      "t1": {
+        "addr": "0xb0f70c0bd6fd87dbeb7c10dc692a2a6106817072",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/20721.png",
+        "n": "Bitcoin",
+        "sym": "BTC.b",
+        "liq": "0.00000699",
+        "liqUsd": "0"
+      },
+      "bidx": 0,
+      "liqUsd": "0.327861559214345275",
+      "fa": "0xce104732685b9d7b2f07a09d828f6b19786cda32",
+      "mi": false
+    },
+    {
+      "addr": "0xc767a828d55c40f07f9a8a656a9353c104ded0f4afbcb80d0f034635671bc929",
+      "pubAt": "1770826417000",
+      "t0": {
+        "addr": "0x754704bc059f8c67012fed69bc8a327a5aafb603",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3408.png",
+        "n": "USDC",
+        "sym": "USDC",
+        "liq": "0.000001",
+        "liqUsd": "0.000000999938557497"
+      },
+      "t1": {
+        "addr": "0xb0f70c0bd6fd87dbeb7c10dc692a2a6106817072",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/20721.png",
+        "n": "Bitcoin",
+        "sym": "BTC.b",
+        "liq": "0",
+        "liqUsd": "0"
+      },
+      "bidx": 0,
+      "liqUsd": "0.000000999938557497",
+      "fa": "0x188d586ddcf52439676ca21a244753fa19f9ea8e",
+      "mi": false
+    },
+    {
+      "addr": "0x3f881a42da6d56898cc0e67241a9f6b44ec8287727227409038a78d07958b850",
+      "pubAt": "1777454127000",
+      "t0": {
+        "addr": "0x754704bc059f8c67012fed69bc8a327a5aafb603",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3408.png",
+        "n": "USDC",
+        "sym": "USDC",
+        "liq": "0.000001",
+        "liqUsd": "0.000000999925745024"
+      },
+      "t1": {
+        "addr": "0xb0f70c0bd6fd87dbeb7c10dc692a2a6106817072",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/20721.png",
+        "n": "Bitcoin",
+        "sym": "BTC.b",
+        "liq": "0.00000001",
+        "liqUsd": "0"
+      },
+      "bidx": 0,
+      "liqUsd": "0.000000999925745024",
+      "fa": "0x188d586ddcf52439676ca21a244753fa19f9ea8e",
+      "mi": false
+    }
+  ],
+  "status": {
+    "timestamp": "2026-12-09T16:42:01.433Z",
+    "error_code": "0",
+    "error_message": "",
+    "elapsed": 202,
+    "credit_count": 1
+  }
+}

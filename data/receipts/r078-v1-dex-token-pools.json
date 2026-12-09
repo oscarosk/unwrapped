@@ -1,0 +1,534 @@
+{
+  "data": [
+    {
+      "addr": "0x619f563f05a57393991cdea38bf456f064b4bb4f",
+      "v24": "45.997895236938711",
+      "pubAt": "1688106806000",
+      "t0": {
+        "addr": "0x1bfd67037b42cf73acf2047067bd4f2c47d9bfd6",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3717.png",
+        "n": "(PoS) Wrapped BTC",
+        "sym": "WBTC",
+        "liq": "0.01053846",
+        "liqUsd": "534.124429984213821503"
+      },
+      "t1": {
+        "addr": "0x236aa50979d5f3de3bd1eeb40e81137f22ab794b",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/26133.png",
+        "n": "Polygon tBTC v2",
+        "sym": "tBTC",
+        "liq": "0.008622694379727848",
+        "liqUsd": "0"
+      },
+      "bidx": 0,
+      "exid": 1695,
+      "exn": "KyberSwap Elastic (Polygon)",
+      "liqUsd": "534.124429984213821503",
+      "fa": "0xc7a590291e07b9fe9e64b86c58fd8fc764308c4a",
+      "top": true,
+      "mi": false
+    },
+    {
+      "addr": "0xf5c2dc1468888dcf8ab30db0f706db472352a932",
+      "v24": "0.425740706262074167",
+      "pubAt": "1688106497000",
+      "t0": {
+        "addr": "0x236aa50979d5f3de3bd1eeb40e81137f22ab794b",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/26133.png",
+        "n": "Polygon tBTC v2",
+        "sym": "tBTC",
+        "liq": "0.000195443041504654",
+        "liqUsd": "0"
+      },
+      "t1": {
+        "addr": "0x7ceb23fd6bc0add59e62ac25578270cff1b9f619",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/2396.png",
+        "n": "Wrapped Ether",
+        "sym": "WETH",
+        "liq": "0.327756550530831951",
+        "liqUsd": "468.218867462815102232"
+      },
+      "bidx": 0,
+      "exid": 1695,
+      "exn": "KyberSwap Elastic (Polygon)",
+      "liqUsd": "468.218867462815102232",
+      "fa": "0xc7a590291e07b9fe9e64b86c58fd8fc764308c4a",
+      "mi": false
+    },
+    {
+      "addr": "0xfaa2b6bd85c9452e51eafa229f607416ed54b2f32852d882a878ebcbe87c07a8",
+      "v24": "0",
+      "t0": {
+        "addr": "0x1bfd67037b42cf73acf2047067bd4f2c47d9bfd6",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3717.png",
+        "n": "(PoS) Wrapped BTC",
+        "sym": "WBTC",
+        "liq": "0.00763021",
+        "liqUsd": "366.186453140159844411"
+      },
+      "t1": {
+        "addr": "0x236aa50979d5f3de3bd1eeb40e81137f22ab794b",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/26133.png",
+        "n": "Polygon tBTC v2",
+        "sym": "tBTC",
+        "liq": "0.000287447486181883",
+        "liqUsd": "0"
+      },
+      "bidx": 0,
+      "exid": 11952,
+      "exn": "Uniswap v4 (Polygon)",
+      "liqUsd": "366.186453140159844411",
+      "fa": "0x67366782805870060151383f4bbff9dab53e5cd6",
+      "mi": false
+    },
+    {
+      "addr": "0xa02292516a824c7f919d89d938dd4aa362b707d4ee9768b84ee398f788853c5d",
+      "v24": "0.346051042181910087",
+      "pubAt": "1744662216000",
+      "t0": {
+        "addr": "0x1bfd67037b42cf73acf2047067bd4f2c47d9bfd6",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3717.png",
+        "n": "(PoS) Wrapped BTC",
+        "sym": "WBTC",
+        "liq": "0.00412195",
+        "liqUsd": "208.234320192952450089"
+      },
+      "t1": {
+        "addr": "0x236aa50979d5f3de3bd1eeb40e81137f22ab794b",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/26133.png",
+        "n": "Polygon tBTC v2",
+        "sym": "tBTC",
+        "liq": "0.000805501548426825",
+        "liqUsd": "0"
+      },
+      "bidx": 0,
+      "exid": 11952,
+      "exn": "Uniswap v4 (Polygon)",
+      "liqUsd": "208.234320192952450089",
+      "fa": "0x67366782805870060151383f4bbff9dab53e5cd6",
+      "mi": false
+    },
+    {
+      "addr": "0xb2754b2b7936bbc31466685a1e04115295f7939f",
+      "v24": "73.22769867885510974",
+      "pubAt": "1726101118000",
+      "t0": {
+        "addr": "0x236aa50979d5f3de3bd1eeb40e81137f22ab794b",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/26133.png",
+        "n": "Polygon tBTC v2",
+        "sym": "tBTC",
+        "liq": "0.001938319857923087",
+        "liqUsd": "0"
+      },
+      "t1": {
+        "addr": "0x7ceb23fd6bc0add59e62ac25578270cff1b9f619",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/2396.png",
+        "n": "Wrapped Ether",
+        "sym": "WETH",
+        "liq": "0.12636501176547192",
+        "liqUsd": "192.514064720439889494"
+      },
+      "bidx": 0,
+      "exid": 1567,
+      "exn": "Uniswap v3 (Polygon)",
+      "liqUsd": "192.514064720439889494",
+      "fa": "0x1f98431c8ad98523631ae4a59f267346ea31f984",
+      "mi": false
+    },
+    {
+      "addr": "0xb38d0d2cb0a26942c0e29bc5c8896157c639e5f4",
+      "v24": "0",
+      "pubAt": "1687946750000",
+      "t0": {
+        "addr": "0x1bfd67037b42cf73acf2047067bd4f2c47d9bfd6",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3717.png",
+        "n": "(PoS) Wrapped BTC",
+        "sym": "WBTC",
+        "liq": "0.00242059",
+        "liqUsd": "115.341736496967452968"
+      },
+      "t1": {
+        "addr": "0x236aa50979d5f3de3bd1eeb40e81137f22ab794b",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/26133.png",
+        "n": "Polygon tBTC v2",
+        "sym": "tBTC",
+        "liq": "0.000175720242260053",
+        "liqUsd": "0"
+      },
+      "bidx": 0,
+      "exid": 1567,
+      "exn": "Uniswap v3 (Polygon)",
+      "liqUsd": "115.341736496967452968",
+      "fa": "0x1f98431c8ad98523631ae4a59f267346ea31f984",
+      "mi": false
+    },
+    {
+      "addr": "0xaf16d97df951bb8b7d876ae93367ec835c4c11b0",
+      "v24": "17.375357268005643403",
+      "t0": {
+        "addr": "0x236aa50979d5f3de3bd1eeb40e81137f22ab794b",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/26133.png",
+        "n": "Polygon tBTC v2",
+        "sym": "tBTC",
+        "liq": "0.00071063594157449",
+        "liqUsd": "0"
+      },
+      "t1": {
+        "addr": "0x7ceb23fd6bc0add59e62ac25578270cff1b9f619",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/2396.png",
+        "n": "Wrapped Ether",
+        "sym": "WETH",
+        "liq": "0.02588270400599731",
+        "liqUsd": "39.173638450833948473"
+      },
+      "bidx": 0,
+      "exid": 4098,
+      "exn": "QuickSwap v3 (Polygon)",
+      "liqUsd": "39.173638450833948473",
+      "fa": "0x411b0facc3489691f28ad58c47006af5e3ab3a28",
+      "mi": false
+    },
+    {
+      "addr": "0xacb8542a159957ec22fb2c61d01212659999bf3e200d6ef7c418e9d03fce1379",
+      "pubAt": "1786183420000",
+      "t0": {
+        "addr": "0x236aa50979d5f3de3bd1eeb40e81137f22ab794b",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/26133.png",
+        "n": "Polygon tBTC v2",
+        "sym": "tBTC",
+        "liq": "0.000460169837144327",
+        "liqUsd": "0"
+      },
+      "t1": {
+        "addr": "0x3c499c542cef5e3811e1192ce70d8cc03d5c3359",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3408.png",
+        "n": "USD Coin",
+        "sym": "USDC",
+        "liq": "30.677588",
+        "liqUsd": "30.673426800466841192"
+      },
+      "bidx": 0,
+      "exid": 11952,
+      "exn": "Uniswap v4 (Polygon)",
+      "liqUsd": "30.673426800466841192",
+      "fa": "0x67366782805870060151383f4bbff9dab53e5cd6",
+      "mi": false
+    },
+    {
+      "addr": "0x3f019bf5a21b490e1c611d85b4bdabe5a6ea5a0c2ea960f9009ce876a47e0740",
+      "t0": {
+        "addr": "0x236aa50979d5f3de3bd1eeb40e81137f22ab794b",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/26133.png",
+        "n": "Polygon tBTC v2",
+        "sym": "tBTC",
+        "liq": "0.000327929829443606",
+        "liqUsd": "0"
+      },
+      "t1": {
+        "addr": "0x3c499c542cef5e3811e1192ce70d8cc03d5c3359",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3408.png",
+        "n": "USD Coin",
+        "sym": "USDC",
+        "liq": "28.200826",
+        "liqUsd": "28.196029268731085437"
+      },
+      "bidx": 0,
+      "exid": 11952,
+      "exn": "Uniswap v4 (Polygon)",
+      "liqUsd": "28.196029268731085437",
+      "fa": "0x67366782805870060151383f4bbff9dab53e5cd6",
+      "mi": false
+    },
+    {
+      "addr": "0xfb15c9d7240f340120ecc1ab7e37107f2c3ed628",
+      "v24": "0",
+      "pubAt": "1729343110000",
+      "t0": {
+        "addr": "0x0d500b1d8e8ef31e21c99d1db9a6444d3adf1270",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/8925.png",
+        "n": "Wrapped Polygon Ecosystem Token",
+        "sym": "WPOL",
+        "liq": "55.554194253093325488",
+        "liqUsd": "5.008206128240815924"
+      },
+      "t1": {
+        "addr": "0x236aa50979d5f3de3bd1eeb40e81137f22ab794b",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/26133.png",
+        "n": "Polygon tBTC v2",
+        "sym": "tBTC",
+        "liq": "0.000003811808138979",
+        "liqUsd": "0"
+      },
+      "bidx": 1,
+      "exid": 1567,
+      "exn": "Uniswap v3 (Polygon)",
+      "liqUsd": "5.008206128240815924",
+      "fa": "0x1f98431c8ad98523631ae4a59f267346ea31f984",
+      "mi": false
+    },
+    {
+      "addr": "0x30bcad8bb4acb26236afa1c64c35819c1d84f975",
+      "pubAt": "1704598692000",
+      "t0": {
+        "addr": "0x1bfd67037b42cf73acf2047067bd4f2c47d9bfd6",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3717.png",
+        "n": "(PoS) Wrapped BTC",
+        "sym": "WBTC",
+        "liq": "0.00004553",
+        "liqUsd": "4.301314042625602723"
+      },
+      "t1": {
+        "addr": "0x236aa50979d5f3de3bd1eeb40e81137f22ab794b",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/26133.png",
+        "n": "Polygon tBTC v2",
+        "sym": "tBTC",
+        "liq": "0.000007160638037115",
+        "liqUsd": "0"
+      },
+      "bidx": 0,
+      "exid": 1567,
+      "exn": "Uniswap v3 (Polygon)",
+      "liqUsd": "4.301314042625602723",
+      "fa": "0x1f98431c8ad98523631ae4a59f267346ea31f984",
+      "mi": false
+    },
+    {
+      "addr": "0x488d1b74d4b36da3c8909ca88df64e4196b0497a",
+      "v24": "0",
+      "t0": {
+        "addr": "0x1bfd67037b42cf73acf2047067bd4f2c47d9bfd6",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3717.png",
+        "n": "(PoS) Wrapped BTC",
+        "sym": "WBTC",
+        "liq": "0.00006383",
+        "liqUsd": "4.19108795913493516"
+      },
+      "t1": {
+        "addr": "0x236aa50979d5f3de3bd1eeb40e81137f22ab794b",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/26133.png",
+        "n": "Polygon tBTC v2",
+        "sym": "tBTC",
+        "liq": "0.000174634833798436",
+        "liqUsd": "0"
+      },
+      "bidx": 0,
+      "exid": 4098,
+      "exn": "QuickSwap v3 (Polygon)",
+      "liqUsd": "4.19108795913493516",
+      "fa": "0x411b0facc3489691f28ad58c47006af5e3ab3a28",
+      "mi": false
+    },
+    {
+      "addr": "0x20178a633f454d3891e3b6d21cf3817cf453812e",
+      "pubAt": "1687860523000",
+      "t0": {
+        "addr": "0x236aa50979d5f3de3bd1eeb40e81137f22ab794b",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/26133.png",
+        "n": "Polygon tBTC v2",
+        "sym": "tBTC",
+        "liq": "0.000039663647872638",
+        "liqUsd": "0"
+      },
+      "t1": {
+        "addr": "0x7ceb23fd6bc0add59e62ac25578270cff1b9f619",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/2396.png",
+        "n": "Wrapped Ether",
+        "sym": "WETH",
+        "liq": "0.001250143959726259",
+        "liqUsd": "1.854702067879509379"
+      },
+      "bidx": 0,
+      "exid": 1695,
+      "exn": "KyberSwap Elastic (Polygon)",
+      "liqUsd": "1.854702067879509379",
+      "fa": "0xc7a590291e07b9fe9e64b86c58fd8fc764308c4a",
+      "mi": false
+    },
+    {
+      "addr": "0x5ab4064b775c028363484d7e15c6c185b0ebab3a",
+      "pubAt": "1785259717000",
+      "t0": {
+        "addr": "0x0d500b1d8e8ef31e21c99d1db9a6444d3adf1270",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/8925.png",
+        "n": "Wrapped Polygon Ecosystem Token",
+        "sym": "WPOL",
+        "liq": "13.715435047115580116",
+        "liqUsd": "0.805741037996737515"
+      },
+      "t1": {
+        "addr": "0x236aa50979d5f3de3bd1eeb40e81137f22ab794b",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/26133.png",
+        "n": "Polygon tBTC v2",
+        "sym": "tBTC",
+        "liq": "0.000016648517229324",
+        "liqUsd": "0"
+      },
+      "bidx": 1,
+      "liqUsd": "0.805741037996737515",
+      "fa": "0x709e3c6b22993189327a8cfebd572b6cc459fe40",
+      "mi": false
+    },
+    {
+      "addr": "0x956f6a5edf1736de9685d9622a3046423f9e25d3354a1cfd7b33ab545662d76d",
+      "v24": "0",
+      "t0": {
+        "addr": "0x0000000000000000000000000000000000001010",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/28321.png",
+        "n": "Matic Token",
+        "sym": "MATIC",
+        "liq": "1.2623729694492738",
+        "liqUsd": "0.130236322133478834"
+      },
+      "t1": {
+        "addr": "0x236aa50979d5f3de3bd1eeb40e81137f22ab794b",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/26133.png",
+        "n": "Polygon tBTC v2",
+        "sym": "tBTC",
+        "liq": "0.000001282079304475",
+        "liqUsd": "0"
+      },
+      "bidx": 0,
+      "exid": 11952,
+      "exn": "Uniswap v4 (Polygon)",
+      "liqUsd": "0.130236322133478834",
+      "fa": "0x67366782805870060151383f4bbff9dab53e5cd6",
+      "mi": false
+    },
+    {
+      "addr": "0x7d212552cd69afab3702f9aa41390a4e55825db8",
+      "pubAt": "1736990640000",
+      "t0": {
+        "addr": "0x0d500b1d8e8ef31e21c99d1db9a6444d3adf1270",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/8925.png",
+        "n": "Wrapped Polygon Ecosystem Token",
+        "sym": "WPOL",
+        "liq": "2.141387352043832945",
+        "liqUsd": "0.129700364994942968"
+      },
+      "t1": {
+        "addr": "0x236aa50979d5f3de3bd1eeb40e81137f22ab794b",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/26133.png",
+        "n": "Polygon tBTC v2",
+        "sym": "tBTC",
+        "liq": "0.000002459675069593",
+        "liqUsd": "0"
+      },
+      "bidx": 1,
+      "exid": 1567,
+      "exn": "Uniswap v3 (Polygon)",
+      "liqUsd": "0.129700364994942968",
+      "fa": "0x1f98431c8ad98523631ae4a59f267346ea31f984",
+      "mi": false
+    },
+    {
+      "addr": "0x2cadb65939b374d839e962a370f64c3e7b0dd2f8",
+      "pubAt": "1738093563000",
+      "t0": {
+        "addr": "0x236aa50979d5f3de3bd1eeb40e81137f22ab794b",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/26133.png",
+        "n": "Polygon tBTC v2",
+        "sym": "tBTC",
+        "liq": "0.000032022537762102",
+        "liqUsd": "0"
+      },
+      "t1": {
+        "addr": "0xc2132d05d31c914a87c6611c10748aeb04b58e8f",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/38517.png",
+        "n": "USDT0",
+        "sym": "USDT0",
+        "liq": "0.120453",
+        "liqUsd": "0.120280561388437911"
+      },
+      "bidx": 0,
+      "exid": 1567,
+      "exn": "Uniswap v3 (Polygon)",
+      "liqUsd": "0.120280561388437911",
+      "fa": "0x1f98431c8ad98523631ae4a59f267346ea31f984",
+      "mi": false
+    },
+    {
+      "addr": "0x8361820fbe041aa301ba12f8513ac79719912aea",
+      "pubAt": "1785260863000",
+      "t0": {
+        "addr": "0x1bfd67037b42cf73acf2047067bd4f2c47d9bfd6",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3717.png",
+        "n": "(PoS) Wrapped BTC",
+        "sym": "WBTC",
+        "liq": "0.00000114",
+        "liqUsd": "0.072474661839054057"
+      },
+      "t1": {
+        "addr": "0x236aa50979d5f3de3bd1eeb40e81137f22ab794b",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/26133.png",
+        "n": "Polygon tBTC v2",
+        "sym": "tBTC",
+        "liq": "0.00000114",
+        "liqUsd": "0"
+      },
+      "bidx": 0,
+      "liqUsd": "0.072474661839054057",
+      "fa": "0x709e3c6b22993189327a8cfebd572b6cc459fe40",
+      "mi": false
+    },
+    {
+      "addr": "0xca173915d7d585d1d0b53df84f7f6dbac3e3ffc2",
+      "pubAt": "1713763278000",
+      "t0": {
+        "addr": "0x236aa50979d5f3de3bd1eeb40e81137f22ab794b",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/26133.png",
+        "n": "Polygon tBTC v2",
+        "sym": "tBTC",
+        "liq": "0.000000091705084231",
+        "liqUsd": "0"
+      },
+      "t1": {
+        "addr": "0x7ceb23fd6bc0add59e62ac25578270cff1b9f619",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/2396.png",
+        "n": "Wrapped Ether",
+        "sym": "WETH",
+        "liq": "0.000002719343444288",
+        "liqUsd": "0.00732191591872514"
+      },
+      "bidx": 0,
+      "exid": 1293,
+      "exn": "QuickSwap",
+      "liqUsd": "0.00732191591872514",
+      "fa": "0x5757371414417b8c6caad45baef941abc7d3ab32",
+      "mi": false
+    },
+    {
+      "addr": "0xfa95588a8cf89e74a4d36c314001a4e33af3a09a",
+      "v24": "0",
+      "pubAt": "1702937449000",
+      "t0": {
+        "addr": "0x236aa50979d5f3de3bd1eeb40e81137f22ab794b",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/26133.png",
+        "n": "Polygon tBTC v2",
+        "sym": "tBTC",
+        "liq": "0.000000044532745422",
+        "liqUsd": "0.003429005327701477"
+      },
+      "t1": {
+        "addr": "0xd86b5923f3ad7b585ed81b448170ae026c65ae9a",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/10484.png",
+        "n": "IRON Stablecoin",
+        "sym": "IRON",
+        "liq": "29.294018435051206936",
+        "liqUsd": "0"
+      },
+      "bidx": 0,
+      "exid": 1293,
+      "exn": "QuickSwap",
+      "liqUsd": "0.003429005327701477",
+      "fa": "0x5757371414417b8c6caad45baef941abc7d3ab32",
+      "mi": false
+    }
+  ],
+  "status": {
+    "timestamp": "2026-12-09T16:41:27.904Z",
+    "error_code": "0",
+    "error_message": "",
+    "elapsed": 202,
+    "credit_count": 1
+  }
+}

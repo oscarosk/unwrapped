@@ -1,0 +1,37 @@
+{
+  "data": [
+    {
+      "addr": "0xd864481013792366cc16bb83b757be4ad69def5f",
+      "v24": "0",
+      "t0": {
+        "addr": "0x41d9036454be47d3745a823c4aacd0e29cfb0f71",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/33312.png",
+        "n": "SolvBTC.MERL",
+        "sym": "SolvBTC.MERL",
+        "liq": "0.040504924601956529",
+        "liqUsd": "1856.469375098257004569"
+      },
+      "t1": {
+        "addr": "0xb880fd278198bd590252621d4cd071b1842e9bcd",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/34686.png",
+        "n": "Merlin's Seal BTC",
+        "sym": "M-BTC",
+        "liq": "0.045539904855107525",
+        "liqUsd": "2176.585691918914192242"
+      },
+      "bidx": 0,
+      "exid": 9651,
+      "exn": "MerlinSwap",
+      "liqUsd": "4033.05506701717119681",
+      "fa": "0xe29a6620dac789b8a76e9b9ec8fe9b7cf2b663d5",
+      "mi": false
+    }
+  ],
+  "status": {
+    "timestamp": "2026-12-09T16:41:35.745Z",
+    "error_code": "0",
+    "error_message": "",
+    "elapsed": 203,
+    "credit_count": 1
+  }
+}

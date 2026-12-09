@@ -1,0 +1,492 @@
+{
+  "data": [
+    {
+      "addr": "0x24853895c8864135e77f3b13cf735966f7636f39",
+      "v24": "5.613170157157669083",
+      "pubAt": "1725626813000",
+      "t0": {
+        "addr": "0x6b2a01a5f79deb4c2f3c0eda7b01df456fbd726a",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/36175.png",
+        "n": "uniBTC",
+        "sym": "uniBTC",
+        "liq": "0.001258",
+        "liqUsd": "0"
+      },
+      "t1": {
+        "addr": "0x7130d2a12b9bcbfae4f2634d864a1ee1ce3ead9c",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/4023.png",
+        "n": "BTCB Token",
+        "sym": "BTCB",
+        "liq": "0.000018313611172607",
+        "liqUsd": "0.922596610172826284"
+      },
+      "bidx": 0,
+      "exid": 6706,
+      "exn": "PancakeSwap v3 (BSC)",
+      "liqUsd": "0.922596610172826284",
+      "fa": "0x0bfbcf9fa4f9c56b0f40a671ad40e0805a091865",
+      "top": true,
+      "mi": false
+    },
+    {
+      "addr": "0x01c875c2e1d13f0ae5bbc74ab439570abd9a68555fab60d1cc1fee6d4f835cea",
+      "v24": "0",
+      "pubAt": "1784016091000",
+      "t0": {
+        "addr": "0x6b2a01a5f79deb4c2f3c0eda7b01df456fbd726a",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/36175.png",
+        "n": "uniBTC",
+        "sym": "uniBTC",
+        "liq": "0.00081563",
+        "liqUsd": "16.193941027313946221"
+      },
+      "t1": {
+        "addr": "0xc3e95a641054c297ceab43df3d2ca72a39248db4",
+        "n": "mmm",
+        "sym": "MM",
+        "liq": "9959.166465244532902009",
+        "liqUsd": "9955.870271496599297297"
+      },
+      "bidx": 0,
+      "exid": 11953,
+      "exn": "Uniswap v4 (BSC)",
+      "liqUsd": "9972.064212523913243518",
+      "fa": "0x28e2ea090877bf75740558f6bfb36a5ffee9e9df",
+      "mi": false
+    },
+    {
+      "addr": "0xcad9d8ebfc8a534a66f7a3cc8b23e960e9c4ad097194e9c53868db47ae327a30",
+      "v24": "0",
+      "pubAt": "1791483485000",
+      "t0": {
+        "addr": "0x6b2a01a5f79deb4c2f3c0eda7b01df456fbd726a",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/36175.png",
+        "n": "uniBTC",
+        "sym": "uniBTC",
+        "liq": "0.00042837",
+        "liqUsd": "7.602505178340077261"
+      },
+      "t1": {
+        "addr": "0x94399f7ef495e21e22ff3e176b4f619023188c61",
+        "n": "x Stable DAI",
+        "sym": "xDAI",
+        "liq": "3991.329471677741027668",
+        "liqUsd": "3986.40344827212929839"
+      },
+      "bidx": 0,
+      "exid": 11953,
+      "exn": "Uniswap v4 (BSC)",
+      "liqUsd": "3994.00595345046937565",
+      "fa": "0x28e2ea090877bf75740558f6bfb36a5ffee9e9df",
+      "mi": false
+    },
+    {
+      "addr": "0xfc1cd77e189415ba8f6c5c83677e1c8b7c4e33ff6763b9fd1ab1ad9f3e93e79d",
+      "v24": "0",
+      "pubAt": "1747689602000",
+      "t0": {
+        "addr": "0x6b2a01a5f79deb4c2f3c0eda7b01df456fbd726a",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/36175.png",
+        "n": "uniBTC",
+        "sym": "uniBTC",
+        "liq": "0.00124428",
+        "liqUsd": "0"
+      },
+      "t1": {
+        "addr": "0x7130d2a12b9bcbfae4f2634d864a1ee1ce3ead9c",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/4023.png",
+        "n": "BTCB Token",
+        "sym": "BTCB",
+        "liq": "0.001004614652970212",
+        "liqUsd": "68.844170075607145515"
+      },
+      "bidx": 0,
+      "exid": 11953,
+      "exn": "Uniswap v4 (BSC)",
+      "liqUsd": "68.844170075607145515",
+      "fa": "0x28e2ea090877bf75740558f6bfb36a5ffee9e9df",
+      "mi": false
+    },
+    {
+      "addr": "0x99488a7e98ffdc3ff03e2d3239520f5356115587ca183e66fa1e8e7075ce9d92",
+      "v24": "0",
+      "pubAt": "1767519822000",
+      "t0": {
+        "addr": "0x55d398326f99059ff775485246999027b3197955",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/825.png",
+        "n": "Tether USD",
+        "sym": "USDT",
+        "liq": "59.538104041671844412",
+        "liqUsd": "59.458644658655083223"
+      },
+      "t1": {
+        "addr": "0x6b2a01a5f79deb4c2f3c0eda7b01df456fbd726a",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/36175.png",
+        "n": "uniBTC",
+        "sym": "uniBTC",
+        "liq": "0.00073458",
+        "liqUsd": "0"
+      },
+      "bidx": 1,
+      "exid": 11953,
+      "exn": "Uniswap v4 (BSC)",
+      "liqUsd": "59.458644658655083223",
+      "fa": "0x28e2ea090877bf75740558f6bfb36a5ffee9e9df",
+      "mi": false
+    },
+    {
+      "addr": "0x9ffbeb614073f0068eabafa6335e19c6dc39336ceceeb81e3e23c82650f7cc13",
+      "v24": "0",
+      "pubAt": "1758087153000",
+      "t0": {
+        "addr": "0x55d398326f99059ff775485246999027b3197955",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/825.png",
+        "n": "Tether USD",
+        "sym": "USDT",
+        "liq": "13.294982908566340403",
+        "liqUsd": "13.290531646615066899"
+      },
+      "t1": {
+        "addr": "0x6b2a01a5f79deb4c2f3c0eda7b01df456fbd726a",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/36175.png",
+        "n": "uniBTC",
+        "sym": "uniBTC",
+        "liq": "0.0002616",
+        "liqUsd": "0"
+      },
+      "bidx": 1,
+      "exid": 11953,
+      "exn": "Uniswap v4 (BSC)",
+      "liqUsd": "13.290531646615066899",
+      "fa": "0x28e2ea090877bf75740558f6bfb36a5ffee9e9df",
+      "mi": false
+    },
+    {
+      "addr": "0x7cd59770ba67cf14e27fea06fef74506af56ffda",
+      "v24": "0",
+      "pubAt": "1771530262000",
+      "t0": {
+        "addr": "0x44c60429bc807b1e872128237bbbbff07b00c81f",
+        "n": "HEART",
+        "sym": "HRT",
+        "liq": "0.000103641615212478",
+        "liqUsd": "0"
+      },
+      "t1": {
+        "addr": "0x6b2a01a5f79deb4c2f3c0eda7b01df456fbd726a",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/36175.png",
+        "n": "uniBTC",
+        "sym": "uniBTC",
+        "liq": "0.00017302",
+        "liqUsd": "12.666493706809633576"
+      },
+      "bidx": 0,
+      "exid": 1344,
+      "exn": "PancakeSwap v2 (BSC)",
+      "liqUsd": "12.666493706809633576",
+      "fa": "0xca143ce32fe78f1f7019d7d551a6402fc5350c73",
+      "lr": "0.0001",
+      "mi": false
+    },
+    {
+      "addr": "0x81d8bc2105ffd6e60ea44d42c056ec199f4e6d0c",
+      "v24": "0",
+      "pubAt": "1771545111000",
+      "t0": {
+        "addr": "0x516621e6fa20e542a789ec940e93a6a7648017a9",
+        "n": "HEART",
+        "sym": "HRT",
+        "liq": "546951143467307.51700735528261426",
+        "liqUsd": "3.195538778649249083"
+      },
+      "t1": {
+        "addr": "0x6b2a01a5f79deb4c2f3c0eda7b01df456fbd726a",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/36175.png",
+        "n": "uniBTC",
+        "sym": "uniBTC",
+        "liq": "0.00003932",
+        "liqUsd": "0"
+      },
+      "bidx": 0,
+      "exid": 9415,
+      "exn": "Uniswap v2 (BSC)",
+      "liqUsd": "3.195538778649249083",
+      "fa": "0x8909dc15e40173ff4699343b6eb8132c65e18ec6",
+      "lr": "0.00003350126063568709058737525764",
+      "mi": false
+    },
+    {
+      "addr": "0x7589aa05311355c1563d273711a56cf3f5f5f4a9",
+      "v24": "0",
+      "pubAt": "1773763615000",
+      "t0": {
+        "addr": "0x4be35ec329343d7d9f548d42b0f8c17fffe07db4",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/30628.png",
+        "n": "Tether USD Bridged ZED20",
+        "sym": "USDT.z",
+        "liq": "140.045587639688471392",
+        "liqUsd": "1.306283497499884162"
+      },
+      "t1": {
+        "addr": "0x6b2a01a5f79deb4c2f3c0eda7b01df456fbd726a",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/36175.png",
+        "n": "uniBTC",
+        "sym": "uniBTC",
+        "liq": "0.00001789",
+        "liqUsd": "0"
+      },
+      "bidx": 0,
+      "exid": 9415,
+      "exn": "Uniswap v2 (BSC)",
+      "liqUsd": "1.306283497499884162",
+      "fa": "0x8909dc15e40173ff4699343b6eb8132c65e18ec6",
+      "lr": "1",
+      "mi": false
+    },
+    {
+      "addr": "0xfc0f27a9df212b7298f9f11e57084861d8434d2b",
+      "v24": "0",
+      "pubAt": "1741240798000",
+      "t0": {
+        "addr": "0x6b2a01a5f79deb4c2f3c0eda7b01df456fbd726a",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/36175.png",
+        "n": "uniBTC",
+        "sym": "uniBTC",
+        "liq": "0.00000611",
+        "liqUsd": "0"
+      },
+      "t1": {
+        "addr": "0x733a6c29eda4a58931ae81b8d91e29f2eaf01df3",
+        "lg": "",
+        "n": "brBTC",
+        "sym": "brBTC",
+        "liq": "0.00026202",
+        "liqUsd": "0.889072218586694424"
+      },
+      "bidx": 0,
+      "exid": 6706,
+      "exn": "PancakeSwap v3 (BSC)",
+      "liqUsd": "0.889072218586694424",
+      "fa": "0x0bfbcf9fa4f9c56b0f40a671ad40e0805a091865",
+      "mi": false
+    },
+    {
+      "addr": "0x99afd6fa0db50a60470437e28e666196018841ce",
+      "pubAt": "1730119999000",
+      "t0": {
+        "addr": "0x6b2a01a5f79deb4c2f3c0eda7b01df456fbd726a",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/36175.png",
+        "n": "uniBTC",
+        "sym": "uniBTC",
+        "liq": "0.00000046",
+        "liqUsd": "0"
+      },
+      "t1": {
+        "addr": "0x7130d2a12b9bcbfae4f2634d864a1ee1ce3ead9c",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/4023.png",
+        "n": "BTCB Token",
+        "sym": "BTCB",
+        "liq": "0.000004772176500118",
+        "liqUsd": "0.353851731778433441"
+      },
+      "bidx": 0,
+      "exid": 6407,
+      "exn": "THENA FUSION",
+      "liqUsd": "0.353851731778433441",
+      "fa": "0x306f06c147f064a010530292a1eb6737c3e378e4",
+      "mi": false
+    },
+    {
+      "addr": "0x887e32962fb28b11fe1b71909b981e2105463255aa7b0e89c233654365638ce2",
+      "v24": "0",
+      "pubAt": "1771543575000",
+      "t0": {
+        "addr": "0x1822a90b433acdfa0fcb432fdd29364065fbc8ef",
+        "n": "Tether USDT",
+        "sym": "USDT,Z",
+        "liq": "0.00065754543037015",
+        "liqUsd": "0"
+      },
+      "t1": {
+        "addr": "0x6b2a01a5f79deb4c2f3c0eda7b01df456fbd726a",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/36175.png",
+        "n": "uniBTC",
+        "sym": "uniBTC",
+        "liq": "0.00000254",
+        "liqUsd": "0.172605767027262103"
+      },
+      "bidx": 0,
+      "exid": 11953,
+      "exn": "Uniswap v4 (BSC)",
+      "liqUsd": "0.172605767027262103",
+      "fa": "0x28e2ea090877bf75740558f6bfb36a5ffee9e9df",
+      "mi": false
+    },
+    {
+      "addr": "0xdf4d1e6bc2e7439c088cfc6ad302c8ee9d32e4f3",
+      "pubAt": "1740727279000",
+      "t0": {
+        "addr": "0x6b2a01a5f79deb4c2f3c0eda7b01df456fbd726a",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/36175.png",
+        "n": "uniBTC",
+        "sym": "uniBTC",
+        "liq": "0.00000241",
+        "liqUsd": "0"
+      },
+      "t1": {
+        "addr": "0x7130d2a12b9bcbfae4f2634d864a1ee1ce3ead9c",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/4023.png",
+        "n": "BTCB Token",
+        "sym": "BTCB",
+        "liq": "0.000002121800916713",
+        "liqUsd": "0.153140556101547136"
+      },
+      "bidx": 0,
+      "exid": 1344,
+      "exn": "PancakeSwap v2 (BSC)",
+      "liqUsd": "0.153140556101547136",
+      "fa": "0xca143ce32fe78f1f7019d7d551a6402fc5350c73",
+      "mi": false
+    },
+    {
+      "addr": "0x8b29cb0d5e2096b086a480b8ae3c33ea37e01c0a",
+      "v24": "0",
+      "pubAt": "1737458163000",
+      "t0": {
+        "addr": "0x6b2a01a5f79deb4c2f3c0eda7b01df456fbd726a",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/36175.png",
+        "n": "uniBTC",
+        "sym": "uniBTC",
+        "liq": "0.00000191",
+        "liqUsd": "0.150131484175590991"
+      },
+      "t1": {
+        "addr": "0x733a6c29eda4a58931ae81b8d91e29f2eaf01df3",
+        "lg": "",
+        "n": "brBTC",
+        "sym": "brBTC",
+        "liq": "0.00000655",
+        "liqUsd": "0"
+      },
+      "bidx": 0,
+      "liqUsd": "0.150131484175590991",
+      "fa": "",
+      "mi": false
+    },
+    {
+      "addr": "0xcb889812979defc45727992768d4fdd18280d29ac1360c5af89dd43c6956968a",
+      "v24": "0",
+      "pubAt": "1777183119000",
+      "t0": {
+        "addr": "0x167b8ae379c597ee06413c44b49c241b454b071b",
+        "lg": "",
+        "n": "Bublikzero",
+        "sym": "BLZ",
+        "liq": "0.144959482472829744",
+        "liqUsd": "0"
+      },
+      "t1": {
+        "addr": "0x6b2a01a5f79deb4c2f3c0eda7b01df456fbd726a",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/36175.png",
+        "n": "uniBTC",
+        "sym": "uniBTC",
+        "liq": "0.00000118",
+        "liqUsd": "0.090586282602904947"
+      },
+      "bidx": 0,
+      "exid": 11953,
+      "exn": "Uniswap v4 (BSC)",
+      "liqUsd": "0.090586282602904947",
+      "fa": "0x28e2ea090877bf75740558f6bfb36a5ffee9e9df",
+      "mi": false
+    },
+    {
+      "addr": "0x3f1723c7bafc4750460cda4f76edb64c4bfe2b11",
+      "v24": "0",
+      "pubAt": "1771631796000",
+      "t0": {
+        "addr": "0x49d63e71b1d076ab22132997e5e2db1ada9f2c2f",
+        "n": "T20 BTC",
+        "sym": "tBTC",
+        "liq": "0.010239850557284373",
+        "liqUsd": "0"
+      },
+      "t1": {
+        "addr": "0x6b2a01a5f79deb4c2f3c0eda7b01df456fbd726a",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/36175.png",
+        "n": "uniBTC",
+        "sym": "uniBTC",
+        "liq": "0.00000098",
+        "liqUsd": "0.063076180864742748"
+      },
+      "bidx": 0,
+      "exid": 9415,
+      "exn": "Uniswap v2 (BSC)",
+      "liqUsd": "0.063076180864742748",
+      "fa": "0x8909dc15e40173ff4699343b6eb8132c65e18ec6",
+      "lr": "1",
+      "mi": false
+    },
+    {
+      "addr": "0xe2bb11d6b6a39e55762f5e14d632f0981198b3a7",
+      "v24": "0",
+      "pubAt": "1731330727000",
+      "t0": {
+        "addr": "0x6b2a01a5f79deb4c2f3c0eda7b01df456fbd726a",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/36175.png",
+        "n": "uniBTC",
+        "sym": "uniBTC",
+        "liq": "0.00000443",
+        "liqUsd": "0.05912384162286919"
+      },
+      "t1": {
+        "addr": "0xc96de26018a54d51c097160568752c4e3bd6c364",
+        "lg": "",
+        "n": "Fire Bitcoin",
+        "sym": "FBTC",
+        "liq": "0.00000183",
+        "liqUsd": "0"
+      },
+      "bidx": 0,
+      "exid": 6407,
+      "exn": "THENA FUSION",
+      "liqUsd": "0.05912384162286919",
+      "fa": "0x306f06c147f064a010530292a1eb6737c3e378e4",
+      "mi": false
+    },
+    {
+      "addr": "0x9322020bcc86676d908c6380690836ad081d1dcc",
+      "v24": "0",
+      "pubAt": "1774108842000",
+      "t0": {
+        "addr": "0x1822a90b433acdfa0fcb432fdd29364065fbc8ef",
+        "n": "Tether USDT",
+        "sym": "USDT,Z",
+        "liq": "154296096641658.022566611130355363",
+        "liqUsd": "0"
+      },
+      "t1": {
+        "addr": "0x6b2a01a5f79deb4c2f3c0eda7b01df456fbd726a",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/36175.png",
+        "n": "uniBTC",
+        "sym": "uniBTC",
+        "liq": "0.00000009",
+        "liqUsd": "0.005604692850963173"
+      },
+      "bidx": 0,
+      "exid": 1344,
+      "exn": "PancakeSwap v2 (BSC)",
+      "liqUsd": "0.005604692850963173",
+      "fa": "0xca143ce32fe78f1f7019d7d551a6402fc5350c73",
+      "lr": "0.00000000000010570328451686651253",
+      "mi": false
+    }
+  ],
+  "status": {
+    "timestamp": "2026-12-09T16:41:45.020Z",
+    "error_code": "0",
+    "error_message": "",
+    "elapsed": 218,
+    "credit_count": 1
+  }
+}

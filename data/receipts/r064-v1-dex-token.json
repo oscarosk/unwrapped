@@ -1,0 +1,170 @@
+{
+  "data": {
+    "n": "Lombard Staked Bitcoin",
+    "sym": "LBTC",
+    "addr": "0x8236a87084f8b84306f72007f36f2618a5634494",
+    "plt": "Ethereum",
+    "pdex": "Ethereum",
+    "pcid": 1027,
+    "pid": 1,
+    "dec": 8,
+    "crt": "0x3f6bf1c36ccbb59eaf8415301a0cec73c344a079",
+    "own": "0x055e84e7fe8955e2781010b866f10ef6e1e77e59",
+    "web": "https://www.lombard.finance/",
+    "tw": "https://twitter.com/Lombard_Finance",
+    "tg": "",
+    "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/33652.png",
+    "pubAt": "1715936519000",
+    "mcap": "226799156.664171757261354973",
+    "ts": "4482.05338012",
+    "liqUsd": "1271118.945350888983852145",
+    "hld": "0",
+    "p": "50601.618818314824042358280342691",
+    "ph24h": "50593.822753858763397377351604474698628049",
+    "pl24h": "46365.815004934058668691123645753689550382",
+    "pt": "1796833595000",
+    "fpt": "1740320555000",
+    "fpct": "1718707223000",
+    "sts": [
+      {
+        "tp": "5m",
+        "vu": "0",
+        "txs": "0",
+        "nb": "0",
+        "ns": "0",
+        "bvu": "0",
+        "svu": "0",
+        "but": "0",
+        "sut": "0",
+        "pc": 0,
+        "ut": "0"
+      },
+      {
+        "tp": "1h",
+        "vu": "0",
+        "txs": "0",
+        "nb": "0",
+        "ns": "0",
+        "bvu": "0",
+        "svu": "0",
+        "but": "0",
+        "sut": "0",
+        "pc": 0,
+        "ut": "0"
+      },
+      {
+        "tp": "4h",
+        "vu": "5277.294972144080780616",
+        "txs": "4",
+        "nb": "1",
+        "ns": "3",
+        "bvu": "1974.038101497409850117",
+        "svu": "3303.2568706466709305",
+        "but": "1",
+        "sut": "3",
+        "pc": 0.0246,
+        "ut": "4"
+      },
+      {
+        "tp": "24h",
+        "vu": "154370.082348247906344162",
+        "txs": "30",
+        "nb": "12",
+        "ns": "18",
+        "bvu": "82456.843044264835233446",
+        "svu": "71913.239303983071110717",
+        "but": "6",
+        "sut": "17",
+        "pc": 0.0912,
+        "ut": "23"
+      },
+      {
+        "tp": "1m",
+        "vu": "0",
+        "txs": "0",
+        "nb": "0",
+        "ns": "0",
+        "bvu": "0",
+        "svu": "0",
+        "but": "0",
+        "sut": "0",
+        "pc": 0,
+        "ut": "0"
+      }
+    ],
+    "pls": [
+      {
+        "addr": "0xe0cc64ab3712e2087e1d4aab6f3a14f120449e5f",
+        "v24": "23891.19535725809465602",
+        "t0": {
+          "addr": "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
+          "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3717.png",
+          "n": "Wrapped BTC",
+          "sym": "WBTC",
+          "liq": "3.48695698",
+          "liqUsd": "176291.113051953648937547"
+        },
+        "t1": {
+          "addr": "0x8236a87084f8b84306f72007f36f2618a5634494",
+          "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/33652.png",
+          "n": "Lombard Staked Bitcoin",
+          "sym": "LBTC",
+          "liq": "17.42204008",
+          "liqUsd": "881583.431165563102524114"
+        },
+        "bidx": 1,
+        "exid": 33115,
+        "exn": "Fluid (Ethereum)",
+        "liqUsd": "1057874.544217516751461661",
+        "fa": "0x91716c4eda1fb55e84bf8b4c7085f84285c19085",
+        "mi": false
+      },
+      {
+        "addr": "0x0b599ebf4e05af48b56d38e2dde520570c366460",
+        "v24": "154370.082348247906344162",
+        "pubAt": "1736492783000",
+        "t0": {
+          "addr": "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
+          "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3717.png",
+          "n": "Wrapped BTC",
+          "sym": "WBTC",
+          "liq": "0.27839133",
+          "liqUsd": "14071.81242841940716766"
+        },
+        "t1": {
+          "addr": "0x8236a87084f8b84306f72007f36f2618a5634494",
+          "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/33652.png",
+          "n": "Lombard Staked Bitcoin",
+          "sym": "LBTC",
+          "liq": "3.93669776",
+          "liqUsd": "199172.588704952825222826"
+        },
+        "bidx": 1,
+        "exid": 1348,
+        "exn": "Uniswap v3 (Ethereum)",
+        "liqUsd": "213244.401133372232390485",
+        "fa": "0x1f98431c8ad98523631ae4a59f267346ea31f984",
+        "mi": false
+      }
+    ],
+    "turl": "https://fluid.io/swap/1",
+    "nps": "2",
+    "rl": "safe",
+    "lf": 1,
+    "cid": 33652,
+    "lmc": "593778564.274378117277829487",
+    "lsmc": "593778564.274378117277829487",
+    "ltcs": "11784.25882022",
+    "ltda": "1729873314000",
+    "cexs": [],
+    "ecs": 0,
+    "la": 0
+  },
+  "status": {
+    "timestamp": "2026-12-09T16:41:18.270Z",
+    "error_code": "0",
+    "error_message": "",
+    "elapsed": 177,
+    "credit_count": 1
+  }
+}

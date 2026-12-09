@@ -1,0 +1,16 @@
+name: ci
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix: { node: [18, 20, 22] }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: ${{ matrix.node }} }
+      - run: npm test
+      - run: node bin/unwrapped.js verdict --size 1000000
+      - name: Scan for committed API keys
+        run: |
+          if grep -rIEn --exclude-dir=.git '[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}' . | grep -v -E 'receipts|fixtures|sha256' ; then echo "Possible key found"; exit 1; fi

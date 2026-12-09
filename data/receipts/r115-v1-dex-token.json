@@ -1,0 +1,149 @@
+{
+  "data": {
+    "n": "Gate Wrapped BTC",
+    "sym": "gtBTC",
+    "addr": "0xc2d09cf86b9ff43cb29ef8ddca57a4eb4410d5f3",
+    "plt": "Ethereum",
+    "pdex": "Ethereum",
+    "pcid": 1027,
+    "pid": 1,
+    "dec": 8,
+    "web": "https://www.gate.com/trade/GTBTC_USDT,https://www.gate.com/proof-of-reserve/gtbtc",
+    "tw": "https://twitter.com/Gate",
+    "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/39090.png",
+    "pubAt": "1753747200000",
+    "mcap": "184655070.101806888244599851",
+    "ts": "899.86603373",
+    "liqUsd": "45.249959388707651785",
+    "p": "205202.8448461381267703867403314917",
+    "ph24h": "0",
+    "pl24h": "0",
+    "pt": "1796742743000",
+    "fpt": "1787117435000",
+    "fpct": "1772124995000",
+    "sts": [
+      {
+        "tp": "5m",
+        "vu": "0",
+        "txs": "0",
+        "nb": "0",
+        "ns": "0",
+        "bvu": "0",
+        "svu": "0",
+        "but": "0",
+        "sut": "0",
+        "pc": 0,
+        "ut": "0"
+      },
+      {
+        "tp": "1h",
+        "vu": "0",
+        "txs": "0",
+        "nb": "0",
+        "ns": "0",
+        "bvu": "0",
+        "svu": "0",
+        "but": "0",
+        "sut": "0",
+        "pc": 0,
+        "ut": "0"
+      },
+      {
+        "tp": "4h",
+        "vu": "0",
+        "txs": "0",
+        "nb": "0",
+        "ns": "0",
+        "bvu": "0",
+        "svu": "0",
+        "but": "0",
+        "sut": "0",
+        "pc": 0,
+        "ut": "0"
+      },
+      {
+        "tp": "24h",
+        "vu": "0",
+        "txs": "0",
+        "nb": "0",
+        "ns": "0",
+        "bvu": "0",
+        "svu": "0",
+        "but": "0",
+        "sut": "0",
+        "pc": 0,
+        "ut": "0"
+      },
+      {
+        "tp": "1m",
+        "vu": "0",
+        "txs": "0",
+        "nb": "0",
+        "ns": "0",
+        "bvu": "0",
+        "svu": "0",
+        "but": "0",
+        "sut": "0",
+        "pc": 0,
+        "ut": "0"
+      }
+    ],
+    "pls": [
+      {
+        "addr": "0xa0ac9340054f27b2233bc36f6755f484292525cb48276bbf404f0dd39cb39f1e",
+        "pubAt": "1795668443000",
+        "t0": {
+          "addr": "0xc2d09cf86b9ff43cb29ef8ddca57a4eb4410d5f3",
+          "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/39090.png",
+          "n": "Gate Wrapped BTC",
+          "sym": "gtBTC",
+          "liq": "0.00000002",
+          "liqUsd": "0"
+        },
+        "t1": {
+          "addr": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+          "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/825.png",
+          "n": "Tether USD",
+          "sym": "USDT",
+          "liq": "45.279275",
+          "liqUsd": "45.249959388707651785"
+        },
+        "bidx": 0,
+        "exid": 11955,
+        "exn": "Uniswap v4 (Ethereum)",
+        "liqUsd": "45.249959388707651785",
+        "fa": "0x000000000004444c5dc75cb358380d2e3de08a90",
+        "mi": false
+      }
+    ],
+    "turl": "https://app.uniswap.org/swap?outputCurrency=0xc2d09cf86b9ff43cb29ef8ddca57a4eb4410d5f3",
+    "nps": "1",
+    "rl": "caution",
+    "lf": 1,
+    "cid": 39090,
+    "lmc": "175542467.867783293934214736",
+    "lsmc": "175542467.867783293934214736",
+    "ltcs": "3448.07847454",
+    "ltda": "1765310179000",
+    "cexs": [
+      {
+        "id": 302,
+        "slug": "gate",
+        "n": "Gate",
+        "lg": "https://s2.coinmarketcap.com/static/img/exchanges/64x64/302.png",
+        "wst": "https://www.gate.com/",
+        "cat": [
+          "SPOT"
+        ]
+      }
+    ],
+    "la": 0
+  },
+  "status": {
+    "timestamp": "2026-12-09T16:41:52.584Z",
+    "error_code": "0",
+    "error_message": "",
+    "elapsed": 175,
+    "credit_count": 1
+  }
+}

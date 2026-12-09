@@ -1,0 +1,539 @@
+{
+  "data": [
+    {
+      "addr": "0xdd26d80af9c792ed9deed139f5d5e8bff33b589bf4517179bb3f254c39d9b056",
+      "pubAt": "1796639749000",
+      "t0": {
+        "addr": "0x0b2c639c533813f4aa9d7837caf62653d097ff85",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3408.png",
+        "n": "USD Coin",
+        "sym": "USDC",
+        "liq": "221.999982",
+        "liqUsd": "221.9664150921281904"
+      },
+      "t1": {
+        "addr": "0x73e0c0d45e048d25fc26fa3159b0aa04bfa4db98",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/33513.png",
+        "n": "Kraken Wrapped Bitcoin",
+        "sym": "kBTC",
+        "liq": "0",
+        "liqUsd": "0"
+      },
+      "bidx": 1,
+      "exid": 11956,
+      "exn": "Uniswap v4 (Optimism)",
+      "liqUsd": "221.9664150921281904",
+      "fa": "0x9a13f98cb987694c9f086b1f5eb990eea8264ec3",
+      "top": true,
+      "mi": false
+    },
+    {
+      "addr": "0x3e13b2c38b9132588fa9196ccd15618648ac4d64771043beff5a1608f05b5587",
+      "v24": "0",
+      "t0": {
+        "addr": "0x73e0c0d45e048d25fc26fa3159b0aa04bfa4db98",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/33513.png",
+        "n": "Kraken Wrapped Bitcoin",
+        "sym": "kBTC",
+        "liq": "0.00132963",
+        "liqUsd": "0"
+      },
+      "t1": {
+        "addr": "0x94b008aa00579c1307b0ef2c499ad98a8ce58e58",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/825.png",
+        "n": "Tether USD",
+        "sym": "USDT",
+        "liq": "510.424202",
+        "liqUsd": "510.28303189435633856"
+      },
+      "bidx": 0,
+      "exid": 11956,
+      "exn": "Uniswap v4 (Optimism)",
+      "liqUsd": "510.28303189435633856",
+      "fa": "0x9a13f98cb987694c9f086b1f5eb990eea8264ec3",
+      "mi": false
+    },
+    {
+      "addr": "0x54ff458db2062b85e4d342e75d20aa9c058989fb6b68c6c4ed74e5ebd98fbf48",
+      "pubAt": "1775198715000",
+      "t0": {
+        "addr": "0x73e0c0d45e048d25fc26fa3159b0aa04bfa4db98",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/33513.png",
+        "n": "Kraken Wrapped Bitcoin",
+        "sym": "kBTC",
+        "liq": "0.00209251",
+        "liqUsd": "0"
+      },
+      "t1": {
+        "addr": "0x94b008aa00579c1307b0ef2c499ad98a8ce58e58",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/825.png",
+        "n": "Tether USD",
+        "sym": "USDT",
+        "liq": "322.244996",
+        "liqUsd": "322.13718241595110304"
+      },
+      "bidx": 0,
+      "exid": 11956,
+      "exn": "Uniswap v4 (Optimism)",
+      "liqUsd": "322.13718241595110304",
+      "fa": "0x9a13f98cb987694c9f086b1f5eb990eea8264ec3",
+      "mi": false
+    },
+    {
+      "addr": "0x4a1176288e39090a7036e1b870854dc89e02ff3fa322095870e79cd86577ecbd",
+      "v24": "0",
+      "pubAt": "1747789709000",
+      "t0": {
+        "addr": "0x0b2c639c533813f4aa9d7837caf62653d097ff85",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3408.png",
+        "n": "USD Coin",
+        "sym": "USDC",
+        "liq": "169.870397",
+        "liqUsd": "169.832609959679919234"
+      },
+      "t1": {
+        "addr": "0x73e0c0d45e048d25fc26fa3159b0aa04bfa4db98",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/33513.png",
+        "n": "Kraken Wrapped Bitcoin",
+        "sym": "kBTC",
+        "liq": "0.00157264",
+        "liqUsd": "0"
+      },
+      "bidx": 1,
+      "exid": 11956,
+      "exn": "Uniswap v4 (Optimism)",
+      "liqUsd": "169.832609959679919234",
+      "fa": "0x9a13f98cb987694c9f086b1f5eb990eea8264ec3",
+      "mi": false
+    },
+    {
+      "addr": "0x679ccf5362c981ce6a404114b9db538d8eed99c5c9733711c2bbea3c437da001",
+      "v24": "0",
+      "t0": {
+        "addr": "0x0b2c639c533813f4aa9d7837caf62653d097ff85",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3408.png",
+        "n": "USD Coin",
+        "sym": "USDC",
+        "liq": "81.610941",
+        "liqUsd": "81.602895786137655614"
+      },
+      "t1": {
+        "addr": "0x73e0c0d45e048d25fc26fa3159b0aa04bfa4db98",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/33513.png",
+        "n": "Kraken Wrapped Bitcoin",
+        "sym": "kBTC",
+        "liq": "0.0027968",
+        "liqUsd": "0"
+      },
+      "bidx": 1,
+      "exid": 11956,
+      "exn": "Uniswap v4 (Optimism)",
+      "liqUsd": "81.602895786137655614",
+      "fa": "0x9a13f98cb987694c9f086b1f5eb990eea8264ec3",
+      "mi": false
+    },
+    {
+      "addr": "0x956b08d1caa004b9f6bf753e7c50984d5405ffe0d8181f4dd438fbe8f800c853",
+      "v24": "10.489528864980047763",
+      "pubAt": "1744579045000",
+      "t0": {
+        "addr": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/1027.png",
+        "n": "Ethereum",
+        "sym": "ETH",
+        "liq": "0.038124615625506211",
+        "liqUsd": "58.338939238734231538"
+      },
+      "t1": {
+        "addr": "0x73e0c0d45e048d25fc26fa3159b0aa04bfa4db98",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/33513.png",
+        "n": "Kraken Wrapped Bitcoin",
+        "sym": "kBTC",
+        "liq": "0.00134853",
+        "liqUsd": "0"
+      },
+      "bidx": 0,
+      "exid": 11956,
+      "exn": "Uniswap v4 (Optimism)",
+      "liqUsd": "58.338939238734231538",
+      "fa": "0x9a13f98cb987694c9f086b1f5eb990eea8264ec3",
+      "mi": false
+    },
+    {
+      "addr": "0xa546ce4c8912a87cd15671b0f1b15549252d0ea3",
+      "v24": "0.998154809752323377",
+      "pubAt": "1745978633000",
+      "t0": {
+        "addr": "0x01bff41798a0bcf287b996046ca68b395dbc1071",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/38517.png",
+        "n": "USD₮0",
+        "sym": "USD₮0",
+        "liq": "57.95861",
+        "liqUsd": "57.303506934982151025"
+      },
+      "t1": {
+        "addr": "0x73e0c0d45e048d25fc26fa3159b0aa04bfa4db98",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/33513.png",
+        "n": "Kraken Wrapped Bitcoin",
+        "sym": "kBTC",
+        "liq": "0.01334127",
+        "liqUsd": "0"
+      },
+      "bidx": 0,
+      "exid": 10357,
+      "exn": "Velodrome Slipsteam",
+      "liqUsd": "57.303506934982151025",
+      "fa": "0xcc0bddb707055e04e497ab22a59c2af4391cd12f",
+      "mi": false
+    },
+    {
+      "addr": "0x98feb179f7cc9153f89cb1a71b589e0c3b7f943e01d7e12814231e269d0152b3",
+      "v24": "0",
+      "pubAt": "1774723231000",
+      "t0": {
+        "addr": "0x0b2c639c533813f4aa9d7837caf62653d097ff85",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3408.png",
+        "n": "USD Coin",
+        "sym": "USDC",
+        "liq": "56.887216",
+        "liqUsd": "56.857102812032336454"
+      },
+      "t1": {
+        "addr": "0x73e0c0d45e048d25fc26fa3159b0aa04bfa4db98",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/33513.png",
+        "n": "Kraken Wrapped Bitcoin",
+        "sym": "kBTC",
+        "liq": "0.00208728",
+        "liqUsd": "0"
+      },
+      "bidx": 1,
+      "exid": 11956,
+      "exn": "Uniswap v4 (Optimism)",
+      "liqUsd": "56.857102812032336454",
+      "fa": "0x9a13f98cb987694c9f086b1f5eb990eea8264ec3",
+      "mi": false
+    },
+    {
+      "addr": "0xbc398d787706b0867281bea3a0922d9ed99e69576978cac98692e4c90c41b321",
+      "t0": {
+        "addr": "0x68f180fcce6836688e9084f035309e29bf0a2095",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3717.png",
+        "n": "Wrapped BTC",
+        "sym": "WBTC",
+        "liq": "0.00045881",
+        "liqUsd": "41.125977266189781378"
+      },
+      "t1": {
+        "addr": "0x73e0c0d45e048d25fc26fa3159b0aa04bfa4db98",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/33513.png",
+        "n": "Kraken Wrapped Bitcoin",
+        "sym": "kBTC",
+        "liq": "0.01161606",
+        "liqUsd": "0"
+      },
+      "bidx": 0,
+      "exid": 11956,
+      "exn": "Uniswap v4 (Optimism)",
+      "liqUsd": "41.125977266189781378",
+      "fa": "0x9a13f98cb987694c9f086b1f5eb990eea8264ec3",
+      "mi": false
+    },
+    {
+      "addr": "0x3cd09e25dc44c70d2778042a52eb1bc9ce50c65c1556d02514a727e7127131fa",
+      "v24": "0",
+      "pubAt": "1766094497000",
+      "t0": {
+        "addr": "0x73e0c0d45e048d25fc26fa3159b0aa04bfa4db98",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/33513.png",
+        "n": "Kraken Wrapped Bitcoin",
+        "sym": "kBTC",
+        "liq": "0.00032183",
+        "liqUsd": "0"
+      },
+      "t1": {
+        "addr": "0x94b008aa00579c1307b0ef2c499ad98a8ce58e58",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/825.png",
+        "n": "Tether USD",
+        "sym": "USDT",
+        "liq": "12.68883",
+        "liqUsd": "12.671177313863370231"
+      },
+      "bidx": 0,
+      "exid": 11956,
+      "exn": "Uniswap v4 (Optimism)",
+      "liqUsd": "12.671177313863370231",
+      "fa": "0x9a13f98cb987694c9f086b1f5eb990eea8264ec3",
+      "mi": false
+    },
+    {
+      "addr": "0x8fdbe2e9fa0cf010a6f065333eeca7d0cc9ad165586725d15239e994f64e9b05",
+      "v24": "0",
+      "pubAt": "1747790579000",
+      "t0": {
+        "addr": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/1027.png",
+        "n": "Ethereum",
+        "sym": "ETH",
+        "liq": "0.003753031699169436",
+        "liqUsd": "5.028412853513414744"
+      },
+      "t1": {
+        "addr": "0x73e0c0d45e048d25fc26fa3159b0aa04bfa4db98",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/33513.png",
+        "n": "Kraken Wrapped Bitcoin",
+        "sym": "kBTC",
+        "liq": "0.00023168",
+        "liqUsd": "0"
+      },
+      "bidx": 0,
+      "exid": 11956,
+      "exn": "Uniswap v4 (Optimism)",
+      "liqUsd": "5.028412853513414744",
+      "fa": "0x9a13f98cb987694c9f086b1f5eb990eea8264ec3",
+      "mi": false
+    },
+    {
+      "addr": "0xf4a8125942c441eddac773201e1b867be3b518ad340b39909abff87de039f2ed",
+      "v24": "0",
+      "t0": {
+        "addr": "0x68f180fcce6836688e9084f035309e29bf0a2095",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3717.png",
+        "n": "Wrapped BTC",
+        "sym": "WBTC",
+        "liq": "0.00002913",
+        "liqUsd": "1.378492099925491008"
+      },
+      "t1": {
+        "addr": "0x73e0c0d45e048d25fc26fa3159b0aa04bfa4db98",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/33513.png",
+        "n": "Kraken Wrapped Bitcoin",
+        "sym": "kBTC",
+        "liq": "0.00105164",
+        "liqUsd": "0"
+      },
+      "bidx": 0,
+      "exid": 11956,
+      "exn": "Uniswap v4 (Optimism)",
+      "liqUsd": "1.378492099925491008",
+      "fa": "0x9a13f98cb987694c9f086b1f5eb990eea8264ec3",
+      "mi": false
+    },
+    {
+      "addr": "0x687af868a7747e97f46dbc6b1d1a3b9668bbbdb3",
+      "v24": "0.035484647277028091",
+      "pubAt": "1747528049000",
+      "t0": {
+        "addr": "0x01bff41798a0bcf287b996046ca68b395dbc1071",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/38517.png",
+        "n": "USD₮0",
+        "sym": "USD₮0",
+        "liq": "1.145284",
+        "liqUsd": "1.140643823066149484"
+      },
+      "t1": {
+        "addr": "0x73e0c0d45e048d25fc26fa3159b0aa04bfa4db98",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/33513.png",
+        "n": "Kraken Wrapped Bitcoin",
+        "sym": "kBTC",
+        "liq": "0.00002344",
+        "liqUsd": "0"
+      },
+      "bidx": 0,
+      "exid": 7490,
+      "exn": "Velodrome Finance v2",
+      "liqUsd": "1.140643823066149484",
+      "fa": "0xf1046053aa5682b4f9a81b5481394da16be5ff5a",
+      "mi": false
+    },
+    {
+      "addr": "0x3ac8825aef9b5ab0f127b41c60fff80512af3933",
+      "v24": "0",
+      "pubAt": "1729116061000",
+      "t0": {
+        "addr": "0x4200000000000000000000000000000000000006",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/2396.png",
+        "n": "Wrapped Ether",
+        "sym": "WETH",
+        "liq": "0.000233335605346796",
+        "liqUsd": "0.52311937471676061"
+      },
+      "t1": {
+        "addr": "0x73e0c0d45e048d25fc26fa3159b0aa04bfa4db98",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/33513.png",
+        "n": "Kraken Wrapped Bitcoin",
+        "sym": "kBTC",
+        "liq": "0.00000035",
+        "liqUsd": "0"
+      },
+      "bidx": 0,
+      "exid": 10357,
+      "exn": "Velodrome Slipsteam",
+      "liqUsd": "0.52311937471676061",
+      "fa": "0xcc0bddb707055e04e497ab22a59c2af4391cd12f",
+      "mi": false
+    },
+    {
+      "addr": "0x6451db5bccdc040e3543bba8fa5e5c030a2ccfad764252b2185675ad0ee38af1",
+      "v24": "0",
+      "t0": {
+        "addr": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/1027.png",
+        "n": "Ethereum",
+        "sym": "ETH",
+        "liq": "0.000031111207609881",
+        "liqUsd": "0.084210467886315537"
+      },
+      "t1": {
+        "addr": "0x73e0c0d45e048d25fc26fa3159b0aa04bfa4db98",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/33513.png",
+        "n": "Kraken Wrapped Bitcoin",
+        "sym": "kBTC",
+        "liq": "0.00958775",
+        "liqUsd": "0.084210467886315537"
+      },
+      "bidx": 0,
+      "exid": 11956,
+      "exn": "Uniswap v4 (Optimism)",
+      "liqUsd": "0.168420935772631073",
+      "fa": "0x9a13f98cb987694c9f086b1f5eb990eea8264ec3",
+      "mi": false
+    },
+    {
+      "addr": "0x496692d700bdebbe4d97cd718b70a81bf36dcc4d",
+      "v24": "0",
+      "pubAt": "1745978747000",
+      "t0": {
+        "addr": "0x4200000000000000000000000000000000000006",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/2396.png",
+        "n": "Wrapped Ether",
+        "sym": "WETH",
+        "liq": "0.000103601477629247",
+        "liqUsd": "0.164460618535472548"
+      },
+      "t1": {
+        "addr": "0x73e0c0d45e048d25fc26fa3159b0aa04bfa4db98",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/33513.png",
+        "n": "Kraken Wrapped Bitcoin",
+        "sym": "kBTC",
+        "liq": "0.00000332",
+        "liqUsd": "0"
+      },
+      "bidx": 0,
+      "exid": 7490,
+      "exn": "Velodrome Finance v2",
+      "liqUsd": "0.164460618535472548",
+      "fa": "0xf1046053aa5682b4f9a81b5481394da16be5ff5a",
+      "mi": false
+    },
+    {
+      "addr": "0xabb160bb7f1c39c4eccdc59aa218bf97cec9e2bf",
+      "pubAt": "1729346233000",
+      "t0": {
+        "addr": "0x68f180fcce6836688e9084f035309e29bf0a2095",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3717.png",
+        "n": "Wrapped BTC",
+        "sym": "WBTC",
+        "liq": "0.00000012",
+        "liqUsd": "0.013217109974114367"
+      },
+      "t1": {
+        "addr": "0x73e0c0d45e048d25fc26fa3159b0aa04bfa4db98",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/33513.png",
+        "n": "Kraken Wrapped Bitcoin",
+        "sym": "kBTC",
+        "liq": "0.00000012",
+        "liqUsd": "0"
+      },
+      "bidx": 0,
+      "exid": 1419,
+      "exn": "Uniswap v3 (Optimism)",
+      "liqUsd": "0.013217109974114367",
+      "fa": "0x1f98431c8ad98523631ae4a59f267346ea31f984",
+      "mi": false
+    },
+    {
+      "addr": "0xcfd3efe82a58c170c81aa30861892069cb21bd70065e2666f5ce262f53a09459",
+      "t0": {
+        "addr": "0x68f180fcce6836688e9084f035309e29bf0a2095",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3717.png",
+        "n": "Wrapped BTC",
+        "sym": "WBTC",
+        "liq": "0.00000001",
+        "liqUsd": "0.000896185200766291"
+      },
+      "t1": {
+        "addr": "0x73e0c0d45e048d25fc26fa3159b0aa04bfa4db98",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/33513.png",
+        "n": "Kraken Wrapped Bitcoin",
+        "sym": "kBTC",
+        "liq": "0.00000001",
+        "liqUsd": "0"
+      },
+      "bidx": 0,
+      "exid": 11956,
+      "exn": "Uniswap v4 (Optimism)",
+      "liqUsd": "0.000896185200766291",
+      "fa": "0x9a13f98cb987694c9f086b1f5eb990eea8264ec3",
+      "mi": false
+    },
+    {
+      "addr": "0xe008bbaad45f3ba9c0bf7951c2df12013ff79ef97ae901c6db7ee72cac8e62dc",
+      "pubAt": "1768203913000",
+      "t0": {
+        "addr": "0x73e0c0d45e048d25fc26fa3159b0aa04bfa4db98",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/33513.png",
+        "n": "Kraken Wrapped Bitcoin",
+        "sym": "kBTC",
+        "liq": "0.00000232",
+        "liqUsd": "0"
+      },
+      "t1": {
+        "addr": "0xda10009cbd5d07dd0cecc66161fc93d7c9000da1",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/4943.png",
+        "n": "Dai Stablecoin",
+        "sym": "DAI",
+        "liq": "0.000725011355646388",
+        "liqUsd": "0.00072462071402435"
+      },
+      "bidx": 0,
+      "exid": 11956,
+      "exn": "Uniswap v4 (Optimism)",
+      "liqUsd": "0.00072462071402435",
+      "fa": "0x9a13f98cb987694c9f086b1f5eb990eea8264ec3",
+      "mi": false
+    },
+    {
+      "addr": "0x78e5d89776eeeeefd3784d6ea6f5d9f0eacdfe0586115630de0f9be388a2e191",
+      "v24": "0",
+      "t0": {
+        "addr": "0x0b2c639c533813f4aa9d7837caf62653d097ff85",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/3408.png",
+        "n": "USD Coin",
+        "sym": "USDC",
+        "liq": "0.000007",
+        "liqUsd": "0.000006998793820713"
+      },
+      "t1": {
+        "addr": "0x73e0c0d45e048d25fc26fa3159b0aa04bfa4db98",
+        "lg": "https://s2.coinmarketcap.com/static/img/coins/64x64/33513.png",
+        "n": "Kraken Wrapped Bitcoin",
+        "sym": "kBTC",
+        "liq": "0.0010333",
+        "liqUsd": "0.000006998793820713"
+      },
+      "bidx": 1,
+      "exid": 11956,
+      "exn": "Uniswap v4 (Optimism)",
+      "liqUsd": "0.000013997587641425",
+      "fa": "0x9a13f98cb987694c9f086b1f5eb990eea8264ec3",
+      "mi": false
+    }
+  ],
+  "status": {
+    "timestamp": "2026-12-09T16:42:16.983Z",
+    "error_code": "0",
+    "error_message": "",
+    "elapsed": 531,
+    "credit_count": 1
+  }
+}
