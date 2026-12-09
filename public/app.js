@@ -20,6 +20,8 @@ const chip = l => `<span class="chip ${l}">${ICON[l]} ${l}</span>`;
 const daysTxt = d => (d === null || d === undefined ? 'never' : d > 365 ? '> 1 year' : d > 30 ? `${Math.round(d)} days` : d < 1 ? `${Math.max(1, Math.round(d * 24))} h` : `${d.toFixed(1)} days`);
 
 let STATIC = null; // { snapshot, analyze }
+// The GitHub Pages build marks itself static, so it skips the local-server API and loads the snapshot straight away.
+const IS_STATIC = !!document.querySelector('meta[name="unwrapped-static"]');
 let A = null;      // current analysis
 let selected = null;
 let lastShown = null;
@@ -50,11 +52,13 @@ const params = new URLSearchParams(location.search);
 
 
 async function load(size, chain) {
-  if (!STATIC) {
+  if (!STATIC && !IS_STATIC) {
     try {
       const r = await fetch(`/api/analysis?size=${size}&chain=${encodeURIComponent(chain || '')}`);
       if (r.ok) return r.json();
     } catch {}
+  }
+  if (!STATIC) {
     const [snapshot, mod] = await Promise.all([fetch('./snapshot.json').then(r => r.json()), import('./lib/analyze.js')]);
     STATIC = { snapshot, analyze: mod.analyze };
   }
@@ -62,7 +66,7 @@ async function load(size, chain) {
 }
 
 async function receipt(id) {
-  if (!STATIC) {
+  if (!STATIC && !IS_STATIC) {
     try { const r = await fetch(`/api/receipt/${id}`); if (r.ok) return r.json(); } catch {}
   }
   const meta = (STATIC?.snapshot.receipts || []).find(r => r.id === id);
