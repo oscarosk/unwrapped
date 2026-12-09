@@ -1,6 +1,5 @@
 # DoraHacks submission text (copy into the BUIDL form)
 
-> Replace the bracketed items once the live snapshot, repo, video and X post exist.
 
 **Name:** Unwrapped
 
@@ -10,10 +9,10 @@ Every wrapped BTC says it's worth 1 BTC. Unwrapped shows which ones are: peg, cu
 **Track:** Markets and Trading Tools
 
 **Links:**
-- Repo: [https://github.com/<you>/unwrapped]
-- Live demo (runs on a committed snapshot of 158 real CMC API responses; no sign-up needed): [https://<you>.github.io/unwrapped/]
+- Repo: https://github.com/oscarosk/unwrapped
+- Live demo (runs on a committed snapshot of 158 real CMC API responses; no sign-up needed): https://oscarosk.github.io/unwrapped/
 - Demo video: https://youtu.be/qafShgwAwMc
-- X post: [link]
+- X post: https://x.com/oscar_kandir/status/2130765472224477359
 
 ---
 

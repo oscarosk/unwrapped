@@ -30,4 +30,4 @@ Record the screen at 1440×900 or larger, browser zoom 100%. Use the live snapsh
 
 (The rules ask the post to portray the CMC API positively. This one credits it for discovery and DEX depth.)
 
-**Tip:** for the tweet, link straight to a finding. For example `https://<you>.github.io/unwrapped/?size=5000000&chain=Base&token=cbBTC` opens the dashboard on that answer.
+**Tip:** for the tweet, link straight to a finding. For example `https://oscarosk.github.io/unwrapped/?size=5000000&chain=Base&token=cbBTC` opens the dashboard on that answer.

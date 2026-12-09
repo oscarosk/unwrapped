@@ -7,7 +7,8 @@
 <meta name="description" content="Peg, custodian, exit capacity and 90-day mint/redeem flows for every wrapped BTC on CoinMarketCap, ranked ACCEPT / CAUTION / AVOID for your size and chain.">
 <meta property="og:title" content="Unwrapped: which bitcoin is actually bitcoin?">
 <meta property="og:description" content="$17.99B of on-chain bitcoin, 80.8% held by 3 custodians. Which wrapped BTC to hold, accept as collateral, or avoid. Built on the CoinMarketCap API. #BuildwithCMC">
-<meta property="og:image" content="screenshot.png">
+<meta property="og:image" content="https://oscarosk.github.io/unwrapped/screenshot.png">
+<meta property="og:url" content="https://oscarosk.github.io/unwrapped/">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%23f2a600'/><text x='16' y='23' font-size='19' text-anchor='middle' font-family='Georgia' fill='%23191919'>₿</text></svg>">
 <link rel="stylesheet" href="style.css">
@@ -33,6 +34,14 @@
       <div class="tile"><span class="k">Can absorb your sale in a day</span><span class="v" id="t-absorb">-</span></div>
     </div>
   </section>
+
+  <nav class="tour" aria-label="60-second tour">
+    <span class="tour-k">60-second tour</span>
+    <a href="?size=5000000&amp;chain=Base&amp;token=cbBTC">1 · $5M on Base: which BTC passes?</a>
+    <a href="?token=tBTC">2 · tBTC: a $4.5M pool with $88k of buyers</a>
+    <a href="?token=renBTC">3 · renBTC: a dead wrapper, still listed</a>
+    <a href="#checks-anchor">4 · Where CMC disagrees with itself</a>
+  </nav>
 
   <section class="controls" aria-label="Your position">
     <label>Position size
@@ -94,7 +103,7 @@
         <div class="table-wrap"><table id="pressure"><thead><tr><th>Token</th><th>Chain</th><th class="n">Swaps</th><th class="n">Bought</th><th class="n">Sold</th><th style="width:26%">Sell share</th><th class="n">Liquidity, 7 days</th></tr></thead><tbody></tbody></table></div>
       </section>
       <section class="card span">
-        <div class="card-h"><h2>Where CoinMarketCap disagrees with itself</h2><p id="checks-sub">Each check links to the API response that shows it.</p></div>
+        <div class="card-h" id="checks-anchor"><h2>Where CoinMarketCap disagrees with itself</h2><p id="checks-sub">Each check links to the API response that shows it.</p></div>
         <div id="checks" class="checks"></div>
       </section>
     </aside>

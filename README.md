@@ -1,6 +1,10 @@
 # Unwrapped: which bitcoin is actually bitcoin?
 
-**▶ Demo video (3 min):** https://youtu.be/qafShgwAwMc
+[![ci](https://github.com/oscarosk/unwrapped/actions/workflows/ci.yml/badge.svg)](https://github.com/oscarosk/unwrapped/actions/workflows/ci.yml)
+
+- **🌐 Live demo (no sign-up, no key):** https://oscarosk.github.io/unwrapped/
+- **▶ Demo video (3 min):** https://youtu.be/qafShgwAwMc
+- **⚡ Jump straight to an answer:** [$5M of collateral on Base → only cbBTC passes](https://oscarosk.github.io/unwrapped/?size=5000000&chain=Base&token=cbBTC)
 
 ![Unwrapped dashboard](docs/screenshot.png)
 
@@ -41,7 +45,7 @@ Built for **Build with CMC: API Hackathon, Round 2**, track **Markets and Tradin
 
 ## For judges: check it in 60 seconds
 
-1. Open the live demo (or run `node bin/unwrapped.js serve`). The headline at the top comes from the committed live snapshot.
+1. Open the [live demo](https://oscarosk.github.io/unwrapped/) (or run `node bin/unwrapped.js serve`). The headline at the top comes from the committed live snapshot.
 2. Set **Position size** to $5M and **Chain** to Base. The yellow answer box says only cbBTC passes. Click it to see why: $38.0M of buyers in Base pools, 3 hours to exit at 10% of volume. Shareable: `?size=5000000&chain=Base&token=cbBTC`.
 3. Click **tBTC**, then open the Ethereum pool table. The Uniswap v3 tBTC/WBTC pool holds $4.51M, only $88k of it WBTC.
 4. Open **Broken DEX quotes** on the right, then click **see the response** next to xSolvBTC. You get the raw `/v1/dex/token/price` body returning $1.1M for a wrapped BTC, plus a curl line to reproduce it with your key.
@@ -52,7 +56,7 @@ Built for **Build with CMC: API Hackathon, Round 2**, track **Markets and Tradin
 The demo opens on a committed snapshot of **158 real CoinMarketCap API responses** (raw bodies in `data/receipts/`), so you can check it without signing up. Add your own key to collect live data (see below).
 
 ```bash
-git clone <this repo> && cd unwrapped
+git clone https://github.com/oscarosk/unwrapped && cd unwrapped
 node bin/unwrapped.js serve        # Node 18+, zero dependencies, no npm install
 # open http://localhost:8787
 ```
@@ -177,7 +181,7 @@ Unwrapped flags these automatically, each linked to the response that shows it:
 
 ## Evidence of real API calls
 
-- `data/receipts/`: the raw body of every call behind the committed snapshot, with metadata (endpoint, params, HTTP, error code, credits, SHA-256, curl) in `data/snapshot.json → receipts`.
+- `data/receipts/`: the body of every call behind the committed snapshot, with metadata (endpoint, params, HTTP, error code, credits, SHA-256, curl) in `data/snapshot.json → receipts`. The SHA-256 is of each response exactly as CoinMarketCap sent it. The committed 9 Dec copies were saved reformatted (indented) for reading, so `sha256sum` on those files won't match; the data is identical. `collect` now saves bodies byte for byte, so on any new run the file hash equals the receipt.
 - `test/fixtures/cmc-responses/`: real responses captured on 9 Dec 2026 while we checked which endpoints the hackathon key allows. The test suite replays them through the real collector (`npm run replay`).
 - The request itself: [`src/cmc.js`](src/cmc.js).
 

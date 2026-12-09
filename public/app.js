@@ -182,7 +182,7 @@ function renderDetail(m) {
     ['Market cap / 24h volume', `${usd(m.market_cap_usd)} / ${usd(m.volume_24h_usd)} (${m.turnover_pct}% turnover)`, m.receipts.quote],
     ['Sellable per day at 10% of volume', usd(m.daily_exit_usd), m.receipts.quote],
     ['DEX counter-side liquidity', usd(m.dex_counter_side_usd), m.dex_chains[0]?.receipt],
-    ['90-day peg', m.history ? `mean ${bpsTxt(m.history.mean_bps)}, worst ${bpsTxt(m.history.worst_bps)} on ${m.history.worst_date}, ${m.history.days_off_50} days 0.5%+ off` : 'no history', m.receipts.history],
+    ['90-day peg', m.history ? `mean ${bpsTxt(m.history.mean_bps)}, worst ${bpsTxt(m.history.worst_bps)} on ${m.history.worst_date}, ${m.history.days_off_50} day${m.history.days_off_50 === 1 ? '' : 's'} 0.5%+ off` : 'no history', m.receipts.history],
     ['Supply, 90 days', m.supply ? (m.supply.frozen ? `${Math.round(m.supply.end_btc).toLocaleString('en-US')} BTC, unchanged on CMC for ${m.supply.days} days (frozen)` : `${Math.round(m.supply.start_btc).toLocaleString('en-US')} → ${Math.round(m.supply.end_btc).toLocaleString('en-US')} BTC (${m.supply.change_pct > 0 ? '+' : ''}${m.supply.change_pct}%)`) : 'no data', m.receipts.supply],
     ['DEX swaps (recent)', m.dex_activity?.swaps ? `${m.dex_activity.swaps.n} swaps in ${m.dex_activity.swaps.hours}h on ${esc(m.dex_activity.swaps.chain)}: bought ${usd(m.dex_activity.swaps.buy_usd)}, sold ${usd(m.dex_activity.swaps.sell_usd)} (${m.dex_activity.swaps.sell_share_pct}% selling)` : 'not collected', m.receipts.swaps],
     ['DEX liquidity, 7 days', m.dex_activity?.liquidity ? `+${usd(m.dex_activity.liquidity.added_usd)} added, −${usd(m.dex_activity.liquidity.removed_usd)} removed (net ${usd(m.dex_activity.liquidity.net_usd)})${m.dex_activity.liquidity.page_full ? `, last 100 events since ${String(m.dex_activity.liquidity.window_from).slice(0, 10)}` : ''}` : 'not collected', m.receipts.liquidity],
@@ -245,7 +245,7 @@ async function openReceipt(id) {
     ['Endpoint', `<code>${esc(r.endpoint)}</code>`], ['Parameters', `<code>${esc(JSON.stringify(r.params))}</code>`],
     ['HTTP / CMC error code', `${r.http} / ${esc(r.error_code)}${r.error_message ? ` (${esc(r.error_message)})` : ''}`],
     ['Credits charged', esc(r.credits)], ['CMC timestamp', esc(r.cmc_timestamp)], ['Fetched at', esc(r.fetched_at)],
-    ['Latency', `${r.elapsed_ms} ms`], ['SHA-256 of body', `<code>${esc(r.sha256)}</code>`],
+    ['Latency', `${r.elapsed_ms} ms`], ['SHA-256 of response', `<code>${esc(r.sha256)}</code><br><small>Hash of the body exactly as CoinMarketCap sent it. Committed copies from the 9 Dec snapshot are reformatted for reading, so their file hash differs; new collects save the bytes as received, so the file hash matches.</small>`],
   ].map(([k, v]) => `<tr><td>${k}</td><td>${v}</td></tr>`).join('');
   $('#m-curl').textContent = r.curl;
   const txt = body ? JSON.stringify(body, null, 2) : '(body not shipped with this build)';

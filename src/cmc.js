@@ -67,7 +67,8 @@ export class CMC {
       sha256: createHash('sha256').update(text).digest('hex'),
       curl: `curl -H "X-CMC_PRO_API_KEY: $CMC_API_KEY" "${url}"`,
     };
-    if (this.receiptsDir) writeFileSync(join(this.receiptsDir, `${id}.json`), json ? JSON.stringify(json, null, 2) : text);
+    // Saved byte for byte as received, so `sha256sum` of the file equals the receipt's sha256.
+    if (this.receiptsDir) writeFileSync(join(this.receiptsDir, `${id}.json`), text);
     this.receipts.push(receipt);
     this.log(`${http} ${path} ${qs.slice(0, 80)} credits=${receipt.credits ?? '-'}`);
     await sleep(this.gapMs);

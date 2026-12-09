@@ -177,3 +177,8 @@ td .sub { display: block; font-size: 11px; color: var(--text-secondary); }
 .share { display: flex; height: 12px; border-radius: 4px; overflow: hidden; background: var(--surface-2); }
 .share .b { background: var(--series-1); } .share .s { background: var(--neg); margin-left: 2px; }
 .share-lab { font-size: 11px; color: var(--text-secondary); display: flex; justify-content: space-between; margin-top: 2px; }
+
+.tour { display: flex; flex-wrap: wrap; gap: 8px 10px; align-items: center; margin: 0 0 14px; font-size: 13px; }
+.tour-k { font-weight: 600; color: var(--text-secondary); text-transform: uppercase; letter-spacing: .04em; font-size: 11px; margin-right: 4px; }
+.tour a { border: 1px solid var(--line); border-radius: 999px; padding: 5px 12px; color: inherit; text-decoration: none; background: var(--surface-1); }
+.tour a:hover { border-color: var(--accent); }
